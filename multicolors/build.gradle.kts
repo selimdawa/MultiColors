@@ -7,6 +7,8 @@ plugins {
 android {
     namespace = "io.selimdawa.multicolors"
     compileSdk = 37
+    compileSdkMinor = 2
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
         minSdk = 24

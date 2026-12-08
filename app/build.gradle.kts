@@ -6,6 +6,8 @@ plugins {
 android {
     namespace = "com.flatcode.multicolors"
     compileSdk = 37
+    compileSdkMinor = 2
+    buildToolsVersion = "37.0.0"
 
     defaultConfig {
         applicationId = "com.flatcode.multicolors"
@@ -41,7 +43,7 @@ dependencies {
     implementation(libs.androidx.appcompat)
     implementation(libs.androidx.core.ktx)
     implementation(libs.material)
-    implementation(libs.coil.core)
+    implementation(libs.coil)
     implementation(libs.coil.compose)
 
     // Compose support
