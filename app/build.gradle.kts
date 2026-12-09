@@ -45,6 +45,7 @@ dependencies {
     implementation(libs.material)
     implementation(libs.coil)
     implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
 
     // Compose support
     implementation(platform(libs.androidx.compose.bom))
