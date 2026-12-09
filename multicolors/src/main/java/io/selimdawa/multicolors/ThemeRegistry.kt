@@ -55,7 +55,8 @@ object ThemeRegistry {
             MultiColorTheme("G3_7", R.string.mc_theme_g3_7, R.style.Theme_MC_G3_7),
             MultiColorTheme("G3_8", R.string.mc_theme_g3_8, R.style.Theme_MC_G3_8),
             MultiColorTheme("G3_9", R.string.mc_theme_g3_9, R.style.Theme_MC_G3_9),
-            MultiColorTheme("G3_10", R.string.mc_theme_g3_10, R.style.Theme_MC_G3_10)
+            MultiColorTheme("G3_10", R.string.mc_theme_g3_10, R.style.Theme_MC_G3_10),
+            MultiColorTheme("G3_11", R.string.mc_theme_g3_11, R.style.Theme_MC_G3_11)
         )
         defaultThemes.forEach { register(it) }
     }
