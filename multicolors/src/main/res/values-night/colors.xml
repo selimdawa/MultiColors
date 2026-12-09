@@ -49,8 +49,8 @@
     <color name="mc_g2_26_tick">#913653</color>
     <color name="mc_g2_27_track">#CB6546</color>
     <color name="mc_g2_27_tick">#525255</color>
-    <color name="mc_g2_29_track">#B97454</color>
-    <color name="mc_g2_29_tick">#407450</color>
+    <color name="mc_g2_28_track">#B97454</color>
+    <color name="mc_g2_28_tick">#407450</color>
 
     <!-- 3-Color Gradients Night -->
     <color name="mc_neon_track">#00B8D4</color>
