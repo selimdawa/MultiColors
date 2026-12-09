@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Välj tema</string>
     <string name="mc_manage_themes">Hantera teman</string>
     <string name="mc_edit">Redigera</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Dammig blå</string>
     <string name="mc_theme_g2_18">Olivträdgård</string>
     <string name="mc_theme_g2_19">Pastellros</string>
-    <string name="mc_theme_g2_20">Rustikt träkol</string>
-    <string name="mc_theme_g2_21">Vin obsidian</string>
-    <string name="mc_theme_g2_22">Skogsnatt</string>
-    <string name="mc_theme_g2_23">Midnattsmarinblå</string>
-    <string name="mc_theme_g2_24">Karmosinröd skugga</string>
-    <string name="mc_theme_g2_25">Safirskymning</string>
-    <string name="mc_theme_g2_26">Olivenplommon</string>
-    <string name="mc_theme_g2_27">Bränd glöd</string>
-    <string name="mc_theme_g2_28">Varm brons</string>
-    <string name="mc_theme_g2_29">Tall och koppar</string>
-    <string name="mc_theme_g2_31">Mörk salvia</string>
-    <string name="mc_theme_g2_32">Skymningsplommon</string>
-    <string name="mc_theme_g2_33">Nattviol</string>
-    <string name="mc_theme_g2_34">Kakaoros</string>
-    <string name="mc_theme_g2_35">Oceanisk persika</string>
-    <string name="mc_theme_g2_36">Smaragd mauve</string>
-    <string name="mc_theme_g2_37">Stålkorall</string>
-    <string name="mc_theme_g2_38">Grafitlavendel</string>
-    <string name="mc_theme_g2_39">Bärrodnad</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

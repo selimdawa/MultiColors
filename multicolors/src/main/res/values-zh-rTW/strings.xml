@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">選擇主題</string>
     <string name="mc_manage_themes">管理主題</string>
     <string name="mc_edit">編輯</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">霧靄藍</string>
     <string name="mc_theme_g2_18">橄欖園</string>
     <string name="mc_theme_g2_19">粉黛玫瑰</string>
-    <string name="mc_theme_g2_20">質樸木炭</string>
-    <string name="mc_theme_g2_21">酒紅黑曜石</string>
-    <string name="mc_theme_g2_22">森林之夜</string>
-    <string name="mc_theme_g2_23">午夜藏青</string>
-    <string name="mc_theme_g2_24">緋紅陰影</string>
-    <string name="mc_theme_g2_25">藍寶石黃昏</string>
-    <string name="mc_theme_g2_26">橄欖李紫</string>
-    <string name="mc_theme_g2_27">焦炭餘燼</string>
-    <string name="mc_theme_g2_28">暖青銅</string>
-    <string name="mc_theme_g2_29">松木紫銅</string>
-    <string name="mc_theme_g2_31">深鼠尾草綠</string>
-    <string name="mc_theme_g2_32">暮光李紫</string>
-    <string name="mc_theme_g2_33">夜紫羅蘭</string>
-    <string name="mc_theme_g2_34">可可玫瑰</string>
-    <string name="mc_theme_g2_35">海洋水蜜桃</string>
-    <string name="mc_theme_g2_36">翡翠紫紅</string>
-    <string name="mc_theme_g2_37">鋼鐵珊瑚</string>
-    <string name="mc_theme_g2_38">石墨薰衣草</string>
-    <string name="mc_theme_g2_39">漿果紅暈</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">霓虹</string>

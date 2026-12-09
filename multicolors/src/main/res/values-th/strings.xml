@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">เลือกธีม</string>
     <string name="mc_manage_themes">จัดการธีม</string>
     <string name="mc_edit">แก้ไข</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ฟ้าหม่น</string>
     <string name="mc_theme_g2_18">สวนมะกอก</string>
     <string name="mc_theme_g2_19">กุหลาบพาสเทล</string>
-    <string name="mc_theme_g2_20">ถ่านคลาสสิก</string>
-    <string name="mc_theme_g2_21">ไวน์ออบซิเดียน</string>
-    <string name="mc_theme_g2_22">ป่ายามค่ำคืน</string>
-    <string name="mc_theme_g2_23">กรมท่าเที่ยงคืน</string>
-    <string name="mc_theme_g2_24">เงาสีชาด</string>
-    <string name="mc_theme_g2_25">ไพลินยามเย็น</string>
-    <string name="mc_theme_g2_26">มะกอกและพลัม</string>
-    <string name="mc_theme_g2_27">ถ่านมอดสนิท</string>
-    <string name="mc_theme_g2_28">บรอนซ์อบอุ่น</string>
-    <string name="mc_theme_g2_29">สนและทองแดง</string>
-    <string name="mc_theme_g2_31">เขียวเสจเข้ม</string>
-    <string name="mc_theme_g2_32">พลัมยามสลัว</string>
-    <string name="mc_theme_g2_33">ม่วงราตรี</string>
-    <string name="mc_theme_g2_34">กุหลาบโกโก้</string>
-    <string name="mc_theme_g2_35">พีชมหาสมุทร</string>
-    <string name="mc_theme_g2_36">มรกตอมม่วง</string>
-    <string name="mc_theme_g2_37">ปะการังเหล็ก</string>
-    <string name="mc_theme_g2_38">ลาเวนเดอร์กราไฟต์</string>
-    <string name="mc_theme_g2_39">เบอร์รีเขินอาย</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">นีออน</string>

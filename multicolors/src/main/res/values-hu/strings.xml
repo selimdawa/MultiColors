@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Téma kiválasztása</string>
     <string name="mc_manage_themes">Témák kezelése</string>
     <string name="mc_edit">Szerkesztés</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Poros kék</string>
     <string name="mc_theme_g2_18">Olajfa kert</string>
     <string name="mc_theme_g2_19">Pasztell rózsa</string>
-    <string name="mc_theme_g2_20">Rusztikus faszén</string>
-    <string name="mc_theme_g2_21">Borvörös obszidián</string>
-    <string name="mc_theme_g2_22">Erdei éjszaka</string>
-    <string name="mc_theme_g2_23">Éjfél kék</string>
-    <string name="mc_theme_g2_24">Bíbor árnyék</string>
-    <string name="mc_theme_g2_25">Szafír szürkület</string>
-    <string name="mc_theme_g2_26">Olajfa szilva</string>
-    <string name="mc_theme_g2_27">Izzó parázs</string>
-    <string name="mc_theme_g2_28">Meleg bronz</string>
-    <string name="mc_theme_g2_29">Fenyő és réz</string>
-    <string name="mc_theme_g2_31">Sötét zsálya</string>
-    <string name="mc_theme_g2_32">Szürkületi szilva</string>
-    <string name="mc_theme_g2_33">Éjszakai ibolya</string>
-    <string name="mc_theme_g2_34">Kakaó rózsa</string>
-    <string name="mc_theme_g2_35">Óceáni őszibarack</string>
-    <string name="mc_theme_g2_36">Smaragd mályva</string>
-    <string name="mc_theme_g2_37">Acél korall</string>
-    <string name="mc_theme_g2_38">Grafit levendula</string>
-    <string name="mc_theme_g2_39">Erdei gyümölcs pír</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

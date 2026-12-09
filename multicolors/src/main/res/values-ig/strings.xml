@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Họrọ Isiokwu</string>
     <string name="mc_manage_themes">Jikwaa Isiokwu</string>
     <string name="mc_edit">Kọọ</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Anụnụ Uzuzu</string>
     <string name="mc_theme_g2_18">Ubi Olive</string>
     <string name="mc_theme_g2_19">Rose Pastel</string>
-    <string name="mc_theme_g2_20">Igbudụ Ọkụ</string>
-    <string name="mc_theme_g2_21">Obsidian Mmanya</string>
-    <string name="mc_theme_g2_22">Abalị Ọhịa</string>
-    <string name="mc_theme_g2_23">Anụnụ Etiti Abalị</string>
-    <string name="mc_theme_g2_24">Ndo Mba Mba</string>
-    <string name="mc_theme_g2_25">Mgbede Safir</string>
-    <string name="mc_theme_g2_26">Olive na Plum</string>
-    <string name="mc_theme_g2_27">Ịhịhịa Ọkụ</string>
-    <string name="mc_theme_g2_28">Ọla Bronze Na-ekpo Ọkụ</string>
-    <string name="mc_theme_g2_29">Pine na Ọla Kọpa</string>
-    <string name="mc_theme_g2_31">Sage Ọchịchịrị</string>
-    <string name="mc_theme_g2_32">Plum Mgbede</string>
-    <string name="mc_theme_g2_33">Violet Abalị</string>
-    <string name="mc_theme_g2_34">Rose Koko</string>
-    <string name="mc_theme_g2_35">Peach Osimiri</string>
-    <string name="mc_theme_g2_36">Emerald Mauve</string>
-    <string name="mc_theme_g2_37">Coral Ígwè</string>
-    <string name="mc_theme_g2_38">Lavender Grafait</string>
-    <string name="mc_theme_g2_39">Uhie Beri</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Niyon</string>

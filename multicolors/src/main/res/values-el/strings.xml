@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Επιλογή θέματος</string>
     <string name="mc_manage_themes">Διαχείριση θεμάτων</string>
     <string name="mc_edit">Επεξεργασία</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Σκονισμένο μπλε</string>
     <string name="mc_theme_g2_18">Ελαιώνας</string>
     <string name="mc_theme_g2_19">Παστέλ τριαντάφυλλο</string>
-    <string name="mc_theme_g2_20">Ρουστίκ κάρβουνο</string>
-    <string name="mc_theme_g2_21">Οψιδιανός κρασιού</string>
-    <string name="mc_theme_g2_22">Νύχτα στο δάσος</string>
-    <string name="mc_theme_g2_23">Μεσονύχτιο ναυτικό μπλε</string>
-    <string name="mc_theme_g2_24">Κατακόκκινη σκιά</string>
-    <string name="mc_theme_g2_25">Δειλινό σαπφείρου</string>
-    <string name="mc_theme_g2_26">Ελιά και δαμάσκηνο</string>
-    <string name="mc_theme_g2_27">Καμμένο κάρβουνο</string>
-    <string name="mc_theme_g2_28">Θερμός μπρούντζος</string>
-    <string name="mc_theme_g2_29">Πεύκο και χαλκός</string>
-    <string name="mc_theme_g2_31">Σκούρο φασκόμηλο</string>
-    <string name="mc_theme_g2_32">Δειλινό δαμάσκηνο</string>
-    <string name="mc_theme_g2_33">Νυχτερινή βιολέτα</string>
-    <string name="mc_theme_g2_34">Τριαντάφυλλο κακάο</string>
-    <string name="mc_theme_g2_35">Ωκεάνιο ροδάκινο</string>
-    <string name="mc_theme_g2_36">Σμαραγδένιο μωβ</string>
-    <string name="mc_theme_g2_37">Ατσάλινο κοράλλι</string>
-    <string name="mc_theme_g2_38">Γραφίτης λεβάντα</string>
-    <string name="mc_theme_g2_39">Κόκκινο μούρο</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Νέον</string>

@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">テーマを選択</string>
     <string name="mc_manage_themes">テーマの管理</string>
     <string name="mc_edit">編集</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ダスティブルー</string>
     <string name="mc_theme_g2_18">オリーブガーデン</string>
     <string name="mc_theme_g2_19">パステルローズ</string>
-    <string name="mc_theme_g2_20">ラスティックチャコール</string>
-    <string name="mc_theme_g2_21">ワインオブシディアン</string>
-    <string name="mc_theme_g2_22">フォレストナイト</string>
-    <string name="mc_theme_g2_23">ミッドナイトネイビー</string>
-    <string name="mc_theme_g2_24">クリムゾンシャドウ</string>
-    <string name="mc_theme_g2_25">サファイアダスク</string>
-    <string name="mc_theme_g2_26">オリーブプラム</string>
-    <string name="mc_theme_g2_27">バーントエンバー</string>
-    <string name="mc_theme_g2_28">ウォームブロンズ</string>
-    <string name="mc_theme_g2_29">パインカッパー</string>
-    <string name="mc_theme_g2_31">ダークセージ</string>
-    <string name="mc_theme_g2_32">トワイライトプラム</string>
-    <string name="mc_theme_g2_33">ナイトバイオレット</string>
-    <string name="mc_theme_g2_34">ココアローズ</string>
-    <string name="mc_theme_g2_35">オーシャニックピーチ</string>
-    <string name="mc_theme_g2_36">エメラルドモーブ</string>
-    <string name="mc_theme_g2_37">スチールコーラル</string>
-    <string name="mc_theme_g2_38">グラファイトラベンダー</string>
-    <string name="mc_theme_g2_39">ベリーブラッシュ</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">ネオン</string>

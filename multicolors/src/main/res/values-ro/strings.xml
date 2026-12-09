@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Selectați tema</string>
     <string name="mc_manage_themes">Administrare teme</string>
     <string name="mc_edit">Editare</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Albastru prăfuit</string>
     <string name="mc_theme_g2_18">Grădină de măslini</string>
     <string name="mc_theme_g2_19">Trandafir pastel</string>
-    <string name="mc_theme_g2_20">Cărbune rustic</string>
-    <string name="mc_theme_g2_21">Obsidian vișiniu</string>
-    <string name="mc_theme_g2_22">Noapte în pădure</string>
-    <string name="mc_theme_g2_23">Bleumarin de miezul nopții</string>
-    <string name="mc_theme_g2_24">Umbră carmină</string>
-    <string name="mc_theme_g2_25">Amurg de safir</string>
-    <string name="mc_theme_g2_26">Măslină și prună</string>
-    <string name="mc_theme_g2_27">Jar ars</string>
-    <string name="mc_theme_g2_28">Bronz cald</string>
-    <string name="mc_theme_g2_29">Pin și cupru</string>
-    <string name="mc_theme_g2_31">Salvie închisă</string>
-    <string name="mc_theme_g2_32">Prună de amurg</string>
-    <string name="mc_theme_g2_33">Violet de noapte</string>
-    <string name="mc_theme_g2_34">Trandafir cacao</string>
-    <string name="mc_theme_g2_35">Piersică oceanică</string>
-    <string name="mc_theme_g2_36">Smarald mov</string>
-    <string name="mc_theme_g2_37">Coral de oțel</string>
-    <string name="mc_theme_g2_38">Levănțică grafit</string>
-    <string name="mc_theme_g2_39">Ruj de fructe de pădure</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

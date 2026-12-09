@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">থিম নির্বাচন করুন</string>
     <string name="mc_manage_themes">থিম পরিচালনা করুন</string>
     <string name="mc_edit">সম্পাদনা</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ধূলিমলিন নীল</string>
     <string name="mc_theme_g2_18">জলপাই বাগান</string>
     <string name="mc_theme_g2_19">প্যাস্টেল গোলাপ</string>
-    <string name="mc_theme_g2_20">গ্রাম্য কয়লা</string>
-    <string name="mc_theme_g2_21">ওয়াইন অবসিডিয়ান</string>
-    <string name="mc_theme_g2_22">বনের রাত</string>
-    <string name="mc_theme_g2_23">মধ্যরাতের নেভি</string>
-    <string name="mc_theme_g2_24">গাঢ় লাল ছায়া</string>
-    <string name="mc_theme_g2_25">নীলা গোধূলি</string>
-    <string name="mc_theme_g2_26">জলপাই প্লাম</string>
-    <string name="mc_theme_g2_27">পোড়া অঙ্গার</string>
-    <string name="mc_theme_g2_28">উষ্ণ ব্রোঞ্জ</string>
-    <string name="mc_theme_g2_29">পাইন তামা</string>
-    <string name="mc_theme_g2_31">গাঢ় সেজ</string>
-    <string name="mc_theme_g2_32">গোধূলির প্লাম</string>
-    <string name="mc_theme_g2_33">রাতের বায়োলেট</string>
-    <string name="mc_theme_g2_34">কোকো গোলাপ</string>
-    <string name="mc_theme_g2_35">সামুদ্রিক পিচ</string>
-    <string name="mc_theme_g2_36">পান্না মাউভ</string>
-    <string name="mc_theme_g2_37">ইস্পাত প্রবাল</string>
-    <string name="mc_theme_g2_38">গ্রাফাইট ল্যাভেন্ডার</string>
-    <string name="mc_theme_g2_39">বেরি ব্লাশ</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">নিয়ন</string>

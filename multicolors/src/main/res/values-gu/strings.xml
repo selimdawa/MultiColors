@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">થીમ પસંદ કરો</string>
     <string name="mc_manage_themes">થીમ્સ સંચાલિત કરો</string>
     <string name="mc_edit">સંપાદિત કરો</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ધૂંધળો વાદળી</string>
     <string name="mc_theme_g2_18">જૈતુન બગીચો</string>
     <string name="mc_theme_g2_19">પેસ્ટલ ગુલાબ</string>
-    <string name="mc_theme_g2_20">કોલસો</string>
-    <string name="mc_theme_g2_21">વાઇન ઓબ્સિડિયન</string>
-    <string name="mc_theme_g2_22">જંગલની રાત</string>
-    <string name="mc_theme_g2_23">મધ્યરાત્રિ નેવી</string>
-    <string name="mc_theme_g2_24">ઘેરો લાલ પડછાયો</string>
-    <string name="mc_theme_g2_25">નીલમ સંધ્યા</string>
-    <string name="mc_theme_g2_26">ઓલિવ પ્લમ</string>
-    <string name="mc_theme_g2_27">બળતો અંગારો</string>
-    <string name="mc_theme_g2_28">હૂંફાળું કાંસું</string>
-    <string name="mc_theme_g2_29">પાઈન તાંબુ</string>
-    <string name="mc_theme_g2_31">ઘેરો સેજ</string>
-    <string name="mc_theme_g2_32">સંધ્યા આલુ</string>
-    <string name="mc_theme_g2_33">રાતનો જાંબલી</string>
-    <string name="mc_theme_g2_34">કોકો ગુલાબ</string>
-    <string name="mc_theme_g2_35">સમુદ્રી પીચ</string>
-    <string name="mc_theme_g2_36">પન્ના મોવ</string>
-    <string name="mc_theme_g2_37">સ્ટીલ પરવાળું</string>
-    <string name="mc_theme_g2_38">ગ્રેફાઇટ લેવેન્ડર</string>
-    <string name="mc_theme_g2_39">બેરી લાલી</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">નિયોન</string>

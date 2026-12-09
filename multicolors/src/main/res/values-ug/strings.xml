@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">ئۇسلۇب تاللاش</string>
     <string name="mc_manage_themes">ئۇسلۇبلارنى باشقۇرۇش</string>
     <string name="mc_edit">تەھرىرلەش</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">چاڭ-توزانلىق كۆك</string>
     <string name="mc_theme_g2_18">زەيتۇن بېغى</string>
     <string name="mc_theme_g2_19">پاستېل قىزىلگۈل</string>
-    <string name="mc_theme_g2_20">ياغاچ كۆمۈرى</string>
-    <string name="mc_theme_g2_21">شاراب ئوبسىدىيان</string>
-    <string name="mc_theme_g2_22">ورمان كېچىسى</string>
-    <string name="mc_theme_g2_23">يېرىم كېچە كۆكى</string>
-    <string name="mc_theme_g2_24">قېنىق قىزىل كۆلەڭگە</string>
-    <string name="mc_theme_g2_25">ياقۇت ەكىس كېچىسى</string>
-    <string name="mc_theme_g2_26">زەيتۇن ئۆرۈك</string>
-    <string name="mc_theme_g2_27">كۆيگەن چوغ</string>
-    <string name="mc_theme_g2_28">ئىسسىق برونزا</string>
-    <string name="mc_theme_g2_29">قارشىغاي ۋە مىس</string>
-    <string name="mc_theme_g2_31">توق سەيجى</string>
-    <string name="mc_theme_g2_32">كەچلىك ئۆرۈك</string>
-    <string name="mc_theme_g2_33">كېچىدىكى بىنەپشە</string>
-    <string name="mc_theme_g2_34">كوكۇس قىزىلگۈل</string>
-    <string name="mc_theme_g2_35">ئوكيان شاپتۇلى</string>
-    <string name="mc_theme_g2_36">زۇمرەت موۋ</string>
-    <string name="mc_theme_g2_37">پولات مارجان</string>
-    <string name="mc_theme_g2_38">گرافىت لاۋاندا</string>
-    <string name="mc_theme_g2_39">بېرى قىزىلى</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نېئون</string>

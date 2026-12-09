@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Chọn chủ đề</string>
     <string name="mc_manage_themes">Quản lý chủ đề</string>
     <string name="mc_edit">Chỉnh sửa</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Xanh bụi</string>
     <string name="mc_theme_g2_18">Vườn ô liu</string>
     <string name="mc_theme_g2_19">Hồng nhạt</string>
-    <string name="mc_theme_g2_20">Than mộc mạc</string>
-    <string name="mc_theme_g2_21">Hắc diệu thạch đỏ</string>
-    <string name="mc_theme_g2_22">Đêm rừng rậm</string>
-    <string name="mc_theme_g2_23">Xanh thẫm nửa đêm</string>
-    <string name="mc_theme_g2_24">Bóng đỏ thẫm</string>
-    <string name="mc_theme_g2_25">Chiều Sapphire</string>
-    <string name="mc_theme_g2_26">Mận ô liu</string>
-    <string name="mc_theme_g2_27">Than hồng rực</string>
-    <string name="mc_theme_g2_28">Đồng thau ấm</string>
-    <string name="mc_theme_g2_29">Thông và đồng</string>
-    <string name="mc_theme_g2_31">Xanh xám thẫm</string>
-    <string name="mc_theme_g2_32">Mận chạng vạng</string>
-    <string name="mc_theme_g2_33">Tím đêm</string>
-    <string name="mc_theme_g2_34">Hồng Ca cao</string>
-    <string name="mc_theme_g2_35">Đào biển</string>
-    <string name="mc_theme_g2_36">Ngọc lục bảo tím nhạt</string>
-    <string name="mc_theme_g2_37">San hô thép</string>
-    <string name="mc_theme_g2_38">Oải hương đá mịn</string>
-    <string name="mc_theme_g2_39">Ứng đỏ quả mộng</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

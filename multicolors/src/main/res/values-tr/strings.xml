@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Tema Seç</string>
     <string name="mc_manage_themes">Temaları Yönet</string>
     <string name="mc_edit">Düzenle</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Tozlu Mavi</string>
     <string name="mc_theme_g2_18">Zeytin Bahçesi</string>
     <string name="mc_theme_g2_19">Pastel Gül</string>
-    <string name="mc_theme_g2_20">Rustik Kömür</string>
-    <string name="mc_theme_g2_21">Şarap Obsidyeni</string>
-    <string name="mc_theme_g2_22">Orman Gecesi</string>
-    <string name="mc_theme_g2_23">Gece Yarısı Lacivert</string>
-    <string name="mc_theme_g2_24">Koyu Kırmızı Gölge</string>
-    <string name="mc_theme_g2_25">Safir Alacakaranlık</string>
-    <string name="mc_theme_g2_26">Zeytin Mürdüm</string>
-    <string name="mc_theme_g2_27">Yanık Kor</string>
-    <string name="mc_theme_g2_28">Sıcak Bronz</string>
-    <string name="mc_theme_g2_29">Çam ve Bakır</string>
-    <string name="mc_theme_g2_31">Koyu Adaçayı</string>
-    <string name="mc_theme_g2_32">Alacakaranlık Mürdüm</string>
-    <string name="mc_theme_g2_33">Gece Menekşesi</string>
-    <string name="mc_theme_g2_34">Kakaolu Gül</string>
-    <string name="mc_theme_g2_35">Okyanus Şeftalisi</string>
-    <string name="mc_theme_g2_36">Zümrüt Eflatun</string>
-    <string name="mc_theme_g2_37">Çelik Mercan</string>
-    <string name="mc_theme_g2_38">Grafit Lavanta</string>
-    <string name="mc_theme_g2_39">Böğürtlen Allığı</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Выбор темы</string>
     <string name="mc_manage_themes">Управление темами</string>
     <string name="mc_edit">Изменить</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Пыльно-синий</string>
     <string name="mc_theme_g2_18">Оливковый сад</string>
     <string name="mc_theme_g2_19">Пастельная роза</string>
-    <string name="mc_theme_g2_20">Древесный уголь</string>
-    <string name="mc_theme_g2_21">Винный обсидиан</string>
-    <string name="mc_theme_g2_22">Лесная ночь</string>
-    <string name="mc_theme_g2_23">Полночный темно-синий</string>
-    <string name="mc_theme_g2_24">Багровая тень</string>
-    <string name="mc_theme_g2_25">Сапфировые сумерки</string>
-    <string name="mc_theme_g2_26">Оливковая слива</string>
-    <string name="mc_theme_g2_27">Горящий уголь</string>
-    <string name="mc_theme_g2_28">Теплая бронза</string>
-    <string name="mc_theme_g2_29">Сосна и медь</string>
-    <string name="mc_theme_g2_31">Темный шалфей</string>
-    <string name="mc_theme_g2_32">Сумеречная слива</string>
-    <string name="mc_theme_g2_33">Ночная фиалка</string>
-    <string name="mc_theme_g2_34">Какао-роза</string>
-    <string name="mc_theme_g2_35">Океанический персик</string>
-    <string name="mc_theme_g2_36">Изумрудный розово-лиловый</string>
-    <string name="mc_theme_g2_37">Стальной Коралл</string>
-    <string name="mc_theme_g2_38">Графитовая лаванда</string>
-    <string name="mc_theme_g2_39">Ягодный румянец</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>

@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Yan Àkòrí</string>
     <string name="mc_manage_themes">Àkóso Àwọn Àkòrí</string>
     <string name="mc_edit">Àtúnṣe</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Aró Ekuru</string>
     <string name="mc_theme_g2_18">Ọgbà Òróró</string>
     <string name="mc_theme_g2_19">Rọ́ọ̀sì Pastel</string>
-    <string name="mc_theme_g2_20">Eérú Igbó</string>
-    <string name="mc_theme_g2_21">Òkúta Wáìnì</string>
-    <string name="mc_theme_g2_22">Òru Igbó</string>
-    <string name="mc_theme_g2_23">Aró Òru Pátápátá</string>
-    <string name="mc_theme_g2_24">Iji Pupa</string>
-    <string name="mc_theme_g2_25">Àṣálẹ́ Safire</string>
-    <string name="mc_theme_g2_26">Olifi ati Plum</string>
-    <string name="mc_theme_g2_27">Eyín Iná gbigbona</string>
-    <string name="mc_theme_g2_28">Idẹ Gbona</string>
-    <string name="mc_theme_g2_29">Pine ati Baba</string>
-    <string name="mc_theme_g2_31">Sage Dúdú</string>
-    <string name="mc_theme_g2_32">Plum Àṣálẹ́</string>
-    <string name="mc_theme_g2_33">Violet Òru</string>
-    <string name="mc_theme_g2_34">Rọ́ọ̀sì Koko</string>
-    <string name="mc_theme_g2_35">Èso Píìṣì Òkun</string>
-    <string name="mc_theme_g2_36">Emerald Mauve</string>
-    <string name="mc_theme_g2_37">Korali Irin</string>
-    <string name="mc_theme_g2_38">Lavender Grafaiti</string>
-    <string name="mc_theme_g2_39">Pupa Beri</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neoni</string>

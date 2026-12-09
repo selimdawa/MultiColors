@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">تیم غوره کړئ</string>
     <string name="mc_manage_themes">تیمونه اداره کړئ</string>
     <string name="mc_edit">سمول</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">دوړې آبي</string>
     <string name="mc_theme_g2_18">د زیتون باغ</string>
     <string name="mc_theme_g2_19">پاسټل ګلاب</string>
-    <string name="mc_theme_g2_20">سکاره</string>
-    <string name="mc_theme_g2_21">شرابي ډبره</string>
-    <string name="mc_theme_g2_22">د ځنګل شپه</string>
-    <string name="mc_theme_g2_23">د نیمې شپې نیوي</string>
-    <string name="mc_theme_g2_24">سره سیوری</string>
-    <string name="mc_theme_g2_25">د یاقوت شفق</string>
-    <string name="mc_theme_g2_26">زیتون او آلوبخارا</string>
-    <string name="mc_theme_g2_27">سوځېدلی سکروټی</string>
-    <string name="mc_theme_g2_28">ګرم برونز</string>
-    <string name="mc_theme_g2_29">صنوبر او مس</string>
-    <string name="mc_theme_g2_31">تاریک سیج</string>
-    <string name="mc_theme_g2_32">د ماښام آلوبخارا</string>
-    <string name="mc_theme_g2_33">د شپې بنفشه</string>
-    <string name="mc_theme_g2_34">د کاکاو ګلاب</string>
-    <string name="mc_theme_g2_35">سمندري شفتالو</string>
-    <string name="mc_theme_g2_36">زمردی موو</string>
-    <string name="mc_theme_g2_37">سخت مرجان</string>
-    <string name="mc_theme_g2_38">ګرافایټ لیوینډر</string>
-    <string name="mc_theme_g2_39">د بیری بلش</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نیون</string>

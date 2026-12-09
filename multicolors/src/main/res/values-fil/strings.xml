@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Pumili ng Tema</string>
     <string name="mc_manage_themes">Pamahalaan ang mga Tema</string>
     <string name="mc_edit">I-edit</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Maputing Asul</string>
     <string name="mc_theme_g2_18">Halaman ng Olibo</string>
     <string name="mc_theme_g2_19">Pastel na Rosas</string>
-    <string name="mc_theme_g2_20">Rustikong Uling</string>
-    <string name="mc_theme_g2_21">Bino Obsidian</string>
-    <string name="mc_theme_g2_22">Gabi sa Gubat</string>
-    <string name="mc_theme_g2_23">Hatinggabi na Navy</string>
-    <string name="mc_theme_g2_24">Madilim na Pula Anino</string>
-    <string name="mc_theme_g2_25">Dapithapon ng Safiro</string>
-    <string name="mc_theme_g2_26">Oliba at Pruno</string>
-    <string name="mc_theme_g2_27">Puspos na Baga</string>
-    <string name="mc_theme_g2_28">Mainit na Bronse</string>
-    <string name="mc_theme_g2_29">Pino at Tanso</string>
-    <string name="mc_theme_g2_31">Madilim na Sage</string>
-    <string name="mc_theme_g2_32">Dapithapon ng Pruno</string>
-    <string name="mc_theme_g2_33">Biyoleta sa Gabi</string>
-    <string name="mc_theme_g2_34">Koko Rosas</string>
-    <string name="mc_theme_g2_35">Peras ng Karagatan</string>
-    <string name="mc_theme_g2_36">Esmeralda Mauve</string>
-    <string name="mc_theme_g2_37">Bakal na Kural</string>
-    <string name="mc_theme_g2_38">Grapayt Labenderya</string>
-    <string name="mc_theme_g2_39">Pulang Beri</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

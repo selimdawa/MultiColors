@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Mavzuni tanlang</string>
     <string name="mc_manage_themes">Mavzularni boshqarish</string>
     <string name="mc_edit">Tahrirlash</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Changli koʻk</string>
     <string name="mc_theme_g2_18">Zaytun bogʻi</string>
     <string name="mc_theme_g2_19">Pastel atirgul</string>
-    <string name="mc_theme_g2_20">Yogʻoch koʻmiri</string>
-    <string name="mc_theme_g2_21">Vino obsidiani</string>
-    <string name="mc_theme_g2_22">Oʻrmon tuni</string>
-    <string name="mc_theme_g2_23">Yarim tun koʻki</string>
-    <string name="mc_theme_g2_24">Toʻq qizil soya</string>
-    <string name="mc_theme_g2_25">Safir gʻurubi</string>
-    <string name="mc_theme_g2_26">Zaytun olxori</string>
-    <string name="mc_theme_g2_27">Yonayotgan choʻgʻ</string>
-    <string name="mc_theme_g2_28">Issiq bronza</string>
-    <string name="mc_theme_g2_29">Qaragʻay va mis</string>
-    <string name="mc_theme_g2_31">Toʻq adaçay</string>
-    <string name="mc_theme_g2_32">Gʻurub olxori</string>
-    <string name="mc_theme_g2_33">Tun binafshasi</string>
-    <string name="mc_theme_g2_34">Kakao atirguli</string>
-    <string name="mc_theme_g2_35">Okean shaftolisi</string>
-    <string name="mc_theme_g2_36">Zumrad mov</string>
-    <string name="mc_theme_g2_37">Pulat marjon</string>
-    <string name="mc_theme_g2_38">Grafit lavanda</string>
-    <string name="mc_theme_g2_39">Mevalar qizilligi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

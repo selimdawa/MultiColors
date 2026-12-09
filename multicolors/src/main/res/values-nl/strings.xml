@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Thema selecteren</string>
     <string name="mc_manage_themes">Thema\'s beheren</string>
     <string name="mc_edit">Bewerken</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Stoffig Blauw</string>
     <string name="mc_theme_g2_18">Olijftuin</string>
     <string name="mc_theme_g2_19">Pastelroos</string>
-    <string name="mc_theme_g2_20">Rustiek Houtskool</string>
-    <string name="mc_theme_g2_21">Wijn Obsidian</string>
-    <string name="mc_theme_g2_22">Bosnacht</string>
-    <string name="mc_theme_g2_23">Middernacht Marineblauw</string>
-    <string name="mc_theme_g2_24">Kermisrood Schaduw</string>
-    <string name="mc_theme_g2_25">Saffier Schemering</string>
-    <string name="mc_theme_g2_26">Olijf Pruim</string>
-    <string name="mc_theme_g2_27">Verbrande Sintel</string>
-    <string name="mc_theme_g2_28">Warm Brons</string>
-    <string name="mc_theme_g2_29">Den en Koper</string>
-    <string name="mc_theme_g2_31">Donkere Salie</string>
-    <string name="mc_theme_g2_32">Schemer Pruim</string>
-    <string name="mc_theme_g2_33">Nacht Violet</string>
-    <string name="mc_theme_g2_34">Cacao Roos</string>
-    <string name="mc_theme_g2_35">Oceanische Perzik</string>
-    <string name="mc_theme_g2_36">Smaragd Mauve</string>
-    <string name="mc_theme_g2_37">Staal Koraal</string>
-    <string name="mc_theme_g2_38">Grafiet Lavendel</string>
-    <string name="mc_theme_g2_39">Bessen Bloos</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

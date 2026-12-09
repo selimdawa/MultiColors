@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Valitse teema</string>
     <string name="mc_manage_themes">Hallitse teemoja</string>
     <string name="mc_edit">Muokkaa</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Pölyinen sininen</string>
     <string name="mc_theme_g2_18">Oliivipuutarha</string>
     <string name="mc_theme_g2_19">Pastelliruusu</string>
-    <string name="mc_theme_g2_20">Maalaissysi</string>
-    <string name="mc_theme_g2_21">Viiniobsidiaani</string>
-    <string name="mc_theme_g2_22">Metsäyö</string>
-    <string name="mc_theme_g2_23">Keskiyön laivastonsininen</string>
-    <string name="mc_theme_g2_24">Karfunkelin varjo</string>
-    <string name="mc_theme_g2_25">Safiirin hämärä</string>
-    <string name="mc_theme_g2_26">Oliiviluumu</string>
-    <string name="mc_theme_g2_27">Palanut hiolos</string>
-    <string name="mc_theme_g2_28">Lämmin pronssi</string>
-    <string name="mc_theme_g2_29">Mänty ja kupari</string>
-    <string name="mc_theme_g2_31">Tumma salvia</string>
-    <string name="mc_theme_g2_32">Hämärä luumu</string>
-    <string name="mc_theme_g2_33">Yöorvokki</string>
-    <string name="mc_theme_g2_34">Kaakaoruusu</string>
-    <string name="mc_theme_g2_35">Valtameren persikka</string>
-    <string name="mc_theme_g2_36">Smaragdi mauve</string>
-    <string name="mc_theme_g2_37">Teräskoralli</string>
-    <string name="mc_theme_g2_38">Grafittilaventeli</string>
-    <string name="mc_theme_g2_39">Marjapuna</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

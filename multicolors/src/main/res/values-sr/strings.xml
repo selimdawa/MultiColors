@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Изаберите тему</string>
     <string name="mc_manage_themes">Управљање темама</string>
     <string name="mc_edit">Уреди</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Димно плава</string>
     <string name="mc_theme_g2_18">Маслињак</string>
     <string name="mc_theme_g2_19">Пастелна ружа</string>
-    <string name="mc_theme_g2_20">Дрвени угаљ</string>
-    <string name="mc_theme_g2_21">Вински обсидијан</string>
-    <string name="mc_theme_g2_22">Шумска ноћ</string>
-    <string name="mc_theme_g2_23">Поноћно тегет плава</string>
-    <string name="mc_theme_g2_24">Пурпурна сенка</string>
-    <string name="mc_theme_g2_25">Сафирни сумрак</string>
-    <string name="mc_theme_g2_26">Маслинаста шљива</string>
-    <string name="mc_theme_g2_27">Изгорели жар</string>
-    <string name="mc_theme_g2_28">Топла бронза</string>
-    <string name="mc_theme_g2_29">Бор и бакар</string>
-    <string name="mc_theme_g2_31">Тамна жалфија</string>
-    <string name="mc_theme_g2_32">Сумрачна шљива</string>
-    <string name="mc_theme_g2_33">Ноћна љубичица</string>
-    <string name="mc_theme_g2_34">Какао ружа</string>
-    <string name="mc_theme_g2_35">Океанска бресква</string>
-    <string name="mc_theme_g2_36">Смарагдна розељубичаста</string>
-    <string name="mc_theme_g2_37">Челични корал</string>
-    <string name="mc_theme_g2_38">Графитна лаванда</string>
-    <string name="mc_theme_g2_39">Воћно руменило</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>

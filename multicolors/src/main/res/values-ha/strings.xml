@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Zabi Jigo</string>
     <string name="mc_manage_themes">Ciyar da Jigogi</string>
     <string name="mc_edit">Gyara</string>
@@ -39,26 +39,7 @@
     <string name="mc_theme_g2_17">Shudi Mai Kura</string>
     <string name="mc_theme_g2_18">Gonar Zaitun</string>
     <string name="mc_theme_g2_19">Furen Rose Mai Taushi</string>
-    <string name="mc_theme_g2_20">Gawurtaccen Kwal</string>
-    <string name="mc_theme_g2_21">Dutsen Inabi</string>
-    <string name="mc_theme_g2_22">Daren Daji</string>
-    <string name="mc_theme_g2_23">Shudin Tsakiyar Dare</string>
-    <string name="mc_theme_g2_24">Inuwar Jini</string>
-    <string name="mc_theme_g2_25">Alamar Safir</string>
-    <string name="mc_theme_g2_26">Zaitun da Plum</string>
-    <string name="mc_theme_g2_27">Kwal Mai Konewa</string>
-    <string name="mc_theme_g2_28">Tagulla Mai Dumi</string>
-    <string name="mc_theme_g2_29">Pain da Tagulla</string>
-    <string name="mc_theme_g2_31">Sage Mai Duhu</string>
-    <string name="mc_theme_g2_32">Duhun Plum</string>
-    <string name="mc_theme_g2_33">Violet din Dare</string>
-    <string name="mc_theme_g2_34">Rose din Koko</string>
-    <string name="mc_theme_g2_35">Pich din Teku</string>
-    <string name="mc_theme_g2_36">Zamarrad Mauve</string>
 
-    <string name="mc_theme_g2_37">Coral din Karfe</string>
-    <string name="mc_theme_g2_38">Lavender din Grafait</string>
-    <string name="mc_theme_g2_39">Berri Mai Ja</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Niyon</string>

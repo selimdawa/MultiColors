@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Wybierz motyw</string>
     <string name="mc_manage_themes">Zarządzaj motywami</string>
     <string name="mc_edit">Edytuj</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Zakurzony Niebieski</string>
     <string name="mc_theme_g2_18">Gaj Oliwny</string>
     <string name="mc_theme_g2_19">Pastelowa Róż</string>
-    <string name="mc_theme_g2_20">Rustykalny Węgiel</string>
-    <string name="mc_theme_g2_21">Winny Obsydian</string>
-    <string name="mc_theme_g2_22">Leśna Noc</string>
-    <string name="mc_theme_g2_23">Północny Granat</string>
-    <string name="mc_theme_g2_24">Karmazynowy Cień</string>
-    <string name="mc_theme_g2_25">Szafirowy Zmierzch</string>
-    <string name="mc_theme_g2_26">Oliwkowa Śliwka</string>
-    <string name="mc_theme_g2_27">Płonący Żar</string>
-    <string name="mc_theme_g2_28">Ciepły Brąz</string>
-    <string name="mc_theme_g2_29">Sosna i Miedź</string>
-    <string name="mc_theme_g2_31">Ciemna Szałwia</string>
-    <string name="mc_theme_g2_32">Zimowa Śliwka</string>
-    <string name="mc_theme_g2_33">Nocny Fiołek</string>
-    <string name="mc_theme_g2_34">Kakaowa Róża</string>
-    <string name="mc_theme_g2_35">Oceaniczna Brzoskwinia</string>
-    <string name="mc_theme_g2_36">Szmaragdowy Fiołkoworóżowy</string>
-    <string name="mc_theme_g2_37">Stalowy Koral</string>
-    <string name="mc_theme_g2_38">Grafitowa Lawenda</string>
-    <string name="mc_theme_g2_39">Jagodowy Rumieniec</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

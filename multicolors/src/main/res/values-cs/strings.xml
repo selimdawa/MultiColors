@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Vybrat motiv</string>
     <string name="mc_manage_themes">Spravovat motivy</string>
     <string name="mc_edit">Upravit</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Kouřová modř</string>
     <string name="mc_theme_g2_18">Olivový háj</string>
     <string name="mc_theme_g2_19">Pastelová růže</string>
-    <string name="mc_theme_g2_20">Rustikální uhlí</string>
-    <string name="mc_theme_g2_21">Vínový obsidián</string>
-    <string name="mc_theme_g2_22">Lesní noc</string>
-    <string name="mc_theme_g2_23">Půlnoční námořní modř</string>
-    <string name="mc_theme_g2_24">Purpurový stín</string>
-    <string name="mc_theme_g2_25">Safírový soumrak</string>
-    <string name="mc_theme_g2_26">Olivová švestka</string>
-    <string name="mc_theme_g2_27">Žhavý uhlík</string>
-    <string name="mc_theme_g2_28">Teplý bronz</string>
-    <string name="mc_theme_g2_29">Borovice a měď</string>
-    <string name="mc_theme_g2_31">Tmavá šalvěj</string>
-    <string name="mc_theme_g2_32">Soumraková švestka</string>
-    <string name="mc_theme_g2_33">Noční fialka</string>
-    <string name="mc_theme_g2_34">Kakaová růže</string>
-    <string name="mc_theme_g2_35">Oceánská broskev</string>
-    <string name="mc_theme_g2_36">Smaragdově fialková</string>
-    <string name="mc_theme_g2_37">Ocelový korál</string>
-    <string name="mc_theme_g2_38">Grafitová levandule</string>
-    <string name="mc_theme_g2_39">Bobulový ruměnec</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

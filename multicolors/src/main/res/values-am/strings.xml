@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">ጭብጥ ይምረጡ</string>
     <string name="mc_manage_themes">ጭብጦችን ያስተዳድሩ</string>
     <string name="mc_edit">አርትዕ</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ትቢያማ ሰማያዊ</string>
     <string name="mc_theme_g2_18">የወይራ አትክልት</string>
     <string name="mc_theme_g2_19">ፓስቴል ጽጌሬዳ</string>
-    <string name="mc_theme_g2_20">ባህላዊ ከሰል</string>
-    <string name="mc_theme_g2_21">የወይን ኦብሲዲያን</string>
-    <string name="mc_theme_g2_22">የጫካ ሌሊት</string>
-    <string name="mc_theme_g2_23">እኩለ ሌሊት ኔቪ</string>
-    <string name="mc_theme_g2_24">ቀይ ጥላ</string>
-    <string name="mc_theme_g2_25">የሳፋየር ምሽት</string>
-    <string name="mc_theme_g2_26">የወይራ ፕለም</string>
-    <string name="mc_theme_g2_27">የነደደ ፍሕም</string>
-    <string name="mc_theme_g2_28">ሞቅ ያለ ነሐስ</string>
-    <string name="mc_theme_g2_29">የጥល់ መዳብ</string>
-    <string name="mc_theme_g2_31">ጥቁር ሴጅ</string>
-    <string name="mc_theme_g2_32">የምሽት ፕለም</string>
-    <string name="mc_theme_g2_33">የሌሊት ቫዮሌት</string>
-    <string name="mc_theme_g2_34">የኮኮዋ ጽጌሬዳ</string>
-    <string name="mc_theme_g2_35">የውቅያኖስ ፒች</string>
-    <string name="mc_theme_g2_36">ኤመራልድ ሞቭ</string>
-    <string name="mc_theme_g2_37">የብረት ኮራል</string>
-    <string name="mc_theme_g2_38">ግራፋይት ላቬንደር</string>
-    <string name="mc_theme_g2_39">የቤሪ ቅላት</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">ኒዮን</string>

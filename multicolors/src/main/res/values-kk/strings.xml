@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Тақырыпты таңдау</string>
     <string name="mc_manage_themes">Тақырыптарды басқару</string>
     <string name="mc_edit">Өңдеу</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Шаңды көк</string>
     <string name="mc_theme_g2_18">Зайтүн бағы</string>
     <string name="mc_theme_g2_19">Пастель раушаны</string>
-    <string name="mc_theme_g2_20">Ағаш көмірі</string>
-    <string name="mc_theme_g2_21">Шарап обсидианы</string>
-    <string name="mc_theme_g2_22">Орман түні</string>
-    <string name="mc_theme_g2_23">Түн ортасы көк</string>
-    <string name="mc_theme_g2_24">Қанық қызыл көлеңке</string>
-    <string name="mc_theme_g2_25">Сапфир ымырты</string>
-    <string name="mc_theme_g2_26">Зайтүн қара өрігі</string>
-    <string name="mc_theme_g2_27">Жанған шоқ</string>
-    <string name="mc_theme_g2_28">Жылы қола</string>
-    <string name="mc_theme_g2_29">Қарағай мен мыс</string>
-    <string name="mc_theme_g2_31">Қара шалфей</string>
-    <string name="mc_theme_g2_32">Ымырт қара өрігі</string>
-    <string name="mc_theme_g2_33">Түн фиалкасы</string>
-    <string name="mc_theme_g2_34">Какао раушаны</string>
-    <string name="mc_theme_g2_35">Мұхит шабдалысы</string>
-    <string name="mc_theme_g2_36">Зүбаржат мов</string>
-    <string name="mc_theme_g2_37">Болат маржан</string>
-    <string name="mc_theme_g2_38">Графит лавандасы</string>
-    <string name="mc_theme_g2_39">Жидек қызылы</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>

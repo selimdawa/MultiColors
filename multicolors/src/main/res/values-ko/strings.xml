@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">테마 선택</string>
     <string name="mc_manage_themes">테마 관리</string>
     <string name="mc_edit">편집</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">더스티 블루</string>
     <string name="mc_theme_g2_18">올리브 가든</string>
     <string name="mc_theme_g2_19">파스텔 로즈</string>
-    <string name="mc_theme_g2_20">러스틱 차콜</string>
-    <string name="mc_theme_g2_21">와인 옵시디언</string>
-    <string name="mc_theme_g2_22">포레스트 나이트</string>
-    <string name="mc_theme_g2_23">미드나잇 네이비</string>
-    <string name="mc_theme_g2_24">크림슨 섀도우</string>
-    <string name="mc_theme_g2_25">사파이어 더스크</string>
-    <string name="mc_theme_g2_26">올리브 플럼</string>
-    <string name="mc_theme_g2_27">번트 엠버</string>
-    <string name="mc_theme_g2_28">웜 브론즈</string>
-    <string name="mc_theme_g2_29">파인 카퍼</string>
-    <string name="mc_theme_g2_31">다크 세이지</string>
-    <string name="mc_theme_g2_32">트와일라잇 플럼</string>
-    <string name="mc_theme_g2_33">나이트 바이올렛</string>
-    <string name="mc_theme_g2_34">코코아 로즈</string>
-    <string name="mc_theme_g2_35">오샤닉 피치</string>
-    <string name="mc_theme_g2_36">에메랄드 모브</string>
-    <string name="mc_theme_g2_37">스틸 코랄</string>
-    <string name="mc_theme_g2_38">그래파이트 라벤더</string>
-    <string name="mc_theme_g2_39">베리 블러시</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">네온</string>

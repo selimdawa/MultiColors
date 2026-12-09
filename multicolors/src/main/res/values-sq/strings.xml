@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Zgjidh temën</string>
     <string name="mc_manage_themes">Menaxho temat</string>
     <string name="mc_edit">Ndrysho</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">E kaltër me pluhur</string>
     <string name="mc_theme_g2_18">Kopsht ullinjsh</string>
     <string name="mc_theme_g2_19">Trëndafil pastel</string>
-    <string name="mc_theme_g2_20">Qymyr fshati</string>
-    <string name="mc_theme_g2_21">Obsidian vere</string>
-    <string name="mc_theme_g2_22">Natë pylli</string>
-    <string name="mc_theme_g2_23">E kaltër e errët mesnate</string>
-    <string name="mc_theme_g2_24">Hije e kuqe e errët</string>
-    <string name="mc_theme_g2_25">Mbrëmje safiri</string>
-    <string name="mc_theme_g2_26">Ulliri dhe kumbulla</string>
-    <string name="mc_theme_g2_27">Thëngjill i djegur</string>
-    <string name="mc_theme_g2_28">Bronz i ngrohtë</string>
-    <string name="mc_theme_g2_29">Pisha dhe bakri</string>
-    <string name="mc_theme_g2_31">Sherebelë e errët</string>
-    <string name="mc_theme_g2_32">Kumbull mbrëmjeje</string>
-    <string name="mc_theme_g2_33">Vjollcë nate</string>
-    <string name="mc_theme_g2_34">Trëndafil kakao</string>
-    <string name="mc_theme_g2_35">Pjeshkë oqeanike</string>
-    <string name="mc_theme_g2_36">Smaragd mauve</string>
-    <string name="mc_theme_g2_37">Koral çeliku</string>
-    <string name="mc_theme_g2_38">Lavandë grafit</string>
-    <string name="mc_theme_g2_39">Skuqje mani</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

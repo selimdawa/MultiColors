@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">थीम चुनें</string>
     <string name="mc_manage_themes">थीम प्रबंधित करें</string>
     <string name="mc_edit">संपादन करें</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">धुंधला नीला</string>
     <string name="mc_theme_g2_18">जैतून का बगीचा</string>
     <string name="mc_theme_g2_19">पेस्टेल गुलाब</string>
-    <string name="mc_theme_g2_20">देहाती कोयला</string>
-    <string name="mc_theme_g2_21">वाइन ऑब्सीडियन</string>
-    <string name="mc_theme_g2_22">जंगल की रात</string>
-    <string name="mc_theme_g2_23">आधी रात का नेवी</string>
-    <string name="mc_theme_g2_24">गहरी लाल छाया</string>
-    <string name="mc_theme_g2_25">नीलम संध्या</string>
-    <string name="mc_theme_g2_26">जैतून आलूबुखारा</string>
-    <string name="mc_theme_g2_27">जलता हुआ अंगारा</string>
-    <string name="mc_theme_g2_28">गर्म कांस्य</string>
-    <string name="mc_theme_g2_29">पाइन तांबा</string>
-    <string name="mc_theme_g2_31">गहरा सेज</string>
-    <string name="mc_theme_g2_32">संध्या आलूचे</string>
-    <string name="mc_theme_g2_33">रात का बैंगनी</string>
-    <string name="mc_theme_g2_34">कोको गुलाब</string>
-    <string name="mc_theme_g2_35">समुद्री आड़ू</string>
-    <string name="mc_theme_g2_36">पन्ना मोव</string>
-    <string name="mc_theme_g2_37">स्टील मूंगा</string>
-    <string name="mc_theme_g2_38">ग्रेफाइट लेवेंडर</string>
-    <string name="mc_theme_g2_39">बेरी ब्लश</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">नियॉन</string>

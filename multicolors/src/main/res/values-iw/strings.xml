@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">בחר ערכת נושא</string>
     <string name="mc_manage_themes">ניהול ערכות נושא</string>
     <string name="mc_edit">עריכה</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">כחול מאובק</string>
     <string name="mc_theme_g2_18">מטע זיתים</string>
     <string name="mc_theme_g2_19">ורד פסטל</string>
-    <string name="mc_theme_g2_20">פחם כפרי</string>
-    <string name="mc_theme_g2_21">אובסידיאן יין</string>
-    <string name="mc_theme_g2_22">ליל יער</string>
-    <string name="mc_theme_g2_23">כחול נייבי חצות</string>
-    <string name="mc_theme_g2_24">צל ארגמן</string>
-    <string name="mc_theme_g2_25">דמדום ספיר</string>
-    <string name="mc_theme_g2_26">זית ושזיף</string>
-    <string name="mc_theme_g2_27">גחלת בוערת</string>
-    <string name="mc_theme_g2_28">ברונזה חמה</string>
-    <string name="mc_theme_g2_29">אורן ונחושת</string>
-    <string name="mc_theme_g2_31">מרווה כהה</string>
-    <string name="mc_theme_g2_32">שזיף דמדומים</string>
-    <string name="mc_theme_g2_33">סיגלית לילה</string>
-    <string name="mc_theme_g2_34">ורד קקאו</string>
-    <string name="mc_theme_g2_35">אפרסק אוקיינוסי</string>
-    <string name="mc_theme_g2_36">סמרגד מוב</string>
-    <string name="mc_theme_g2_37">אלמוג פלדה</string>
-    <string name="mc_theme_g2_38">לבנדר גרפיט</string>
-    <string name="mc_theme_g2_39">סומק תותים</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">נאון</string>

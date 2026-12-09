@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Doorawada Mawduuca</string>
     <string name="mc_manage_themes">Maaree Mawduucyada</string>
     <string name="mc_edit">Wax ka bedel</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Buluug Boor leh</string>
     <string name="mc_theme_g2_18">Beeraha Saliidda</string>
     <string name="mc_theme_g2_19">Ubaxa Pastel</string>
-    <string name="mc_theme_g2_20">Dhurwaaga Dhuxusha</string>
-    <string name="mc_theme_g2_21">Obsidian Khamri</string>
-    <string name="mc_theme_g2_22">Habeenka Kaysta</string>
-    <string name="mc_theme_g2_23">Buluug Dhexe Habeenkii</string>
-    <string name="mc_theme_g2_24">Hooska Guduudan</string>
-    <string name="mc_theme_g2_25">Mugdi Safayr</string>
-    <string name="mc_theme_g2_26">Zaytuun iyo Plum</string>
-    <string name="mc_theme_g2_27">Baraas Gubtay</string>
-    <string name="mc_theme_g2_28">Naxaas Diiran</string>
-    <string name="mc_theme_g2_29">Pine iyo Naxaas</string>
-    <string name="mc_theme_g2_31">Sage Madow</string>
-    <string name="mc_theme_g2_32">Plum Mugdi</string>
-    <string name="mc_theme_g2_33">Fiyoore Habeen</string>
-    <string name="mc_theme_g2_34">Ubax Kakao</string>
-    <string name="mc_theme_g2_35">Peech Badweynta</string>
-    <string name="mc_theme_g2_36">Yaquut Mauve</string>
-    <string name="mc_theme_g2_37">Sanakh Bir ah</string>
-    <string name="mc_theme_g2_38">Grafit Lavandar</string>
-    <string name="mc_theme_g2_39">Casaanka Beri</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Niyoon</string>

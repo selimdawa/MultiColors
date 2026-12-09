@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Odaberi тему</string>
     <string name="mc_manage_themes">Upravljanje temama</string>
     <string name="mc_edit">Uredi</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Zamućeno plava</string>
     <string name="mc_theme_g2_18">Maslinik</string>
     <string name="mc_theme_g2_19">Pastelna ruža</string>
-    <string name="mc_theme_g2_20">Rustikalni ugljen</string>
-    <string name="mc_theme_g2_21">Vinski opsidijan</string>
-    <string name="mc_theme_g2_22">Šumska noć</string>
-    <string name="mc_theme_g2_23">Ponoćno tamnoplava</string>
-    <string name="mc_theme_g2_24">Grimizna sjena</string>
-    <string name="mc_theme_g2_25">Safirni sumrak</string>
-    <string name="mc_theme_g2_26">Maslinasta šljiva</string>
-    <string name="mc_theme_g2_27">Izgorjeli žar</string>
-    <string name="mc_theme_g2_28">Topla bronca</string>
-    <string name="mc_theme_g2_29">Bor i bakar</string>
-    <string name="mc_theme_g2_31">Tamna kadulja</string>
-    <string name="mc_theme_g2_32">Sumračna šljiva</string>
-    <string name="mc_theme_g2_33">Noćna ljubičica</string>
-    <string name="mc_theme_g2_34">Kakao ruža</string>
-    <string name="mc_theme_g2_35">Oceanska breskva</string>
-    <string name="mc_theme_g2_36">Smaragdno ružičasto-ljubičasta</string>
-    <string name="mc_theme_g2_37">Čelični koralj</string>
-    <string name="mc_theme_g2_38">Grafitna lavanda</string>
-    <string name="mc_theme_g2_39">Voćno rumenilo</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

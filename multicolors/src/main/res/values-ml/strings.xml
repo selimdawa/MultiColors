@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">തീം തിരഞ്ഞെടുക്കുക</string>
     <string name="mc_manage_themes">തീമുകൾ കൈകാര്യം ചെയ്യുക</string>
     <string name="mc_edit">എഡിറ്റ് ചെയ്യുക</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">ഡസ്റ്റി ബ്ലൂ</string>
     <string name="mc_theme_g2_18">ഒലിവ് തോട്ടം</string>
     <string name="mc_theme_g2_19">പാസ്റ്റൽ റോസ്</string>
-    <string name="mc_theme_g2_20">കരി</string>
-    <string name="mc_theme_g2_21">വൈൻ ഒബ്‌സിഡിയൻ</string>
-    <string name="mc_theme_g2_22">വന രാത്രി</string>
-    <string name="mc_theme_g2_23">പാതിരാ നാവിക നീല</string>
-    <string name="mc_theme_g2_24">ചുവപ്പ് തണൽ</string>
-    <string name="mc_theme_g2_25">ഇന്ദ്രനീല സന്ധ്യ</string>
-    <string name="mc_theme_g2_26">ഒലിവ് പ്ലം</string>
-    <string name="mc_theme_g2_27">കത്തുന്ന കനൽ</string>
-    <string name="mc_theme_g2_28">ചൂടുള്ള വെങ്കലം</string>
-    <string name="mc_theme_g2_29">പൈൻ ചെമ്പ്</string>
-    <string name="mc_theme_g2_31">ഡാർക്ക് സേജ്</string>
-    <string name="mc_theme_g2_32">സന്ധ്യാ പ്ലം</string>
-    <string name="mc_theme_g2_33">രാത്രി വയലറ്റ്</string>
-    <string name="mc_theme_g2_34">കൊക്കോ റോസ്</string>
-    <string name="mc_theme_g2_35">ഓഷ്യാനിക് പീച്ച്</string>
-    <string name="mc_theme_g2_36">മരതകം മോവ്</string>
-    <string name="mc_theme_g2_37">സ്റ്റീൽ പവിഴം</string>
-    <string name="mc_theme_g2_38">ഗ്രാഫൈറ്റ് ലാവെൻഡർ</string>
-    <string name="mc_theme_g2_39">ബെറി ചുവപ്പ്</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">നിയോൺ</string>

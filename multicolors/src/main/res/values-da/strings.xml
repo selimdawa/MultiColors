@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Vælg tema</string>
     <string name="mc_manage_themes">Administrer temaer</string>
     <string name="mc_edit">Rediger</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Støvet blå</string>
     <string name="mc_theme_g2_18">Olivenhave</string>
     <string name="mc_theme_g2_19">Pastelrose</string>
-    <string name="mc_theme_g2_20">Rustikt trækul</string>
-    <string name="mc_theme_g2_21">Vin obsidian</string>
-    <string name="mc_theme_g2_22">Skovnat</string>
-    <string name="mc_theme_g2_23">Midnatsmarineblå</string>
-    <string name="mc_theme_g2_24">Karmosinrød skygge</string>
-    <string name="mc_theme_g2_25">Safirskumring</string>
-    <string name="mc_theme_g2_26">Olivenblomme</string>
-    <string name="mc_theme_g2_27">Brændt glød</string>
-    <string name="mc_theme_g2_28">Varm bronze</string>
-    <string name="mc_theme_g2_29">Fyr og kobber</string>
-    <string name="mc_theme_g2_31">Mørk salvie</string>
-    <string name="mc_theme_g2_32">Skumringssblomme</string>
-    <string name="mc_theme_g2_33">Natviol</string>
-    <string name="mc_theme_g2_34">Kakaorose</string>
-    <string name="mc_theme_g2_35">Oceanisk fersken</string>
-    <string name="mc_theme_g2_36">Smaragd mauve</string>
-    <string name="mc_theme_g2_37">Stålkoral</string>
-    <string name="mc_theme_g2_38">Grafitlavendel</string>
-    <string name="mc_theme_g2_39">Bærrødme</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

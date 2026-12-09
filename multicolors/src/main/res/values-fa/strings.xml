@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">انتخاب تم</string>
     <string name="mc_manage_themes">مدیریت تم‌ها</string>
     <string name="mc_edit">ویرایش</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">آبی غبارآلود</string>
     <string name="mc_theme_g2_18">باغ زیتون</string>
     <string name="mc_theme_g2_19">رز پاستلی</string>
-    <string name="mc_theme_g2_20">زغال سنتی</string>
-    <string name="mc_theme_g2_21">آبسیدین شرابی</string>
-    <string name="mc_theme_g2_22">شب جنگل</string>
-    <string name="mc_theme_g2_23">سورمه‌ای نیمه‌شب</string>
-    <string name="mc_theme_g2_24">سایه ارغوانی</string>
-    <string name="mc_theme_g2_25">غروب یاقوت کبود</string>
-    <string name="mc_theme_g2_26">زیتونی و آلو</string>
-    <string name="mc_theme_g2_27">اخگر سوخته</string>
-    <string name="mc_theme_g2_28">برنز گرم</string>
-    <string name="mc_theme_g2_29">کاج و مس</string>
-    <string name="mc_theme_g2_31">مریم‌گلی تیره</string>
-    <string name="mc_theme_g2_32">آلوی غروب</string>
-    <string name="mc_theme_g2_33">بنفشه شب</string>
-    <string name="mc_theme_g2_34">رز کاکائویی</string>
-    <string name="mc_theme_g2_35">هلو اقیانوسی</string>
-    <string name="mc_theme_g2_36">زمرد ارغوانی</string>
-    <string name="mc_theme_g2_37">مرجان فولادی</string>
-    <string name="mc_theme_g2_38">اسطوخودوس گرافیت</string>
-    <string name="mc_theme_g2_39">سرخی توت</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نئون</string>

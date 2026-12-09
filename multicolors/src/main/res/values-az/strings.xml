@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">Mövzu seçin</string>
     <string name="mc_manage_themes">Mövzuları idarə et</string>
     <string name="mc_edit">Düzəliş et</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">Tozlu mavi</string>
     <string name="mc_theme_g2_18">Zeytun bağı</string>
     <string name="mc_theme_g2_19">Pastel qızılgül</string>
-    <string name="mc_theme_g2_20">Rustik kömür</string>
-    <string name="mc_theme_g2_21">Şərab obsidiani</string>
-    <string name="mc_theme_g2_22">Meşə gecəsi</string>
-    <string name="mc_theme_g2_23">Gecə yarısı lacivərd</string>
-    <string name="mc_theme_g2_24">Al-qırmızı kölgə</string>
-    <string name="mc_theme_g2_25">Sapfir qürubu</string>
-    <string name="mc_theme_g2_26">Zeytun gavalı</string>
-    <string name="mc_theme_g2_27">Yanmış köz</string>
-    <string name="mc_theme_g2_28">İsti bürünc</string>
-    <string name="mc_theme_g2_29">Şam və mis</string>
-    <string name="mc_theme_g2_31">Tünd adaçayı</string>
-    <string name="mc_theme_g2_32">Alaqaranlıq gavalı</string>
-    <string name="mc_theme_g2_33">Gecə bənövşəsi</string>
-    <string name="mc_theme_g2_34">Kakao qızılgül</string>
-    <string name="mc_theme_g2_35">Okean şaftalısı</string>
-    <string name="mc_theme_g2_36">Zümrüd mov</string>
-    <string name="mc_theme_g2_37">Polad mərcan</string>
-    <string name="mc_theme_g2_38">Qrafit lavanda</string>
-    <string name="mc_theme_g2_39">Giləmeyvə ənliyi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

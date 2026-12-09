@@ -1,4 +1,4 @@
-<resources>
+﻿<resources>
     <string name="mc_select_theme">தீமைத் தேர்ந்தெடுக்கவும்</string>
     <string name="mc_manage_themes">தீம்களை நிர்வகி</string>
     <string name="mc_edit">திருத்து</string>
@@ -39,25 +39,6 @@
     <string name="mc_theme_g2_17">தூசி நீலம்</string>
     <string name="mc_theme_g2_18">ஆலிவ் தோட்டம்</string>
     <string name="mc_theme_g2_19">பாஸ்டல் ரோஜா</string>
-    <string name="mc_theme_g2_20">கிராமப்புற மரக்கரி</string>
-    <string name="mc_theme_g2_21">வைன் அப்சிடியன்</string>
-    <string name="mc_theme_g2_22">காட்டு இரவு</string>
-    <string name="mc_theme_g2_23">நள்ளிரவு நேவி</string>
-    <string name="mc_theme_g2_24">செந்நிற நிழல்</string>
-    <string name="mc_theme_g2_25">செவ்வந்தி மாலை</string>
-    <string name="mc_theme_g2_26">ஆலிவ் பிளம்</string>
-    <string name="mc_theme_g2_27">எரிந்த தணல்</string>
-    <string name="mc_theme_g2_28">வெப்பமான வெண்கலம்</string>
-    <string name="mc_theme_g2_29">பைன் செம்பு</string>
-    <string name="mc_theme_g2_31">அடர் சேஜ்</string>
-    <string name="mc_theme_g2_32">மாலை பிளம்</string>
-    <string name="mc_theme_g2_33">இரவு வயலட்</string>
-    <string name="mc_theme_g2_34">கோகோ ரோஜா</string>
-    <string name="mc_theme_g2_35">கடல் பீச்</string>
-    <string name="mc_theme_g2_36">மரகத மோவ்</string>
-    <string name="mc_theme_g2_37">எஃகு பவளம்</string>
-    <string name="mc_theme_g2_38">கிராஃபைட் லாவெண்டர்</string>
-    <string name="mc_theme_g2_39">பெர்ரி சிவப்பு</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">நியோன்</string>
