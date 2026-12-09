@@ -1,4 +1,4 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
+﻿<resources xmlns:tools="http://schemas.android.com/tools">
 
     <style name="MC_Base_Theme" parent="Theme.Material3.DayNight.NoActionBar">
         <item name="android:statusBarColor">@android:color/transparent</item>
@@ -205,6 +205,66 @@
         <item name="mc_bg">@drawable/mc_gradient</item>
         <item name="mc_track">@color/mc_pastel_rose_track</item>
         <item name="mc_tick">@color/mc_pastel_rose_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_20" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_20_track</item>
+        <item name="mc_tick">@color/mc_g2_20_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_21" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_21_track</item>
+        <item name="mc_tick">@color/mc_g2_21_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_22" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_22_track</item>
+        <item name="mc_tick">@color/mc_g2_22_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_23" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_23_track</item>
+        <item name="mc_tick">@color/mc_g2_23_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_24" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_24_track</item>
+        <item name="mc_tick">@color/mc_g2_24_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_25" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_25_track</item>
+        <item name="mc_tick">@color/mc_g2_25_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_26" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_26_track</item>
+        <item name="mc_tick">@color/mc_g2_26_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_27" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_27_track</item>
+        <item name="mc_tick">@color/mc_g2_27_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_28" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_28_track</item>
+        <item name="mc_tick">@color/mc_g2_28_tick</item>
+    </style>
+
+    <style name="Theme.MC.G2_29" parent="MC_Base_Theme">
+        <item name="mc_bg">@drawable/mc_gradient</item>
+        <item name="mc_track">@color/mc_g2_29_track</item>
+        <item name="mc_tick">@color/mc_g2_29_tick</item>
     </style>
 
     <!-- 3-Color Gradients -->

@@ -44,6 +44,16 @@ object ThemeRegistry {
             MultiColorTheme("G2_17", R.string.mc_theme_g2_17, R.style.Theme_MC_G2_17),
             MultiColorTheme("G2_18", R.string.mc_theme_g2_18, R.style.Theme_MC_G2_18),
             MultiColorTheme("G2_19", R.string.mc_theme_g2_19, R.style.Theme_MC_G2_19),
+            MultiColorTheme("G2_20", R.string.mc_theme_g2_20, R.style.Theme_MC_G2_20),
+            MultiColorTheme("G2_21", R.string.mc_theme_g2_21, R.style.Theme_MC_G2_21),
+            MultiColorTheme("G2_22", R.string.mc_theme_g2_22, R.style.Theme_MC_G2_22),
+            MultiColorTheme("G2_23", R.string.mc_theme_g2_23, R.style.Theme_MC_G2_23),
+            MultiColorTheme("G2_24", R.string.mc_theme_g2_24, R.style.Theme_MC_G2_24),
+            MultiColorTheme("G2_25", R.string.mc_theme_g2_25, R.style.Theme_MC_G2_25),
+            MultiColorTheme("G2_26", R.string.mc_theme_g2_26, R.style.Theme_MC_G2_26),
+            MultiColorTheme("G2_27", R.string.mc_theme_g2_27, R.style.Theme_MC_G2_27),
+            MultiColorTheme("G2_28", R.string.mc_theme_g2_28, R.style.Theme_MC_G2_28),
+            MultiColorTheme("G2_29", R.string.mc_theme_g2_29, R.style.Theme_MC_G2_29),
 
             // 3-Color Gradients
             MultiColorTheme("G3_1", R.string.mc_theme_g3_1, R.style.Theme_MC_G3_1),
