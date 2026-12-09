@@ -169,12 +169,19 @@ fun MultiColorCircleBorder(
         remember { mutableFloatStateOf(0f) }
     }
 
-    Canvas(modifier = modifier) {
-        val sweepColors = if (colors.size >= 2 && colors.first() != colors.last()) {
+    val sweepColors = remember(colors) {
+        if (colors.size >= 2 && colors.first() != colors.last()) {
             colors + colors.first()
         } else colors
+    }
+    val shaderColors = remember(sweepColors) {
+        sweepColors.map { it.toArgb() }.toIntArray()
+    }
+    val brush = remember(sweepColors) {
+        Brush.sweepGradient(sweepColors)
+    }
 
-        val brush = Brush.sweepGradient(sweepColors)
+    Canvas(modifier = modifier) {
         val strokeWidth = thickness.toPx()
         val glowPx = glowRadius.toPx()
 
@@ -190,8 +197,6 @@ fun MultiColorCircleBorder(
 
                 canvas.nativeCanvas.save()
                 canvas.nativeCanvas.rotate(rotation - 90f, size.width / 2, size.height / 2)
-
-                val shaderColors = sweepColors.map { it.toArgb() }.toIntArray()
 
                 // Handle contrast size positions if colors size is 3 (solid + contrast)
                 if (colors.size == 3 && colors[0] == colors[2]) {
@@ -315,11 +320,16 @@ fun MultiColorRectBorder(
         remember { mutableFloatStateOf(0f) }
     }
 
-    Canvas(modifier = modifier) {
-        val sweepColors = if (colors.size >= 2 && colors.first() != colors.last()) {
+    val sweepColors = remember(colors) {
+        if (colors.size >= 2 && colors.first() != colors.last()) {
             colors + colors.first()
         } else colors
+    }
+    val shaderColors = remember(sweepColors) {
+        sweepColors.map { it.toArgb() }.toIntArray()
+    }
 
+    Canvas(modifier = modifier) {
         val strokeWidth = thickness.toPx()
         val glowPx = glowRadius.toPx()
         val cornerPx = cornerRadius.toPx()
@@ -327,8 +337,6 @@ fun MultiColorRectBorder(
         drawIntoCanvas { canvas ->
             val inset = strokeWidth / 2f + glowPx + 1f
             val rect = android.graphics.RectF(inset, inset, size.width - inset, size.height - inset)
-
-            val shaderColors = sweepColors.map { it.toArgb() }.toIntArray()
 
             val matrix = Matrix()
             matrix.postRotate(rotation - 90f, size.width / 2, size.height / 2)
@@ -726,15 +734,10 @@ object MultiColorCompose {
             }
         }
 
-    val rainbowColors = listOf(
-        Color(0xFFFF0000.toInt()),
-        Color(0xFFFF7F00.toInt()),
-        Color(0xFFFFFF00.toInt()),
-        Color(0xFF00FF00.toInt()),
-        Color(0xFF0000FF.toInt()),
-        Color(0xFF4B0082.toInt()),
-        Color(0xFF8B00FF.toInt())
-    )
+    /**
+     * Default 7-color rainbow palette.
+     */
+    val rainbowColors: List<Color> get() = DATA.Rainbow.colorsCompose
 
     /**
      * Access the current MultiColorTheme colors with animation.

@@ -38,28 +38,46 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
-import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
 import android.R as AndroidR
 import androidx.appcompat.R as AppCompatR
 
-val Context.multiColorDataStore by preferencesDataStore(name = "multicolor_prefs")
+/**
+ * Extension property to access the DataStore instance for Multi Colors preferences.
+ */
+val Context.multiColorDataStore by preferencesDataStore(name = DATA.PREFS_NAME)
 
+/**
+ * Central singleton manager for handling theme switching, night mode preferences,
+ * activity transitions, and DataStore persistence across the app.
+ */
 object MultiColorManager {
-    private val themeKey = stringPreferencesKey("color_option")
-    private val nightModeKey = intPreferencesKey("night_mode")
-    private val hiddenThemesKey = stringSetPreferencesKey("hidden_themes")
+    private val themeKey = stringPreferencesKey(DATA.KEY_THEME)
+    private val nightModeKey = intPreferencesKey(DATA.KEY_NIGHT_MODE)
+    private val hiddenThemesKey = stringSetPreferencesKey(DATA.KEY_HIDDEN_THEMES)
     private val managerScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
-    private val _currentThemeId = MutableStateFlow("")
+    private val _currentThemeId = MutableStateFlow(DATA.DEFAULT_THEME_ID)
+    /**
+     * Reactive StateFlow representing the currently selected theme ID.
+     */
     val currentThemeId: StateFlow<String> = _currentThemeId.asStateFlow()
 
     private val _nightMode = MutableStateFlow(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM)
+    /**
+     * Reactive StateFlow representing the current night mode setting.
+     */
     val nightMode: StateFlow<Int> = _nightMode.asStateFlow()
 
-    private const val DEFAULT_THEME_ID = "S_1"
+    private val _hiddenThemes = MutableStateFlow<Set<String>>(emptySet())
+    /**
+     * Reactive StateFlow representing the set of theme IDs hidden by the user.
+     */
+    val hiddenThemes: StateFlow<Set<String>> = _hiddenThemes.asStateFlow()
+
+    /**
+     * Flag to enable Safe Mode fallback if a custom theme fails to apply.
+     */
     var isThemeSafeModeEnabled = true
 
     /**
@@ -68,26 +86,16 @@ object MultiColorManager {
      */
     var excludedThemeIds: Set<String> = emptySet()
 
+    /**
+     * Initializes the MultiColorManager with the Application instance.
+     * Sets up reactive DataStore observers and activity lifecycle callbacks.
+     */
     fun init(application: Application) {
-        // Read initial values synchronously to avoid race condition on first activity startup
-        val savedThemeId: String
-        val savedNightMode: Int
-
-        runBlocking {
-            val prefs = application.multiColorDataStore.data.first()
-            savedThemeId = prefs[themeKey] ?: DEFAULT_THEME_ID
-            savedNightMode = prefs[nightModeKey] ?: AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
-        }
-
-        _currentThemeId.value = savedThemeId
-        _nightMode.value = savedNightMode
-        AppCompatDelegate.setDefaultNightMode(savedNightMode)
-
         preloadThemesIdle(application)
 
-        managerScope.launch {
+        managerScope.launch(Dispatchers.IO) {
             application.multiColorDataStore.data.collectLatest { prefs ->
-                val themeId = prefs[themeKey] ?: DEFAULT_THEME_ID
+                val themeId = prefs[themeKey] ?: DATA.DEFAULT_THEME_ID
                 if (_currentThemeId.value != themeId) {
                     _currentThemeId.value = themeId
                 }
@@ -95,7 +103,14 @@ object MultiColorManager {
                 val mode = prefs[nightModeKey] ?: AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
                 if (_nightMode.value != mode) {
                     _nightMode.value = mode
-                    AppCompatDelegate.setDefaultNightMode(mode)
+                    managerScope.launch(Dispatchers.Main) {
+                        AppCompatDelegate.setDefaultNightMode(mode)
+                    }
+                }
+
+                val hidden = prefs[hiddenThemesKey] ?: emptySet()
+                if (_hiddenThemes.value != hidden) {
+                    _hiddenThemes.value = hidden
                 }
             }
         }
@@ -152,6 +167,9 @@ object MultiColorManager {
         })
     }
 
+    /**
+     * Preloads theme resources during idle main loop execution to speed up dialog and UI rendering.
+     */
     fun preloadThemesIdle(context: Context) {
         val allThemes = ThemeRegistry.getAllThemes().filter { it.id !in excludedThemeIds }
         val queue = Looper.myQueue()
@@ -172,32 +190,26 @@ object MultiColorManager {
         queue.addIdleHandler(idleHandler)
     }
 
+    /**
+     * Applies the active MultiColor theme style to the provided Activity or Context.
+     */
     fun applyTheme(context: Context) {
-        var themeId = _currentThemeId.value.ifEmpty {
-            runBlocking {
-                context.multiColorDataStore.data.map {
-                    it[themeKey] ?: DEFAULT_THEME_ID
-                }.first()
-            }
-        }
+        var themeId = _currentThemeId.value.ifEmpty { DATA.DEFAULT_THEME_ID }
 
-        // If the current theme is excluded by the developer, fallback to default
-        if (themeId in excludedThemeIds && themeId != DEFAULT_THEME_ID) {
-            themeId = DEFAULT_THEME_ID
+        if (themeId in excludedThemeIds && themeId != DATA.DEFAULT_THEME_ID) {
+            themeId = DATA.DEFAULT_THEME_ID
         }
 
         if (isThemeSafeModeEnabled) {
             try {
                 performApplyTheme(context, themeId)
             } catch (_: Exception) {
-                // Safe Mode: Fallback to default theme
-                _currentThemeId.value = DEFAULT_THEME_ID
+                _currentThemeId.value = DATA.DEFAULT_THEME_ID
                 context.setTheme(R.style.MC_Base_Theme)
 
-                // Persist the fallback theme to prevent future crashes
-                managerScope.launch {
+                managerScope.launch(Dispatchers.IO) {
                     context.multiColorDataStore.edit { prefs ->
-                        prefs[themeKey] = DEFAULT_THEME_ID
+                        prefs[themeKey] = DATA.DEFAULT_THEME_ID
                     }
                 }
             }
@@ -216,6 +228,9 @@ object MultiColorManager {
         }
     }
 
+    /**
+     * Applies the active night mode configuration to the context resources.
+     */
     @Suppress("DEPRECATION")
     fun applyNightMode(context: Context) {
         val mode = _nightMode.value
@@ -234,7 +249,7 @@ object MultiColorManager {
     }
 
     /**
-     * Updates the night mode and persists the preference to DataStore.
+     * Updates the night mode and persists the preference to DataStore asynchronously.
      * @param context The context used to access DataStore.
      * @param mode One of [AppCompatDelegate.MODE_NIGHT_NO], [AppCompatDelegate.MODE_NIGHT_YES], or [AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM].
      */
@@ -243,13 +258,16 @@ object MultiColorManager {
 
         _nightMode.value = mode
         AppCompatDelegate.setDefaultNightMode(mode)
-        managerScope.launch {
+        managerScope.launch(Dispatchers.IO) {
             context.multiColorDataStore.edit { prefs ->
                 prefs[nightModeKey] = mode
             }
         }
     }
 
+    /**
+     * Displays the interactive theme selection dialog for the given Activity.
+     */
     fun showThemeDialog(activity: ComponentActivity) {
         val dialogBinding = DialogThemeSelectorBinding.inflate(activity.layoutInflater)
         val dialog = AlertDialog.Builder(activity).setView(dialogBinding.root).create()
@@ -261,14 +279,7 @@ object MultiColorManager {
         dialog.window?.setLayout(width, ViewGroup.LayoutParams.WRAP_CONTENT)
 
         val allThemes = ThemeRegistry.getAllThemes().filter { it.id !in excludedThemeIds }
-
-        // Load hidden themes from DataStore
-        val hiddenIds = runBlocking {
-            activity.multiColorDataStore.data.map {
-                it[hiddenThemesKey] ?: emptySet()
-            }.first()
-        }
-
+        val hiddenIds = _hiddenThemes.value
         val themesToShow = allThemes.filter { it.id !in hiddenIds }
 
         val currentThemeId = _currentThemeId.value
@@ -306,7 +317,7 @@ object MultiColorManager {
                     activity, view, ThemeAnimationHelper.AnimationType.INWARD
                 ) {
                     _currentThemeId.value = newThemeId
-                    managerScope.launch {
+                    managerScope.launch(Dispatchers.IO) {
                         activity.multiColorDataStore.edit { prefs -> prefs[themeKey] = newThemeId }
                     }
                 }
@@ -384,7 +395,7 @@ object MultiColorManager {
             targetFlexbox.addView(root)
 
             itemBinding.themeClickArea.setOnClickListener {
-                managerScope.launch {
+                managerScope.launch(Dispatchers.IO) {
                     activity.multiColorDataStore.edit { p ->
                         val currentHidden = p[hiddenThemesKey]?.toMutableSet() ?: mutableSetOf()
                         if (currentHidden.contains(theme.id)) {
@@ -399,9 +410,7 @@ object MultiColorManager {
         }
 
         activity.lifecycleScope.launch {
-            activity.multiColorDataStore.data.collectLatest { prefs ->
-                val hiddenIds = prefs[hiddenThemesKey] ?: emptySet()
-
+            hiddenThemes.collectLatest { hiddenIds ->
                 allThemes.forEach { theme ->
                     val itemBinding = itemViews[theme.id] ?: return@forEach
                     val isVisible = !hiddenIds.contains(theme.id)
@@ -425,6 +434,9 @@ object MultiColorManager {
         }
     }
 
+    /**
+     * Resolves and returns the Drawable background representation of the given MultiColorTheme.
+     */
     fun getThemeBackground(context: Context, theme: MultiColorTheme): Drawable {
         val themeId = theme.id
         val attrId = R.attr.mc_bg
@@ -515,19 +527,19 @@ object MultiColorManager {
         }
     }
 
+    /**
+     * Gets the currently active [MultiColorTheme] data object.
+     */
     fun getCurrentTheme(context: Context): MultiColorTheme {
-        val id = currentThemeId.value.ifEmpty {
-            runBlocking {
-                context.multiColorDataStore.data.map {
-                    it[themeKey] ?: DEFAULT_THEME_ID
-                }.first()
-            }
-        }
+        val id = currentThemeId.value.ifEmpty { DATA.DEFAULT_THEME_ID }
         return ThemeRegistry.getTheme(id)
     }
 
     private val themeColorsCache = mutableMapOf<String, IntArray>()
 
+    /**
+     * Resolves and returns the array of color integers for the given [MultiColorTheme].
+     */
     fun getThemeColors(context: Context, theme: MultiColorTheme): IntArray {
         val themeId = theme.id
         val isNightMode =
@@ -584,15 +596,7 @@ object MultiColorManager {
             }
         } else null
 
-        val finalColors = colors ?: intArrayOf(
-            "#FF0000".toColorInt(),
-            "#FF7F00".toColorInt(),
-            "#FFFF00".toColorInt(),
-            "#00FF00".toColorInt(),
-            "#0000FF".toColorInt(),
-            "#4B0082".toColorInt(),
-            "#8B00FF".toColorInt()
-        )
+        val finalColors = colors ?: DATA.Rainbow.colorsInt
 
         themeColorsCache[cacheKey] = finalColors
         return finalColors

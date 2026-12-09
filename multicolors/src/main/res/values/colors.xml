@@ -89,9 +89,9 @@
     <color name="mc_crimson_horizon_center">#943126</color>
     <color name="mc_oceanic_sky_track">#117864</color>
     <color name="mc_oceanic_sky_center">#0B4D40</color>
-    <color name="mc_dark_gold_track">#141414</color>
+    <color name="mc_dark_gold_track">#8A6E2F</color>
     <color name="mc_dark_gold_center">#2A2112</color>
-    <color name="mc_dark_gold_tick">#8A6E2F</color>
+    <color name="mc_dark_gold_tick">#141414</color>
 
     <!-- Custom Avatar Rainbow Colors -->
     <color name="mc_avatar_1">#FF0000</color>

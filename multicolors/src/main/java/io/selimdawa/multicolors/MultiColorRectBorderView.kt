@@ -65,7 +65,6 @@ class MultiColorRectBorderView @JvmOverloads constructor(
     private val matrix = Matrix()
 
     init {
-        setLayerType(LAYER_TYPE_SOFTWARE, null)
         context.theme.obtainStyledAttributes(
             attrs, R.styleable.MultiColorBorderLayout, 0, 0
         ).apply {
@@ -94,10 +93,13 @@ class MultiColorRectBorderView @JvmOverloads constructor(
     }
 
     private fun updateGlowSettings() {
-        if (glowRadius > 0) {
+        if (glowRadius > 0f) {
+            setLayerType(LAYER_TYPE_SOFTWARE, null)
             glowPaint.strokeWidth = borderThickness + (glowRadius * 0.5f)
             glowPaint.maskFilter = BlurMaskFilter(glowRadius, BlurMaskFilter.Blur.NORMAL)
             glowPaint.alpha = (glowAlpha * 255).toInt()
+        } else {
+            setLayerType(LAYER_TYPE_NONE, null)
         }
     }
 
@@ -211,15 +213,7 @@ class MultiColorRectBorderView @JvmOverloads constructor(
         }
     }
 
-    private fun getRainbowColors() = intArrayOf(
-        "#FF0000".toColorInt(),
-        "#FF7F00".toColorInt(),
-        "#FFFF00".toColorInt(),
-        "#00FF00".toColorInt(),
-        "#0000FF".toColorInt(),
-        "#4B0082".toColorInt(),
-        "#8B00FF".toColorInt()
-    )
+    private fun getRainbowColors() = DATA.Rainbow.colorsInt
 
     override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
         super.onSizeChanged(w, h, oldw, oldh)
