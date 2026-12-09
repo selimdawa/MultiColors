@@ -31,7 +31,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import coil.compose.AsyncImage
+import coil3.compose.AsyncImage
 import com.flatcode.multicolors.main.MainActivity
 import com.flatcode.multicolors.musicTest.TestActivity
 import io.selimdawa.multicolors.MultiColorAvatar

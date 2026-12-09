@@ -5,7 +5,7 @@ import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-import coil.load
+import coil3.load
 import com.flatcode.multicolors.R
 import com.flatcode.multicolors.compose.ComposeTestActivity
 import com.flatcode.multicolors.databinding.ActivityMainBinding

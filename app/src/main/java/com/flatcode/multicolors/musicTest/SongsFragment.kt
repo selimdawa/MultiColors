@@ -7,7 +7,7 @@ import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import coil.load
+import coil3.load
 import com.flatcode.multicolors.R
 import com.flatcode.multicolors.databinding.FragmentSongsBinding
 import com.flatcode.multicolors.databinding.ItemMusicBinding
