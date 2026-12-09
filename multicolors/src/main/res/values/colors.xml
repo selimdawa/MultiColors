@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Basic Colors -->
     <color name="mc_border_color">#FFFFFF</color>
@@ -60,6 +60,26 @@
     <color name="mc_olive_tick">#445626</color>
     <color name="mc_pastel_rose_track">#C97B84</color>
     <color name="mc_pastel_rose_tick">#A35861</color>
+    <color name="mc_g2_20_track">#E05A3F</color>
+    <color name="mc_g2_20_tick">#3D2B27</color>
+    <color name="mc_g2_21_track">#8C3A5C</color>
+    <color name="mc_g2_21_tick">#3A3A3D</color>
+    <color name="mc_g2_22_track">#31694A</color>
+    <color name="mc_g2_22_tick">#404043</color>
+    <color name="mc_g2_23_track">#265380</color>
+    <color name="mc_g2_23_tick">#313338</color>
+    <color name="mc_g2_24_track">#A32440</color>
+    <color name="mc_g2_24_tick">#332D2E</color>
+    <color name="mc_g2_25_track">#C4593E</color>
+    <color name="mc_g2_25_tick">#1D3F66</color>
+    <color name="mc_g2_26_track">#687743</color>
+    <color name="mc_g2_26_tick">#7E2340</color>
+    <color name="mc_g2_27_track">#B85233</color>
+    <color name="mc_g2_27_tick">#424245</color>
+    <color name="mc_g2_28_track">#8A5138</color>
+    <color name="mc_g2_28_tick">#404042</color>
+    <color name="mc_g2_29_track">#A66141</color>
+    <color name="mc_g2_29_tick">#2D613D</color>
 
     <!-- 3-Color Gradients -->
     <color name="mc_neon_track">#1D93A3</color>

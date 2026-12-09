@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Solid Colors Night -->
     <color name="mc_basic">#999999</color>
@@ -33,6 +33,26 @@
     <color name="mc_dusty_blue_tick">#5D8AA8</color>
     <color name="mc_olive_track">#8CA04D</color>
     <color name="mc_olive_tick">#708238</color>
+    <color name="mc_g2_20_track">#96402B</color>
+    <color name="mc_g2_20_tick">#1C1C1C</color>
+    <color name="mc_g2_21_track">#541D35</color>
+    <color name="mc_g2_21_tick">#232325</color>
+    <color name="mc_g2_22_track">#1D3B2A</color>
+    <color name="mc_g2_22_tick">#2D2D2F</color>
+    <color name="mc_g2_23_track">#122D4A</color>
+    <color name="mc_g2_23_tick">#191A1C</color>
+    <color name="mc_g2_24_track">#690E21</color>
+    <color name="mc_g2_24_tick">#181818</color>
+    <color name="mc_g2_25_track">#98432D</color>
+    <color name="mc_g2_25_tick">#112842</color>
+    <color name="mc_g2_26_track">#434D2A</color>
+    <color name="mc_g2_26_tick">#57132A</color>
+    <color name="mc_g2_27_track">#87361E</color>
+    <color name="mc_g2_27_tick">#2B2B2D</color>
+    <color name="mc_g2_28_track">#5E3422</color>
+    <color name="mc_g2_28_tick">#28282A</color>
+    <color name="mc_g2_29_track">#75422B</color>
+    <color name="mc_g2_29_tick">#1A4128</color>
 
     <!-- 3-Color Gradients Night -->
     <color name="mc_neon_track">#00B8D4</color>
