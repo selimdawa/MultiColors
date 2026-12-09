@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Pilih Tema</string>
+    <string name="mc_manage_themes">Kelola Tema</string>
+    <string name="mc_edit">Edit</string>
+    <string name="mc_solid_colors">Warna Polos</string>
+    <string name="mc_gradient_2_colors">Gradien 2 Warna</string>
+    <string name="mc_gradient_3_colors">Gradien 3 Warna</string>
+    <string name="mc_theme_custom">Kustom</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Dasar</string>
+    <string name="mc_theme_s2">Biru</string>
+    <string name="mc_theme_s3">Oranye</string>
+    <string name="mc_theme_s4">Fsia</string>
+    <string name="mc_theme_s5">Cokelat</string>
+    <string name="mc_theme_s6">Hijau</string>
+    <string name="mc_theme_s7">Abu-abu Batu</string>
+    <string name="mc_theme_s8">Nila</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Ungu</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sorbet Senja</string>
+    <string name="mc_theme_g2_2">Kaca Laut</string>
+    <string name="mc_theme_g2_3">Buah Naga</string>
+    <string name="mc_theme_g2_4">Kedalaman Samudra</string>
+    <string name="mc_theme_g2_5">Cahaya Utara</string>
+    <string name="mc_theme_g2_6">Biru Laut</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Relief</string>
+    <string name="mc_theme_g2_9">Tembaga</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Grit</string>
+    <string name="mc_theme_g2_12">Pulsa Listrik</string>
+    <string name="mc_theme_g2_13">Mint Cerah</string>
+    <string name="mc_theme_g2_14">Anggrek Gelap</string>
+    <string name="mc_theme_g2_15">Bayangan Batu</string>
+    <string name="mc_theme_g2_16">Tanah Liat</string>
+    <string name="mc_theme_g2_17">Biru Berdebu</string>
+    <string name="mc_theme_g2_18">Taman Zaitun</string>
+    <string name="mc_theme_g2_19">Mawar Pastel</string>
+    <string name="mc_theme_g2_20">Arang Klasik</string>
+    <string name="mc_theme_g2_21">Obsidian Anggur</string>
+    <string name="mc_theme_g2_22">Malam Hutan</string>
+    <string name="mc_theme_g2_23">Biru Dongker Tengah Malam</string>
+    <string name="mc_theme_g2_24">Bayangan Merah Tua</string>
+    <string name="mc_theme_g2_25">Senja Safir</string>
+    <string name="mc_theme_g2_26">Zaitun Plum</string>
+    <string name="mc_theme_g2_27">Bara Membara</string>
+    <string name="mc_theme_g2_28">Perunggu Hangat</string>
+    <string name="mc_theme_g2_29">Pinus Tembaga</string>
+    <string name="mc_theme_g2_31">Sage Gelap</string>
+    <string name="mc_theme_g2_32">Plum Senja</string>
+    <string name="mc_theme_g2_33">Violet Malam</string>
+    <string name="mc_theme_g2_34">Mawar Kakao</string>
+    <string name="mc_theme_g2_35">Persik Samudra</string>
+    <string name="mc_theme_g2_36">Zamrud Mauve</string>
+    <string name="mc_theme_g2_37">Koral Baja</string>
+    <string name="mc_theme_g2_38">Grafit Lavender</string>
+    <string name="mc_theme_g2_39">Rona Buni</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Langit</string>
+    <string name="mc_theme_g3_3">Galaksi</string>
+    <string name="mc_theme_g3_4">Nebula Biru</string>
+    <string name="mc_theme_g3_5">Bintang Zamrud</string>
+    <string name="mc_theme_g3_6">Azure Sejuk</string>
+    <string name="mc_theme_g3_7">Senja Keemasan</string>
+    <string name="mc_theme_g3_8">Kabut Zamrud</string>
+    <string name="mc_theme_g3_9">Cakrawala Merah Tua</string>
+    <string name="mc_theme_g3_10">Langit Samudra</string>
+    <string name="mc_theme_g3_11">Emas Gelap</string>
+</resources>

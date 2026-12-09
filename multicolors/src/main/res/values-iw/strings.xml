@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">בחר ערכת נושא</string>
+    <string name="mc_manage_themes">ניהול ערכות נושא</string>
+    <string name="mc_edit">עריכה</string>
+    <string name="mc_solid_colors">צבעים אחידים</string>
+    <string name="mc_gradient_2_colors">מדרג שתי צבעים</string>
+    <string name="mc_gradient_3_colors">מדרג 3 צבעים</string>
+    <string name="mc_theme_custom">מוותאם אישית</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">בסיסי</string>
+    <string name="mc_theme_s2">כחול</string>
+    <string name="mc_theme_s3">כתום</string>
+    <string name="mc_theme_s4">פוקסיה</string>
+    <string name="mc_theme_s5">חום</string>
+    <string name="mc_theme_s6">ירוק</string>
+    <string name="mc_theme_s7">צפחה</string>
+    <string name="mc_theme_s8">אינדיגו</string>
+    <string name="mc_theme_s9">טורקיז</string>
+    <string name="mc_theme_s10">סגול</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">שרבט שקיעה</string>
+    <string name="mc_theme_g2_2">זכוכית ים</string>
+    <string name="mc_theme_g2_3">פרי הדרקון</string>
+    <string name="mc_theme_g2_4">מעמקי האוקיינוס</string>
+    <string name="mc_theme_g2_5">זוהר צפוני</string>
+    <string name="mc_theme_g2_6">כחול ים</string>
+    <string name="mc_theme_g2_7">קריסטל</string>
+    <string name="mc_theme_g2_8">תבליט</string>
+    <string name="mc_theme_g2_9">נחושת</string>
+    <string name="mc_theme_g2_10">הילה</string>
+    <string name="mc_theme_g2_11">חולית</string>
+    <string name="mc_theme_g2_12">פולס חשמלי</string>
+    <string name="mc_theme_g2_13">נענע רעננה</string>
+    <string name="mc_theme_g2_14">סחלב כהה</string>
+    <string name="mc_theme_g2_15">צל צפחה</string>
+    <string name="mc_theme_g2_16">אדמת חימר</string>
+    <string name="mc_theme_g2_17">כחול מאובק</string>
+    <string name="mc_theme_g2_18">מטע זיתים</string>
+    <string name="mc_theme_g2_19">ורד פסטל</string>
+    <string name="mc_theme_g2_20">פחם כפרי</string>
+    <string name="mc_theme_g2_21">אובסידיאן יין</string>
+    <string name="mc_theme_g2_22">ליל יער</string>
+    <string name="mc_theme_g2_23">כחול נייבי חצות</string>
+    <string name="mc_theme_g2_24">צל ארגמן</string>
+    <string name="mc_theme_g2_25">דמדום ספיר</string>
+    <string name="mc_theme_g2_26">זית ושזיף</string>
+    <string name="mc_theme_g2_27">גחלת בוערת</string>
+    <string name="mc_theme_g2_28">ברונזה חמה</string>
+    <string name="mc_theme_g2_29">אורן ונחושת</string>
+    <string name="mc_theme_g2_31">מרווה כהה</string>
+    <string name="mc_theme_g2_32">שזיף דמדומים</string>
+    <string name="mc_theme_g2_33">סיגלית לילה</string>
+    <string name="mc_theme_g2_34">ורד קקאו</string>
+    <string name="mc_theme_g2_35">אפרסק אוקיינוסי</string>
+    <string name="mc_theme_g2_36">סמרגד מוב</string>
+    <string name="mc_theme_g2_37">אלמוג פלדה</string>
+    <string name="mc_theme_g2_38">לבנדר גרפיט</string>
+    <string name="mc_theme_g2_39">סומק תותים</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">נאון</string>
+    <string name="mc_theme_g3_2">שמיים</string>
+    <string name="mc_theme_g3_3">גלקסיה</string>
+    <string name="mc_theme_g3_4">ערפילית כחולה</string>
+    <string name="mc_theme_g3_5">כוכב ברקת</string>
+    <string name="mc_theme_g3_6">תכול קריר</string>
+    <string name="mc_theme_g3_7">דמדומים מוזהבים</string>
+    <string name="mc_theme_g3_8">ערפל ברקת</string>
+    <string name="mc_theme_g3_9">אופק ארגמן</string>
+    <string name="mc_theme_g3_10">שמי אוקיינוס</string>
+    <string name="mc_theme_g3_11">זהב כהה</string>
+</resources>

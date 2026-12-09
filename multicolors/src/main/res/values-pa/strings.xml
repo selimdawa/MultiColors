@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">ਥੀਮ ਚੁਣੋ</string>
+    <string name="mc_manage_themes">ਥੀਮਾਂ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰੋ</string>
+    <string name="mc_edit">ਸੰਪਾਦਿਤ ਕਰੋ</string>
+    <string name="mc_solid_colors">ਇੱਕੋ ਰੰਗ</string>
+    <string name="mc_gradient_2_colors">2 ਰੰਗਾਂ ਦੇ ਗ੍ਰੇਡੀਐਂਟ</string>
+    <string name="mc_gradient_3_colors">3 ਰੰਗਾਂ ਦੇ ਗ੍ਰੇਡੀਐਂਟ</string>
+    <string name="mc_theme_custom">ਕਸਟਮ</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">ਮੂਲ</string>
+    <string name="mc_theme_s2">ਨੀਲਾ</string>
+    <string name="mc_theme_s3">ਸੰਤਰੀ</string>
+    <string name="mc_theme_s4">ਗੂੜ੍ਹਾ ਗੁਲਾਬੀ</string>
+    <string name="mc_theme_s5">ਭੂਰਾ</string>
+    <string name="mc_theme_s6">ਹਰਾ</string>
+    <string name="mc_theme_s7">ਸਲੇਟੀ</string>
+    <string name="mc_theme_s8">ਇੰਡੀਗੋ</string>
+    <string name="mc_theme_s9">ਟੀਲ</string>
+    <string name="mc_theme_s10">ਜਾਮਣੀ</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">ਸੂਰਜ ਛਿਪਣ ਸ਼ਰਬਤ</string>
+    <string name="mc_theme_g2_2">ਸਮੁੰਦਰੀ ਕੱਚ</string>
+    <string name="mc_theme_g2_3">ਡ੍ਰੈਗਨ ਫਲ</string>
+    <string name="mc_theme_g2_4">ਸਮੁੰਦਰੀ ਡੂੰਘਾਈਆਂ</string>
+    <string name="mc_theme_g2_5">ਉੱਤਰੀ ਰੌਸ਼ਨੀਆਂ</string>
+    <string name="mc_theme_g2_6">ਸਮੁੰਦਰੀ ਨੀਲਾ</string>
+    <string name="mc_theme_g2_7">ਕ੍ਰਿਸਟਲ</string>
+    <string name="mc_theme_g2_8">ਰਾਹਤ</string>
+    <string name="mc_theme_g2_9">ਤਾਂਬਾ</string>
+    <string name="mc_theme_g2_10">ਔਰਾ</string>
+    <string name="mc_theme_g2_11">ਗ੍ਰਿਟ</string>
+    <string name="mc_theme_g2_12">ਬਿਜਲੀ ਧੜਕਣ</string>
+    <string name="mc_theme_g2_13">ਚਮਕਦਾਰ ਪੁਦੀਨਾ</string>
+    <string name="mc_theme_g2_14">ਗੂੜ੍ਹਾ ਓਰਚਿਡ</string>
+    <string name="mc_theme_g2_15">ਸਲੇਟੀ ਪਰਛਾਵਾਂ</string>
+    <string name="mc_theme_g2_16">ਮਿੱਟੀ ਦੀ ਧਰਤੀ</string>
+    <string name="mc_theme_g2_17">ਧੁੰਦਲਾ ਨੀਲਾ</string>
+    <string name="mc_theme_g2_18">ਜੈਤੂਨ ਦਾ ਬਾਗ</string>
+    <string name="mc_theme_g2_19">ਪੇਸਟਲ ਗੁਲਾਬ</string>
+    <string name="mc_theme_g2_20">ਕੋਲਾ</string>
+    <string name="mc_theme_g2_21">ਵਾਈਨ ਓਬਸੀਡੀਅਨ</string>
+    <string name="mc_theme_g2_22">ਜੰਗਲ ਦੀ ਰਾਤ</string>
+    <string name="mc_theme_g2_23">ਅੱਧੀ ਰਾਤ ਦਾ ਨੇਵੀ</string>
+    <string name="mc_theme_g2_24">ਗੂੜ੍ਹਾ ਲਾਲ ਪਰਛਾਵਾਂ</string>
+    <string name="mc_theme_g2_25">ਨੀਲਮ ਸ਼ਾਮ</string>
+    <string name="mc_theme_g2_26">ਜੈਤੂਨ ਆਲੂਚਾ</string>
+    <string name="mc_theme_g2_27">ਬਲਦਾ ਅੰਗਿਆਰ</string>
+    <string name="mc_theme_g2_28">ਗਰਮ ਕਾਂਸੀ</string>
+    <string name="mc_theme_g2_29">ਪਾਈਨ ਤਾਂਬਾ</string>
+    <string name="mc_theme_g2_31">ਗੂੜ੍ਹਾ ਸੇਜ</string>
+    <string name="mc_theme_g2_32">ਸ਼ਾਮ ਆਲੂਚਾ</string>
+    <string name="mc_theme_g2_33">ਰਾਤ ਦਾ ਬੈਂਗਣੀ</string>
+    <string name="mc_theme_g2_34">ਕੋਕੋ ਗੁਲਾਬ</string>
+    <string name="mc_theme_g2_35">ਸਮੁੰਦਰੀ ਆੜੂ</string>
+    <string name="mc_theme_g2_36">ਪੰਨਾ ਮੋਵ</string>
+    <string name="mc_theme_g2_37">ਸਟੀਲ ਮੂੰਗਾ</string>
+    <string name="mc_theme_g2_38">ਗ੍ਰੈਫਾਈਟ ਲੈਵੈਂਡਰ</string>
+    <string name="mc_theme_g2_39">ਬੈਰੀ ਲਾਲੀ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">ਨੀਓਨ</string>
+    <string name="mc_theme_g3_2">ਅਸਮਾਨ</string>
+    <string name="mc_theme_g3_3">ਗਲੈਕਸੀ</string>
+    <string name="mc_theme_g3_4">ਨੀਲਾ ਨੇਬੁਲਾ</string>
+    <string name="mc_theme_g3_5">ਪੰਨਾ ਤਾਰਾ</string>
+    <string name="mc_theme_g3_6">ਸ਼ਾਂਤ ਆਸਮਾਨੀ</string>
+    <string name="mc_theme_g3_7">ਸੁਨਹਿਰੀ ਸ਼ਾਮ</string>
+    <string name="mc_theme_g3_8">ਪੰਨਾ ਧੁੰਦ</string>
+    <string name="mc_theme_g3_9">ਗੂੜ੍ਹਾ ਲਾਲ ਅਫਕ</string>
+    <string name="mc_theme_g3_10">ਸਮੁੰਦਰੀ ਅਸਮਾਨ</string>
+    <string name="mc_theme_g3_11">ਗੂੜ੍ਹਾ ਸੋਨਾ</string>
+</resources>

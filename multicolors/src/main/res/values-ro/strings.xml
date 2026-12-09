@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Selectați tema</string>
+    <string name="mc_manage_themes">Administrare teme</string>
+    <string name="mc_edit">Editare</string>
+    <string name="mc_solid_colors">Culori solide</string>
+    <string name="mc_gradient_2_colors">Gradiente în 2 culori</string>
+    <string name="mc_gradient_3_colors">Gradiente în 3 culori</string>
+    <string name="mc_theme_custom">Personalizat</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">De bază</string>
+    <string name="mc_theme_s2">Albastru</string>
+    <string name="mc_theme_s3">Portocaliu</string>
+    <string name="mc_theme_s4">Fucsia</string>
+    <string name="mc_theme_s5">Maro</string>
+    <string name="mc_theme_s6">Verde</string>
+    <string name="mc_theme_s7">Ardezie</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Turcoaz</string>
+    <string name="mc_theme_s10">Mov</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Șerbet de apus</string>
+    <string name="mc_theme_g2_2">Sticlă de mare</string>
+    <string name="mc_theme_g2_3">Fructul dragonului</string>
+    <string name="mc_theme_g2_4">Adâncuri oceanice</string>
+    <string name="mc_theme_g2_5">Aurora boreală</string>
+    <string name="mc_theme_g2_6">Albastru marin</string>
+    <string name="mc_theme_g2_7">Cristal</string>
+    <string name="mc_theme_g2_8">Relief</string>
+    <string name="mc_theme_g2_9">Cupru</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Granulație</string>
+    <string name="mc_theme_g2_12">Puls electric</string>
+    <string name="mc_theme_g2_13">Mentă vibrantă</string>
+    <string name="mc_theme_g2_14">Orhidee închisă</string>
+    <string name="mc_theme_g2_15">Umbră de ardezie</string>
+    <string name="mc_theme_g2_16">Pământ argilos</string>
+    <string name="mc_theme_g2_17">Albastru prăfuit</string>
+    <string name="mc_theme_g2_18">Grădină de măslini</string>
+    <string name="mc_theme_g2_19">Trandafir pastel</string>
+    <string name="mc_theme_g2_20">Cărbune rustic</string>
+    <string name="mc_theme_g2_21">Obsidian vișiniu</string>
+    <string name="mc_theme_g2_22">Noapte în pădure</string>
+    <string name="mc_theme_g2_23">Bleumarin de miezul nopții</string>
+    <string name="mc_theme_g2_24">Umbră carmină</string>
+    <string name="mc_theme_g2_25">Amurg de safir</string>
+    <string name="mc_theme_g2_26">Măslină și prună</string>
+    <string name="mc_theme_g2_27">Jar ars</string>
+    <string name="mc_theme_g2_28">Bronz cald</string>
+    <string name="mc_theme_g2_29">Pin și cupru</string>
+    <string name="mc_theme_g2_31">Salvie închisă</string>
+    <string name="mc_theme_g2_32">Prună de amurg</string>
+    <string name="mc_theme_g2_33">Violet de noapte</string>
+    <string name="mc_theme_g2_34">Trandafir cacao</string>
+    <string name="mc_theme_g2_35">Piersică oceanică</string>
+    <string name="mc_theme_g2_36">Smarald mov</string>
+    <string name="mc_theme_g2_37">Coral de oțel</string>
+    <string name="mc_theme_g2_38">Levănțică grafit</string>
+    <string name="mc_theme_g2_39">Ruj de fructe de pădure</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Cer</string>
+    <string name="mc_theme_g3_3">Galaxie</string>
+    <string name="mc_theme_g3_4">Nebuloasă albastră</string>
+    <string name="mc_theme_g3_5">Stea de smarald</string>
+    <string name="mc_theme_g3_6">Azur răcoros</string>
+    <string name="mc_theme_g3_7">Amurg aurit</string>
+    <string name="mc_theme_g3_8">Ceață de smarald</string>
+    <string name="mc_theme_g3_9">Orizont carmin</string>
+    <string name="mc_theme_g3_10">Cer oceanic</string>
+    <string name="mc_theme_g3_11">Aur închis</string>
+</resources>

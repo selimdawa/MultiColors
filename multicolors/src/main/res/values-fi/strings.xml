@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Valitse teema</string>
+    <string name="mc_manage_themes">Hallitse teemoja</string>
+    <string name="mc_edit">Muokkaa</string>
+    <string name="mc_solid_colors">Yksiväriset</string>
+    <string name="mc_gradient_2_colors">2-väriset liukuvärit</string>
+    <string name="mc_gradient_3_colors">3-väriset liukuvärit</string>
+    <string name="mc_theme_custom">Mukautettu</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Perus</string>
+    <string name="mc_theme_s2">Sininen</string>
+    <string name="mc_theme_s3">Oranssi</string>
+    <string name="mc_theme_s4">Fuksia</string>
+    <string name="mc_theme_s5">Ruskea</string>
+    <string name="mc_theme_s6">Vihreä</string>
+    <string name="mc_theme_s7">Liuske</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Syaani</string>
+    <string name="mc_theme_s10">Violetti</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Auringonlaskusorbet</string>
+    <string name="mc_theme_g2_2">Merilasi</string>
+    <string name="mc_theme_g2_3">Lohikäärmehedelmä</string>
+    <string name="mc_theme_g2_4">Valtameren syvyydet</string>
+    <string name="mc_theme_g2_5">Revontulet</string>
+    <string name="mc_theme_g2_6">Merensininen</string>
+    <string name="mc_theme_g2_7">Kristalli</string>
+    <string name="mc_theme_g2_8">Kuvio</string>
+    <string name="mc_theme_g2_9">Kupari</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Hiekka</string>
+    <string name="mc_theme_g2_12">Sähköpulssi</string>
+    <string name="mc_theme_g2_13">Raikas minttu</string>
+    <string name="mc_theme_g2_14">Tummankeltainen orkidea</string>
+    <string name="mc_theme_g2_15">Liuskeen varjo</string>
+    <string name="mc_theme_g2_16">Savi maa</string>
+    <string name="mc_theme_g2_17">Pölyinen sininen</string>
+    <string name="mc_theme_g2_18">Oliivipuutarha</string>
+    <string name="mc_theme_g2_19">Pastelliruusu</string>
+    <string name="mc_theme_g2_20">Maalaissysi</string>
+    <string name="mc_theme_g2_21">Viiniobsidiaani</string>
+    <string name="mc_theme_g2_22">Metsäyö</string>
+    <string name="mc_theme_g2_23">Keskiyön laivastonsininen</string>
+    <string name="mc_theme_g2_24">Karfunkelin varjo</string>
+    <string name="mc_theme_g2_25">Safiirin hämärä</string>
+    <string name="mc_theme_g2_26">Oliiviluumu</string>
+    <string name="mc_theme_g2_27">Palanut hiolos</string>
+    <string name="mc_theme_g2_28">Lämmin pronssi</string>
+    <string name="mc_theme_g2_29">Mänty ja kupari</string>
+    <string name="mc_theme_g2_31">Tumma salvia</string>
+    <string name="mc_theme_g2_32">Hämärä luumu</string>
+    <string name="mc_theme_g2_33">Yöorvokki</string>
+    <string name="mc_theme_g2_34">Kaakaoruusu</string>
+    <string name="mc_theme_g2_35">Valtameren persikka</string>
+    <string name="mc_theme_g2_36">Smaragdi mauve</string>
+    <string name="mc_theme_g2_37">Teräskoralli</string>
+    <string name="mc_theme_g2_38">Grafittilaventeli</string>
+    <string name="mc_theme_g2_39">Marjapuna</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Taivas</string>
+    <string name="mc_theme_g3_3">Galaksi</string>
+    <string name="mc_theme_g3_4">Sininen sumu</string>
+    <string name="mc_theme_g3_5">Smaragditähti</string>
+    <string name="mc_theme_g3_6">Viileä asuuri</string>
+    <string name="mc_theme_g3_7">Kultainen hämärä</string>
+    <string name="mc_theme_g3_8">Smaragdisumu</string>
+    <string name="mc_theme_g3_9">Karmiininpunainen horisontti</string>
+    <string name="mc_theme_g3_10">Valtameritaivas</string>
+    <string name="mc_theme_g3_11">Tumma kulta</string>
+</resources>

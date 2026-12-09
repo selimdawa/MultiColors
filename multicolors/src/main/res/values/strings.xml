@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Dusty Blue</string>
     <string name="mc_theme_g2_18">Olive Garden</string>
     <string name="mc_theme_g2_19">Pastel Rose</string>
+    <string name="mc_theme_g2_20">Rustic Charcoal</string>
+    <string name="mc_theme_g2_21">Wine Obsidian</string>
+    <string name="mc_theme_g2_22">Forest Night</string>
+    <string name="mc_theme_g2_23">Midnight Navy</string>
+    <string name="mc_theme_g2_24">Crimson Shadow</string>
+    <string name="mc_theme_g2_25">Sapphire Dusk</string>
+    <string name="mc_theme_g2_26">Olive Plum</string>
+    <string name="mc_theme_g2_27">Burnt Ember</string>
+    <string name="mc_theme_g2_28">Warm Bronze</string>
+    <string name="mc_theme_g2_29">Pine Copper</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

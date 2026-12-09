@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">தீமைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="mc_manage_themes">தீம்களை நிர்வகி</string>
+    <string name="mc_edit">திருத்து</string>
+    <string name="mc_solid_colors">ஒரே நிறங்கள்</string>
+    <string name="mc_gradient_2_colors">2 நிறங்களின் கிரேடியன்ட்கள்</string>
+    <string name="mc_gradient_3_colors">3 நிறங்களின் கிரேடியன்ட்கள்</string>
+    <string name="mc_theme_custom">தனிப்பயன்</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">அடிப்படை</string>
+    <string name="mc_theme_s2">நீலம்</string>
+    <string name="mc_theme_s3">ஆரஞ்சு</string>
+    <string name="mc_theme_s4">மெஜந்தா</string>
+    <string name="mc_theme_s5">பழுப்பு</string>
+    <string name="mc_theme_s6">பச்சை</string>
+    <string name="mc_theme_s7">ஸ்லேட் grey</string>
+    <string name="mc_theme_s8">கருநீலம்</string>
+    <string name="mc_theme_s9">டீல்</string>
+    <string name="mc_theme_s10">ஊதா</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">சூரிய அஸ்தமன ஷெர்பெட்</string>
+    <string name="mc_theme_g2_2">கடல் கண்ணாடி</string>
+    <string name="mc_theme_g2_3">டிராகன் பழம்</string>
+    <string name="mc_theme_g2_4">பெருங்கடல் ஆழங்கள்</string>
+    <string name="mc_theme_g2_5">வடக்கு விளக்குகள்</string>
+    <string name="mc_theme_g2_6">கடல் நீலம்</string>
+    <string name="mc_theme_g2_7">படிகம்</string>
+    <string name="mc_theme_g2_8">ரிலீஃப்</string>
+    <string name="mc_theme_g2_9">செம்பு</string>
+    <string name="mc_theme_g2_10">ஆரா</string>
+    <string name="mc_theme_g2_11">கிரிட்</string>
+    <string name="mc_theme_g2_12">மின்சார துடிப்பு</string>
+    <string name="mc_theme_g2_13">பிரகாசமான புதினா</string>
+    <string name="mc_theme_g2_14">அடர் ஆர்க்கிட்</string>
+    <string name="mc_theme_g2_15">ஸ்லேட் நிழல்</string>
+    <string name="mc_theme_g2_16">களிமண் பூமி</string>
+    <string name="mc_theme_g2_17">தூசி நீலம்</string>
+    <string name="mc_theme_g2_18">ஆலிவ் தோட்டம்</string>
+    <string name="mc_theme_g2_19">பாஸ்டல் ரோஜா</string>
+    <string name="mc_theme_g2_20">கிராமப்புற மரக்கரி</string>
+    <string name="mc_theme_g2_21">வைன் அப்சிடியன்</string>
+    <string name="mc_theme_g2_22">காட்டு இரவு</string>
+    <string name="mc_theme_g2_23">நள்ளிரவு நேவி</string>
+    <string name="mc_theme_g2_24">செந்நிற நிழல்</string>
+    <string name="mc_theme_g2_25">செவ்வந்தி மாலை</string>
+    <string name="mc_theme_g2_26">ஆலிவ் பிளம்</string>
+    <string name="mc_theme_g2_27">எரிந்த தணல்</string>
+    <string name="mc_theme_g2_28">வெப்பமான வெண்கலம்</string>
+    <string name="mc_theme_g2_29">பைன் செம்பு</string>
+    <string name="mc_theme_g2_31">அடர் சேஜ்</string>
+    <string name="mc_theme_g2_32">மாலை பிளம்</string>
+    <string name="mc_theme_g2_33">இரவு வயலட்</string>
+    <string name="mc_theme_g2_34">கோகோ ரோஜா</string>
+    <string name="mc_theme_g2_35">கடல் பீச்</string>
+    <string name="mc_theme_g2_36">மரகத மோவ்</string>
+    <string name="mc_theme_g2_37">எஃகு பவளம்</string>
+    <string name="mc_theme_g2_38">கிராஃபைட் லாவெண்டர்</string>
+    <string name="mc_theme_g2_39">பெர்ரி சிவப்பு</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">நியோன்</string>
+    <string name="mc_theme_g3_2">வானம்</string>
+    <string name="mc_theme_g3_3">கேலக்ஸி</string>
+    <string name="mc_theme_g3_4">நீல நெபுலா</string>
+    <string name="mc_theme_g3_5">மரகத நட்சத்திரம்</string>
+    <string name="mc_theme_g3_6">குளிர்ந்த ஆகாய நீலம்</string>
+    <string name="mc_theme_g3_7">தங்க மாலை</string>
+    <string name="mc_theme_g3_8">மரகத மூடுபனி</string>
+    <string name="mc_theme_g3_9">செந்நிற அடிவானம்</string>
+    <string name="mc_theme_g3_10">கடல் வானம்</string>
+    <string name="mc_theme_g3_11">அடர் தங்கம்</string>
+</resources>

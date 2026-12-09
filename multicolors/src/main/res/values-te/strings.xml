@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">థీమ్‌ను ఎంచుకోండి</string>
+    <string name="mc_manage_themes">థీమ్‌లను నిర్వహించండి</string>
+    <string name="mc_edit">సవరించు</string>
+    <string name="mc_solid_colors">ఒకే రంగులు</string>
+    <string name="mc_gradient_2_colors">2 రంగుల గ్రేడియంట్లు</string>
+    <string name="mc_gradient_3_colors">3 రంగుల గ్రేడియంట్లు</string>
+    <string name="mc_theme_custom">కస్టమ్</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">ప్రాథమిక</string>
+    <string name="mc_theme_s2">నీలం</string>
+    <string name="mc_theme_s3">నారింజ</string>
+    <string name="mc_theme_s4">ఫ్యూషియా</string>
+    <string name="mc_theme_s5">గోధుమ</string>
+    <string name="mc_theme_s6">ఆకుపచ్చ</string>
+    <string name="mc_theme_s7">స్లేట్</string>
+    <string name="mc_theme_s8">ఇండిగో</string>
+    <string name="mc_theme_s9">టీల్</string>
+    <string name="mc_theme_s10">యాపిల్</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">సూర్యాస్తమయ షెర్బెట్</string>
+    <string name="mc_theme_g2_2">సముద్ర గాజు</string>
+    <string name="mc_theme_g2_3">డ్రాగన్ ఫ్రూట్</string>
+    <string name="mc_theme_g2_4">మహాసముద్ర లోతులు</string>
+    <string name="mc_theme_g2_5">ఉత్తర కాంతులు</string>
+    <string name="mc_theme_g2_6">సముద్ర నీలం</string>
+    <string name="mc_theme_g2_7">స్ఫటికం</string>
+    <string name="mc_theme_g2_8">సడలింపు</string>
+    <string name="mc_theme_g2_9">రాగి</string>
+    <string name="mc_theme_g2_10">ఆరా</string>
+    <string name="mc_theme_g2_11">ఇసుక రాయి</string>
+    <string name="mc_theme_g2_12">విద్యుత్ స్పందన</string>
+    <string name="mc_theme_g2_13">మెరిసే పుదీనా</string>
+    <string name="mc_theme_g2_14">గాఢ ఆర్కిడ్</string>
+    <string name="mc_theme_g2_15">స్లేట్ నీడ</string>
+    <string name="mc_theme_g2_16">మట్టి నేల</string>
+    <string name="mc_theme_g2_17">దుమ్ము నీలం</string>
+    <string name="mc_theme_g2_18">ఆలివ్ తోట</string>
+    <string name="mc_theme_g2_19">పాస్టెల్ గులాబీ</string>
+    <string name="mc_theme_g2_20">బొగ్గు</string>
+    <string name="mc_theme_g2_21">వైన్ ఆబ్సిడియన్</string>
+    <string name="mc_theme_g2_22">అడవి రాత్రి</string>
+    <string name="mc_theme_g2_23">అర్ధరాత్రి నేవీ</string>
+    <string name="mc_theme_g2_24">ఎరుపు నీడ</string>
+    <string name="mc_theme_g2_25">ఇంద్రనీల సంధ్య</string>
+    <string name="mc_theme_g2_26">ఆలివ్ ప్లమ్</string>
+    <string name="mc_theme_g2_27">కాలిన నిప్పులు</string>
+    <string name="mc_theme_g2_28">వెచ్చని కాంస్యం</string>
+    <string name="mc_theme_g2_29">పైన్ రాగి</string>
+    <string name="mc_theme_g2_31">గాఢ సేజ్</string>
+    <string name="mc_theme_g2_32">సంధ్యా ప్లమ్</string>
+    <string name="mc_theme_g2_33">రాత్రి వయొలెట్</string>
+    <string name="mc_theme_g2_34">కోకో గులాబీ</string>
+    <string name="mc_theme_g2_35">సముద్ర పిచ్</string>
+    <string name="mc_theme_g2_36">మరకత మోవ్</string>
+    <string name="mc_theme_g2_37">ఉక్కు పగడం</string>
+    <string name="mc_theme_g2_38">గ్రాఫైట్ లావెండర్</string>
+    <string name="mc_theme_g2_39">బెర్రీ లజ్జ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">నియాన్</string>
+    <string name="mc_theme_g3_2">ఆకాశం</string>
+    <string name="mc_theme_g3_3">గెలాక్సీ</string>
+    <string name="mc_theme_g3_4">నీలి నెబ్యులా</string>
+    <string name="mc_theme_g3_5">మరకత నక్షత్రం</string>
+    <string name="mc_theme_g3_6">చల్లని ఆకాశనీలం</string>
+    <string name="mc_theme_g3_7">బంగారు సంధ్య</string>
+    <string name="mc_theme_g3_8">మరకత పొగమంచు</string>
+    <string name="mc_theme_g3_9">గాఢ ఎరుపు దిగంతం</string>
+    <string name="mc_theme_g3_10">సముద్ర ఆకాశం</string>
+    <string name="mc_theme_g3_11">గాఢ బంగారం</string>
+</resources>

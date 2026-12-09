@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Теманы тандоо</string>
+    <string name="mc_manage_themes">Темаларды башкаруу</string>
+    <string name="mc_edit">Өзгөртүү</string>
+    <string name="mc_solid_colors">Бир түстүүлөр</string>
+    <string name="mc_gradient_2_colors">2 түстүү градиенттер</string>
+    <string name="mc_gradient_3_colors">3 түстүү градиенттер</string>
+    <string name="mc_theme_custom">Атайын</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Негизги</string>
+    <string name="mc_theme_s2">Көк</string>
+    <string name="mc_theme_s3">Саргыч кызыл</string>
+    <string name="mc_theme_s4">Фуксия</string>
+    <string name="mc_theme_s5">Күрөң</string>
+    <string name="mc_theme_s6">Жашыл</string>
+    <string name="mc_theme_s7">Сланец</string>
+    <string name="mc_theme_s8">Индиго</string>
+    <string name="mc_theme_s9">Бирюза</string>
+    <string name="mc_theme_s10">Сыя түс</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Күн батыш шербети</string>
+    <string name="mc_theme_g2_2">Деңиз айнеги</string>
+    <string name="mc_theme_g2_3">Ажыдаар мөмөсү</string>
+    <string name="mc_theme_g2_4">Океан тереңдиги</string>
+    <string name="mc_theme_g2_5">Түндүк жаркырашы</string>
+    <string name="mc_theme_g2_6">Деңиз көгү</string>
+    <string name="mc_theme_g2_7">Кристалл</string>
+    <string name="mc_theme_g2_8">Рельеф</string>
+    <string name="mc_theme_g2_9">Жез</string>
+    <string name="mc_theme_g2_10">Аура</string>
+    <string name="mc_theme_g2_11">Кум таш</string>
+    <string name="mc_theme_g2_12">Электр импульсу</string>
+    <string name="mc_theme_g2_13">Жаркын жалбыз</string>
+    <string name="mc_theme_g2_14">Кочкул орхидея</string>
+    <string name="mc_theme_g2_15">Сланец көлөкөсү</string>
+    <string name="mc_theme_g2_16">Толой топурак</string>
+    <string name="mc_theme_g2_17">Чаңдуу көк</string>
+    <string name="mc_theme_g2_18">Зайтун багы</string>
+    <string name="mc_theme_g2_19">Пастель раушаны</string>
+    <string name="mc_theme_g2_20">Жыгач көмүрү</string>
+    <string name="mc_theme_g2_21">Шарап обсидианы</string>
+    <string name="mc_theme_g2_22">Токой түнү</string>
+    <string name="mc_theme_g2_23">Түн ортосу көк</string>
+    <string name="mc_theme_g2_24">Кочкул кызыл көлөкө</string>
+    <string name="mc_theme_g2_25">Сапфир күүгүмү</string>
+    <string name="mc_theme_g2_26">Зайтун кара өрүгү</string>
+    <string name="mc_theme_g2_27">Күйгөн чок</string>
+    <string name="mc_theme_g2_28">Жылуу коло</string>
+    <string name="mc_theme_g2_29">Карагай жана жез</string>
+    <string name="mc_theme_g2_31">Кочкул шалфей</string>
+    <string name="mc_theme_g2_32">Күүгүм кара өрүгү</string>
+    <string name="mc_theme_g2_33">Түн фиалкасы</string>
+    <string name="mc_theme_g2_34">Какао раушаны</string>
+    <string name="mc_theme_g2_35">Океан шабдалысы</string>
+    <string name="mc_theme_g2_36">Зүүмрүт мов</string>
+    <string name="mc_theme_g2_37">Болот маржан</string>
+    <string name="mc_theme_g2_38">Графит лавандасы</string>
+    <string name="mc_theme_g2_39">Мөмө кызылы</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Неон</string>
+    <string name="mc_theme_g3_2">Асман</string>
+    <string name="mc_theme_g3_3">Галактика</string>
+    <string name="mc_theme_g3_4">Көк тумандуулук</string>
+    <string name="mc_theme_g3_5">Зүүмрүт жылдыз</string>
+    <string name="mc_theme_g3_6">Салкын ачык көк</string>
+    <string name="mc_theme_g3_7">Алтын күүгүм</string>
+    <string name="mc_theme_g3_8">Зүүмрүт туман</string>
+    <string name="mc_theme_g3_9">Кочкул кызыл горизонт</string>
+    <string name="mc_theme_g3_10">Океан асманы</string>
+    <string name="mc_theme_g3_11">Кочкул алтын</string>
+</resources>

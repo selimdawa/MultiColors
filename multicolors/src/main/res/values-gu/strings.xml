@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">થીમ પસંદ કરો</string>
+    <string name="mc_manage_themes">થીમ્સ સંચાલિત કરો</string>
+    <string name="mc_edit">સંપાદિત કરો</string>
+    <string name="mc_solid_colors">એકસરખા રંગો</string>
+    <string name="mc_gradient_2_colors">2 રંગોના ગ્રેડિયન્ટ્સ</string>
+    <string name="mc_gradient_3_colors">3 રંગોના ગ્રેડિયન્ટ્સ</string>
+    <string name="mc_theme_custom">કસ્ટમ</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">મૂળભૂત</string>
+    <string name="mc_theme_s2">વાદળી</string>
+    <string name="mc_theme_s3">નારંગી</string>
+    <string name="mc_theme_s4">ઘેરો ગુલાબી</string>
+    <string name="mc_theme_s5">બદામી</string>
+    <string name="mc_theme_s6">લીલો</string>
+    <string name="mc_theme_s7">સ્લેટ</string>
+    <string name="mc_theme_s8">ઇન્ડિગો</string>
+    <string name="mc_theme_s9">ટીલ</string>
+    <string name="mc_theme_s10">જાંબલી</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">સૂર્યાસ્ત શરબત</string>
+    <string name="mc_theme_g2_2">દરિયાઈ કાચ</string>
+    <string name="mc_theme_g2_3">ડ્રેગન ફ્રૂટ</string>
+    <string name="mc_theme_g2_4">સમુદ્ર ઊંડાઈ</string>
+    <string name="mc_theme_g2_5">ઉત્તરીય પ્રકાશ</string>
+    <string name="mc_theme_g2_6">દરિયાઈ વાદળી</string>
+    <string name="mc_theme_g2_7">સ્ફટિક</string>
+    <string name="mc_theme_g2_8">રાહત</string>
+    <string name="mc_theme_g2_9">તાંબુ</string>
+    <string name="mc_theme_g2_10">ઓરા</string>
+    <string name="mc_theme_g2_11">કાંકરી</string>
+    <string name="mc_theme_g2_12">ઇલેક્ટ્રિક પલ્સ</string>
+    <string name="mc_theme_g2_13">તાજો ફૂદીનો</string>
+    <string name="mc_theme_g2_14">ઘેરો ઓર્કિડ</string>
+    <string name="mc_theme_g2_15">સ્લેટ પડછાયો</string>
+    <string name="mc_theme_g2_16">માટીની ધરતી</string>
+    <string name="mc_theme_g2_17">ધૂંધળો વાદળી</string>
+    <string name="mc_theme_g2_18">જૈતુન બગીચો</string>
+    <string name="mc_theme_g2_19">પેસ્ટલ ગુલાબ</string>
+    <string name="mc_theme_g2_20">કોલસો</string>
+    <string name="mc_theme_g2_21">વાઇન ઓબ્સિડિયન</string>
+    <string name="mc_theme_g2_22">જંગલની રાત</string>
+    <string name="mc_theme_g2_23">મધ્યરાત્રિ નેવી</string>
+    <string name="mc_theme_g2_24">ઘેરો લાલ પડછાયો</string>
+    <string name="mc_theme_g2_25">નીલમ સંધ્યા</string>
+    <string name="mc_theme_g2_26">ઓલિવ પ્લમ</string>
+    <string name="mc_theme_g2_27">બળતો અંગારો</string>
+    <string name="mc_theme_g2_28">હૂંફાળું કાંસું</string>
+    <string name="mc_theme_g2_29">પાઈન તાંબુ</string>
+    <string name="mc_theme_g2_31">ઘેરો સેજ</string>
+    <string name="mc_theme_g2_32">સંધ્યા આલુ</string>
+    <string name="mc_theme_g2_33">રાતનો જાંબલી</string>
+    <string name="mc_theme_g2_34">કોકો ગુલાબ</string>
+    <string name="mc_theme_g2_35">સમુદ્રી પીચ</string>
+    <string name="mc_theme_g2_36">પન્ના મોવ</string>
+    <string name="mc_theme_g2_37">સ્ટીલ પરવાળું</string>
+    <string name="mc_theme_g2_38">ગ્રેફાઇટ લેવેન્ડર</string>
+    <string name="mc_theme_g2_39">બેરી લાલી</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">નિયોન</string>
+    <string name="mc_theme_g3_2">આકાશ</string>
+    <string name="mc_theme_g3_3">ગેલેક્સી</string>
+    <string name="mc_theme_g3_4">વાદળી નેબ્યુલા</string>
+    <string name="mc_theme_g3_5">પન્ના તારો</string>
+    <string name="mc_theme_g3_6">શાંત આસમાની</string>
+    <string name="mc_theme_g3_7">સોનેરી સંધ્યા</string>
+    <string name="mc_theme_g3_8">પન્ના ધુમ્મસ</string>
+    <string name="mc_theme_g3_9">ઘેરો લાલ ક્ષિતિજ</string>
+    <string name="mc_theme_g3_10">સમુદ્રી આકાશ</string>
+    <string name="mc_theme_g3_11">ઘેરૂં સોનું</string>
+</resources>

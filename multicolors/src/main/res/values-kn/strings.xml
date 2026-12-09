@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">ಥೀಮ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="mc_manage_themes">ಥೀಮ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ</string>
+    <string name="mc_edit">ಸಂಪಾದಿಸಿ</string>
+    <string name="mc_solid_colors">ಏಕ ಬಣ್ಣಗಳು</string>
+    <string name="mc_gradient_2_colors">2 ಬಣ್ಣಗಳ ಗ್ರೇಡಿಯಂಟ್‌ಗಳು</string>
+    <string name="mc_gradient_3_colors">3 ಬಣ್ಣಗಳ ಗ್ರೇಡಿಯಂಟ್‌ಗಳು</string>
+    <string name="mc_theme_custom">ಕಸ್ಟಮ್</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">ಮೂಲ</string>
+    <string name="mc_theme_s2">ನೀಲಿ</string>
+    <string name="mc_theme_s3">ಕಿತ್ತಳೆ</string>
+    <string name="mc_theme_s4">ಫ್ಯೂಷಿಯಾ</string>
+    <string name="mc_theme_s5">ಕಂದು</string>
+    <string name="mc_theme_s6">ಹಸಿರು</string>
+    <string name="mc_theme_s7">ಸ್ಲೇಟ್</string>
+    <string name="mc_theme_s8">ಇಂಡಿಗೋ</string>
+    <string name="mc_theme_s9">ಟೀಲ್</string>
+    <string name="mc_theme_s10">ನೇರಳೆ</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">ಸೂರ್ಯಾಸ್ತದ ಶರ್ಬತ್</string>
+    <string name="mc_theme_g2_2">ಸಮುದ್ರದ ಗಾಜು</string>
+    <string name="mc_theme_g2_3">ಡ್ರ್ಯಾಗನ್ ಹಣ್ಣು</string>
+    <string name="mc_theme_g2_4">ಸಾಗರದ ಆಳ</string>
+    <string name="mc_theme_g2_5">ಉತ್ತರ ದೀಪಗಳು</string>
+    <string name="mc_theme_g2_6">ಸಮುದ್ರ ನೀಲಿ</string>
+    <string name="mc_theme_g2_7">ಸ್ಪಟಿಕ</string>
+    <string name="mc_theme_g2_8">ರಿಲೀಫ್</string>
+    <string name="mc_theme_g2_9">ತಾಮ್ರ</string>
+    <string name="mc_theme_g2_10">ಆರಾ</string>
+    <string name="mc_theme_g2_11">ಗ್ರಿಟ್</string>
+    <string name="mc_theme_g2_12">ವಿದ್ಯುತ್ ಸ್ಪಂದನ</string>
+    <string name="mc_theme_g2_13">ಉಜ್ವಲ ಪುದೀನ</string>
+    <string name="mc_theme_g2_14">ಗಾಢ ಆರ್ಕಿಡ್</string>
+    <string name="mc_theme_g2_15">ಸ್ಲೇಟ್ ನೆರಳು</string>
+    <string name="mc_theme_g2_16">ಮಣ್ಣಿನ ಭೂಮಿ</string>
+    <string name="mc_theme_g2_17">ಧೂಳಿನ ನೀಲಿ</string>
+    <string name="mc_theme_g2_18">ಆಲಿವ್ ತೋಟ</string>
+    <string name="mc_theme_g2_19">ಪ್ಯಾಸ್ಟೆಲ್ ಗುಲಾಬಿ</string>
+    <string name="mc_theme_g2_20">ಕಿದ್ದಲಿ</string>
+    <string name="mc_theme_g2_21">ವೈನ್ ಆಬ್ಸಿಡಿಯನ್</string>
+    <string name="mc_theme_g2_22">ಕಾಡಿನ ರಾತ್ರಿ</string>
+    <string name="mc_theme_g2_23">ಮಧ್ಯರಾತ್ರಿಯ ನೇವಿ</string>
+    <string name="mc_theme_g2_24">ಗಾಢ ಕೆಂಪು ನೆರಳು</string>
+    <string name="mc_theme_g2_25">ಇಂದ್ರನೀಲ ಸಂಜೆ</string>
+    <string name="mc_theme_g2_26">ಆಲಿವ್ ಪ್ಲಮ್</string>
+    <string name="mc_theme_g2_27">ಉರಿಯುವ ಕೆಂಡ</string>
+    <string name="mc_theme_g2_28">ಬಿಸಿ ಕಂಚು</string>
+    <string name="mc_theme_g2_29">ಪೈನ್ ತಾಮ್ರ</string>
+    <string name="mc_theme_g2_31">ಗಾಢ ಸೇಜ್</string>
+    <string name="mc_theme_g2_32">ಸಂಜೆಯ ಪ್ಲಮ್</string>
+    <string name="mc_theme_g2_33">ರಾತ್ರಿಯ ವೈಲೆಟ್</string>
+    <string name="mc_theme_g2_34">ಕೋಕೋ ಗುಲಾಬಿ</string>
+    <string name="mc_theme_g2_35">ಸಾಗರದ ಪೀಚ್</string>
+    <string name="mc_theme_g2_36">ಮರಕತ ಮೋವ್</string>
+    <string name="mc_theme_g2_37">ಉಕ್ಕಿನ ಹವಳ</string>
+    <string name="mc_theme_g2_38">ಗ್ರಾಫೈಟ್ ಲ್ಯಾವೆಂಡರ್</string>
+    <string name="mc_theme_g2_39">ಬೆರ್ರಿ ಕೆಂಪು</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">ನಿಯಾನ್</string>
+    <string name="mc_theme_g3_2">ಆಕಾಶ</string>
+    <string name="mc_theme_g3_3">ಗ್ಯಾಲಕ್ಸಿ</string>
+    <string name="mc_theme_g3_4">ನೀಲಿ ನೆಬುಲಾ</string>
+    <string name="mc_theme_g3_5">ಮರಕತ ನಕ್ಷತ್ರ</string>
+    <string name="mc_theme_g3_6">ತಂಪಾದ ಆಕಾಶ ನೀಲಿ</string>
+    <string name="mc_theme_g3_7">ಚಿನ್ನದ ಸಂಜೆ</string>
+    <string name="mc_theme_g3_8">ಮರಕತ ಮಂಜು</string>
+    <string name="mc_theme_g3_9">ಗಾಢ ಕೆಂಪು ದಿಗಂತ</string>
+    <string name="mc_theme_g3_10">ಸಾಗರದ ಆಕಾಶ</string>
+    <string name="mc_theme_g3_11">ಗಾಢ ಚಿನ್ನ</string>
+</resources>

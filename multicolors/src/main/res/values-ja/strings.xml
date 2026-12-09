@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">テーマを選択</string>
+    <string name="mc_manage_themes">テーマの管理</string>
+    <string name="mc_edit">編集</string>
+    <string name="mc_solid_colors">単色</string>
+    <string name="mc_gradient_2_colors">2色グラデーション</string>
+    <string name="mc_gradient_3_colors">3色グラデーション</string>
+    <string name="mc_theme_custom">カスタム</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">ベーシック</string>
+    <string name="mc_theme_s2">ブルー</string>
+    <string name="mc_theme_s3">オレンジ</string>
+    <string name="mc_theme_s4">フューシャ</string>
+    <string name="mc_theme_s5">ブラウン</string>
+    <string name="mc_theme_s6">グリーン</string>
+    <string name="mc_theme_s7">スレート</string>
+    <string name="mc_theme_s8">インディゴ</string>
+    <string name="mc_theme_s9">ティール</string>
+    <string name="mc_theme_s10">パープル</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">サンセットシャーベット</string>
+    <string name="mc_theme_g2_2">シーグラス</string>
+    <string name="mc_theme_g2_3">ドラゴンフルーツ</string>
+    <string name="mc_theme_g2_4">オーシャニックディープ</string>
+    <string name="mc_theme_g2_5">ノーザンライツ</string>
+    <string name="mc_theme_g2_6">シーブルー</string>
+    <string name="mc_theme_g2_7">クリスタル</string>
+    <string name="mc_theme_g2_8">レリーフ</string>
+    <string name="mc_theme_g2_9">カッパー</string>
+    <string name="mc_theme_g2_10">オーラ</string>
+    <string name="mc_theme_g2_11">グリット</string>
+    <string name="mc_theme_g2_12">エレクトリックパルス</string>
+    <string name="mc_theme_g2_13">バイブラントミント</string>
+    <string name="mc_theme_g2_14">ディープオーキッド</string>
+    <string name="mc_theme_g2_15">スレートシャドウ</string>
+    <string name="mc_theme_g2_16">クレイアース</string>
+    <string name="mc_theme_g2_17">ダスティブルー</string>
+    <string name="mc_theme_g2_18">オリーブガーデン</string>
+    <string name="mc_theme_g2_19">パステルローズ</string>
+    <string name="mc_theme_g2_20">ラスティックチャコール</string>
+    <string name="mc_theme_g2_21">ワインオブシディアン</string>
+    <string name="mc_theme_g2_22">フォレストナイト</string>
+    <string name="mc_theme_g2_23">ミッドナイトネイビー</string>
+    <string name="mc_theme_g2_24">クリムゾンシャドウ</string>
+    <string name="mc_theme_g2_25">サファイアダスク</string>
+    <string name="mc_theme_g2_26">オリーブプラム</string>
+    <string name="mc_theme_g2_27">バーントエンバー</string>
+    <string name="mc_theme_g2_28">ウォームブロンズ</string>
+    <string name="mc_theme_g2_29">パインカッパー</string>
+    <string name="mc_theme_g2_31">ダークセージ</string>
+    <string name="mc_theme_g2_32">トワイライトプラム</string>
+    <string name="mc_theme_g2_33">ナイトバイオレット</string>
+    <string name="mc_theme_g2_34">ココアローズ</string>
+    <string name="mc_theme_g2_35">オーシャニックピーチ</string>
+    <string name="mc_theme_g2_36">エメラルドモーブ</string>
+    <string name="mc_theme_g2_37">スチールコーラル</string>
+    <string name="mc_theme_g2_38">グラファイトラベンダー</string>
+    <string name="mc_theme_g2_39">ベリーブラッシュ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">ネオン</string>
+    <string name="mc_theme_g3_2">スカイ</string>
+    <string name="mc_theme_g3_3">ギャラクシー</string>
+    <string name="mc_theme_g3_4">ブルーネビュラ</string>
+    <string name="mc_theme_g3_5">エメラルドスター</string>
+    <string name="mc_theme_g3_6">クールアジュール</string>
+    <string name="mc_theme_g3_7">ゴールデンダスク</string>
+    <string name="mc_theme_g3_8">エメラルドミスト</string>
+    <string name="mc_theme_g3_9">クリムゾンホライゾン</string>
+    <string name="mc_theme_g3_10">オーシャニックスカイ</string>
+    <string name="mc_theme_g3_11">ダークゴールド</string>
+</resources>

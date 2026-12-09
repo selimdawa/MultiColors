@@ -39,6 +39,24 @@
     <string name="mc_theme_g2_17">Bleu Poussiéreux</string>
     <string name="mc_theme_g2_18">Jardin d\'oliviers</string>
     <string name="mc_theme_g2_19">Rose Pastel</string>
+    <string name="mc_theme_g2_20">Charbon Rustique</string>
+    <string name="mc_theme_g2_21">Obsidienne Vin</string>
+    <string name="mc_theme_g2_22">Nuit de la Forêt</string>
+    <string name="mc_theme_g2_23">Bleu Minuit</string>
+    <string name="mc_theme_g2_24">Ombre Cramoisi</string>
+    <string name="mc_theme_g2_25">Crépuscule Saphir</string>
+    <string name="mc_theme_g2_26">Olive Prune</string>
+    <string name="mc_theme_g2_27">Braise Brûlée</string>
+    <string name="mc_theme_g2_28">Bronze Chaud</string>
+    <string name="mc_theme_g2_29">Pin et Cuivre</string>
+    <string name="mc_theme_g2_32">Prune du Crépuscule</string>
+    <string name="mc_theme_g2_33">Violette de Nuit</string>
+    <string name="mc_theme_g2_34">Rose Cacao</string>
+    <string name="mc_theme_g2_35">Pêche Océanique</string>
+    <string name="mc_theme_g2_36">Mauve Émeraude</string>
+    <string name="mc_theme_g2_37">Corail d\'Acier</string>
+    <string name="mc_theme_g2_38">Graphite Lavande</string>
+    <string name="mc_theme_g2_39">Rougeur de Baie</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Néon</string>

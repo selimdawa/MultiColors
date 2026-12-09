@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Pumili ng Tema</string>
+    <string name="mc_manage_themes">Pamahalaan ang mga Tema</string>
+    <string name="mc_edit">I-edit</string>
+    <string name="mc_solid_colors">Mga Solid na Kulay</string>
+    <string name="mc_gradient_2_colors">2 Kulay na Gradient</string>
+    <string name="mc_gradient_3_colors">3 Kulay na Gradient</string>
+    <string name="mc_theme_custom">Kustomized</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Batayan</string>
+    <string name="mc_theme_s2">Asul</string>
+    <string name="mc_theme_s3">Dalandan</string>
+    <string name="mc_theme_s4">Pula-Ube</string>
+    <string name="mc_theme_s5">Kape</string>
+    <string name="mc_theme_s6">Luntian</string>
+    <string name="mc_theme_s7">Kintab-Abuhin</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Tsiyan</string>
+    <string name="mc_theme_s10">Ube</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sorbet ng Paglubog ng Araw</string>
+    <string name="mc_theme_g2_2">Salamin ng Dagat</string>
+    <string name="mc_theme_g2_3">Prutas ng Drako</string>
+    <string name="mc_theme_g2_4">Kadaliman ng Karagatan</string>
+    <string name="mc_theme_g2_5">Mga Ilaw sa Hilaga</string>
+    <string name="mc_theme_g2_6">Asul ng Dagat</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Relyebe</string>
+    <string name="mc_theme_g2_9">Tanso</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Buhangin</string>
+    <string name="mc_theme_g2_12">Kuryenteng Tibok</string>
+    <string name="mc_theme_g2_13">Masiglang Minta</string>
+    <string name="mc_theme_g2_14">Madilim na Orchid</string>
+    <string name="mc_theme_g2_15">Anino ng Slate</string>
+    <string name="mc_theme_g2_16">Lupaing Luwad</string>
+    <string name="mc_theme_g2_17">Maputing Asul</string>
+    <string name="mc_theme_g2_18">Halaman ng Olibo</string>
+    <string name="mc_theme_g2_19">Pastel na Rosas</string>
+    <string name="mc_theme_g2_20">Rustikong Uling</string>
+    <string name="mc_theme_g2_21">Bino Obsidian</string>
+    <string name="mc_theme_g2_22">Gabi sa Gubat</string>
+    <string name="mc_theme_g2_23">Hatinggabi na Navy</string>
+    <string name="mc_theme_g2_24">Madilim na Pula Anino</string>
+    <string name="mc_theme_g2_25">Dapithapon ng Safiro</string>
+    <string name="mc_theme_g2_26">Oliba at Pruno</string>
+    <string name="mc_theme_g2_27">Puspos na Baga</string>
+    <string name="mc_theme_g2_28">Mainit na Bronse</string>
+    <string name="mc_theme_g2_29">Pino at Tanso</string>
+    <string name="mc_theme_g2_31">Madilim na Sage</string>
+    <string name="mc_theme_g2_32">Dapithapon ng Pruno</string>
+    <string name="mc_theme_g2_33">Biyoleta sa Gabi</string>
+    <string name="mc_theme_g2_34">Koko Rosas</string>
+    <string name="mc_theme_g2_35">Peras ng Karagatan</string>
+    <string name="mc_theme_g2_36">Esmeralda Mauve</string>
+    <string name="mc_theme_g2_37">Bakal na Kural</string>
+    <string name="mc_theme_g2_38">Grapayt Labenderya</string>
+    <string name="mc_theme_g2_39">Pulang Beri</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Langit</string>
+    <string name="mc_theme_g3_3">Galaksiya</string>
+    <string name="mc_theme_g3_4">Asul na Nebula</string>
+    <string name="mc_theme_g3_5">Esmeraldang Bituin</string>
+    <string name="mc_theme_g3_6">Preskong Asul</string>
+    <string name="mc_theme_g3_7">Gintong Dapithapon</string>
+    <string name="mc_theme_g3_8">Esmeraldang Ulap</string>
+    <string name="mc_theme_g3_9">Mapulang Ufok</string>
+    <string name="mc_theme_g3_10">Langit sa Karagatan</string>
+    <string name="mc_theme_g3_11">Madilim na Ginto</string>
+</resources>

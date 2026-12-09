@@ -39,6 +39,24 @@
     <string name="mc_theme_g2_17">Azul Polvoriento</string>
     <string name="mc_theme_g2_18">Jardín de Olivos</string>
     <string name="mc_theme_g2_19">Rosa Pastel</string>
+    <string name="mc_theme_g2_20">Carbón Rústico</string>
+    <string name="mc_theme_g2_21">Obsidiana Vino</string>
+    <string name="mc_theme_g2_22">Noche del Bosque</string>
+    <string name="mc_theme_g2_23">Azul Medianoche</string>
+    <string name="mc_theme_g2_24">Sombra Carmesí</string>
+    <string name="mc_theme_g2_25">Ocaso de Zafiro</string>
+    <string name="mc_theme_g2_26">Oliva y Ciruela</string>
+    <string name="mc_theme_g2_27">Ascua Quemada</string>
+    <string name="mc_theme_g2_28">Bronce Cálido</string>
+    <string name="mc_theme_g2_29">Pino y Cobre</string>
+    <string name="mc_theme_g2_32">Ciruela del Crepúsculo</string>
+    <string name="mc_theme_g2_33">Violeta Nocturna</string>
+    <string name="mc_theme_g2_34">Rosa de Cacao</string>
+    <string name="mc_theme_g2_35">Melocotón Oceánico</string>
+    <string name="mc_theme_g2_36">Malva Esmeralda</string>
+    <string name="mc_theme_g2_37">Coral de Acero</string>
+    <string name="mc_theme_g2_38">Grafito y Lavanda</string>
+    <string name="mc_theme_g2_39">Sonrojo de Baya</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neón</string>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Chagua Mandhari</string>
+    <string name="mc_manage_themes">Dhibiti Mandhari</string>
+    <string name="mc_edit">Hariri</string>
+    <string name="mc_solid_colors">Rangi Thabiti</string>
+    <string name="mc_gradient_2_colors">Gradienti ya Rangi 2</string>
+    <string name="mc_gradient_3_colors">Gradienti ya Rangi 3</string>
+    <string name="mc_theme_custom">Kawaida</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Msingi</string>
+    <string name="mc_theme_s2">Buluu</string>
+    <string name="mc_theme_s3">Chungwa</string>
+    <string name="mc_theme_s4">Fukshia</string>
+    <string name="mc_theme_s5">Kijivu Kizito</string>
+    <string name="mc_theme_s6">Kijani</string>
+    <string name="mc_theme_s7">Sleti</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Zambarau</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sherbeti ya Machweo</string>
+    <string name="mc_theme_g2_2">Kioo cha Bahari</string>
+    <string name="mc_theme_g2_3">Tunda la Joka</string>
+    <string name="mc_theme_g2_4">Lindi la Bahari</string>
+    <string name="mc_theme_g2_5">Taa za Kaskazini</string>
+    <string name="mc_theme_g2_6">Buluu ya Bahari</string>
+    <string name="mc_theme_g2_7">Kristo</string>
+    <string name="mc_theme_g2_8">Nafuu</string>
+    <string name="mc_theme_g2_9">Shaba</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Mchanga</string>
+    <string name="mc_theme_g2_12">Mpigo wa Umeme</string>
+    <string name="mc_theme_g2_13">Mnanaa Mwangavu</string>
+    <string name="mc_theme_g2_14">Okidi Iliyokolea</string>
+    <string name="mc_theme_g2_15">Kivuli cha Sleti</string>
+    <string name="mc_theme_g2_16">Udongo wa Udongo</string>
+    <string name="mc_theme_g2_17">Buluu yenye Vumbi</string>
+    <string name="mc_theme_g2_18">Bustani ya Mzeituni</string>
+    <string name="mc_theme_g2_19">Rosa ya Pastel</string>
+    <string name="mc_theme_g2_20">Kaa la Asili</string>
+    <string name="mc_theme_g2_21">Obsidian ya Divai</string>
+    <string name="mc_theme_g2_22">Usiku wa Msitu</string>
+    <string name="mc_theme_g2_23">Buluu ya Usiku wa Manane</string>
+    <string name="mc_theme_g2_24">Kivuli cha Nyekundu</string>
+    <string name="mc_theme_g2_25">Magharibi ya Safiro</string>
+    <string name="mc_theme_g2_26">Mzeituni na Plum</string>
+    <string name="mc_theme_g2_27">Kaa Linalowaka</string>
+    <string name="mc_theme_g2_28">Bronzi ya Moto</string>
+    <string name="mc_theme_g2_29">Mpine na Shaba</string>
+    <string name="mc_theme_g2_31">Sage Iliyokolea</string>
+    <string name="mc_theme_g2_32">Plamu ya Magharibi</string>
+    <string name="mc_theme_g2_33">Ufagio wa Usiku</string>
+    <string name="mc_theme_g2_34">Rosa ya Kokoa</string>
+    <string name="mc_theme_g2_35">Pichi ya Bahari</string>
+    <string name="mc_theme_g2_36">Zamaraadi ya Mauve</string>
+    <string name="mc_theme_g2_37">Matumbawe ya Chuma</string>
+    <string name="mc_theme_g2_38">Grafiti ya Lavenda</string>
+    <string name="mc_theme_g2_39">Mwekundu wa Beri</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Niyoni</string>
+    <string name="mc_theme_g3_2">Mbingu</string>
+    <string name="mc_theme_g3_3">Kundi la Nyota</string>
+    <string name="mc_theme_g3_4">Nebula ya Buluu</string>
+    <string name="mc_theme_g3_5">Nyota ya Zamaradi</string>
+    <string name="mc_theme_g3_6">Azur Tulivu</string>
+    <string name="mc_theme_g3_7">Magharibi ya Dhahabu</string>
+    <string name="mc_theme_g3_8">Ukungu wa Zamaradi</string>
+    <string name="mc_theme_g3_9">Upeo wa Damu</string>
+    <string name="mc_theme_g3_10">Mbingu ya Bahari</string>
+    <string name="mc_theme_g3_11">Dhahabu Iliyokolea</string>
+</resources>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">테마 선택</string>
+    <string name="mc_manage_themes">테마 관리</string>
+    <string name="mc_edit">편집</string>
+    <string name="mc_solid_colors">단색</string>
+    <string name="mc_gradient_2_colors">2색 그라데이션</string>
+    <string name="mc_gradient_3_colors">3색 그라데이션</string>
+    <string name="mc_theme_custom">사용자 지정</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">기본</string>
+    <string name="mc_theme_s2">블루</string>
+    <string name="mc_theme_s3">오렌지</string>
+    <string name="mc_theme_s4">푸크시아</string>
+    <string name="mc_theme_s5">브라운</string>
+    <string name="mc_theme_s6">그린</string>
+    <string name="mc_theme_s7">슬레이트</string>
+    <string name="mc_theme_s8">인디고</string>
+    <string name="mc_theme_s9">청록</string>
+    <string name="mc_theme_s10">퍼플</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">선셋 셔벗</string>
+    <string name="mc_theme_g2_2">시 글라스</string>
+    <string name="mc_theme_g2_3">드래곤 프루트</string>
+    <string name="mc_theme_g2_4">오션 딥</string>
+    <string name="mc_theme_g2_5">노스 라이트</string>
+    <string name="mc_theme_g2_6">시 블루</string>
+    <string name="mc_theme_g2_7">크리스탈</string>
+    <string name="mc_theme_g2_8">릴리프</string>
+    <string name="mc_theme_g2_9">카퍼</string>
+    <string name="mc_theme_g2_10">아우라</string>
+    <string name="mc_theme_g2_11">그릿</string>
+    <string name="mc_theme_g2_12">일렉트릭 펄스</string>
+    <string name="mc_theme_g2_13">바이브런트 민트</string>
+    <string name="mc_theme_g2_14">딥 오키드</string>
+    <string name="mc_theme_g2_15">슬레이트 섀도우</string>
+    <string name="mc_theme_g2_16">클레이 어스</string>
+    <string name="mc_theme_g2_17">더스티 블루</string>
+    <string name="mc_theme_g2_18">올리브 가든</string>
+    <string name="mc_theme_g2_19">파스텔 로즈</string>
+    <string name="mc_theme_g2_20">러스틱 차콜</string>
+    <string name="mc_theme_g2_21">와인 옵시디언</string>
+    <string name="mc_theme_g2_22">포레스트 나이트</string>
+    <string name="mc_theme_g2_23">미드나잇 네이비</string>
+    <string name="mc_theme_g2_24">크림슨 섀도우</string>
+    <string name="mc_theme_g2_25">사파이어 더스크</string>
+    <string name="mc_theme_g2_26">올리브 플럼</string>
+    <string name="mc_theme_g2_27">번트 엠버</string>
+    <string name="mc_theme_g2_28">웜 브론즈</string>
+    <string name="mc_theme_g2_29">파인 카퍼</string>
+    <string name="mc_theme_g2_31">다크 세이지</string>
+    <string name="mc_theme_g2_32">트와일라잇 플럼</string>
+    <string name="mc_theme_g2_33">나이트 바이올렛</string>
+    <string name="mc_theme_g2_34">코코아 로즈</string>
+    <string name="mc_theme_g2_35">오샤닉 피치</string>
+    <string name="mc_theme_g2_36">에메랄드 모브</string>
+    <string name="mc_theme_g2_37">스틸 코랄</string>
+    <string name="mc_theme_g2_38">그래파이트 라벤더</string>
+    <string name="mc_theme_g2_39">베리 블러시</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">네온</string>
+    <string name="mc_theme_g3_2">스카이</string>
+    <string name="mc_theme_g3_3">갤럭시</string>
+    <string name="mc_theme_g3_4">블루 성운</string>
+    <string name="mc_theme_g3_5">에메랄드 스타</string>
+    <string name="mc_theme_g3_6">쿨 애저</string>
+    <string name="mc_theme_g3_7">골든 더스크</string>
+    <string name="mc_theme_g3_8">에메랄드 안개</string>
+    <string name="mc_theme_g3_9">크림슨 호라이즌</string>
+    <string name="mc_theme_g3_10">오샤닉 스카이</string>
+    <string name="mc_theme_g3_11">다크 골드</string>
+</resources>

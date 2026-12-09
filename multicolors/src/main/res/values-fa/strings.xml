@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">انتخاب تم</string>
+    <string name="mc_manage_themes">مدیریت تم‌ها</string>
+    <string name="mc_edit">ویرایش</string>
+    <string name="mc_solid_colors">رنگ‌های یکدست</string>
+    <string name="mc_gradient_2_colors">گرادیان ۲ رنگ</string>
+    <string name="mc_gradient_3_colors">گرادیان ۳ رنگ</string>
+    <string name="mc_theme_custom">سفارشی</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">پایه</string>
+    <string name="mc_theme_s2">آبی</string>
+    <string name="mc_theme_s3">نارنجی</string>
+    <string name="mc_theme_s4">سرخابی</string>
+    <string name="mc_theme_s5">قهوه‌ای</string>
+    <string name="mc_theme_s6">سبز</string>
+    <string name="mc_theme_s7">خاکستری سنگی</string>
+    <string name="mc_theme_s8">نیلی</string>
+    <string name="mc_theme_s9">فیروزه‌ای</string>
+    <string name="mc_theme_s10">بنفش</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">شربت غروب</string>
+    <string name="mc_theme_g2_2">شیشه دریا</string>
+    <string name="mc_theme_g2_3">میوه اژدها</string>
+    <string name="mc_theme_g2_4">اعماق اقیانوس</string>
+    <string name="mc_theme_g2_5">شفق قطبی</string>
+    <string name="mc_theme_g2_6">آبی دریا</string>
+    <string name="mc_theme_g2_7">کریستال</string>
+    <string name="mc_theme_g2_8">برجستگی</string>
+    <string name="mc_theme_g2_9">مس</string>
+    <string name="mc_theme_g2_10">هاله</string>
+    <string name="mc_theme_g2_11">ماسه سنگ</string>
+    <string name="mc_theme_g2_12">پالس الکتریکی</string>
+    <string name="mc_theme_g2_13">نعناع پررنگ</string>
+    <string name="mc_theme_g2_14">ارکیده تیره</string>
+    <string name="mc_theme_g2_15">سایه سنگی</string>
+    <string name="mc_theme_g2_16">خاک رس</string>
+    <string name="mc_theme_g2_17">آبی غبارآلود</string>
+    <string name="mc_theme_g2_18">باغ زیتون</string>
+    <string name="mc_theme_g2_19">رز پاستلی</string>
+    <string name="mc_theme_g2_20">زغال سنتی</string>
+    <string name="mc_theme_g2_21">آبسیدین شرابی</string>
+    <string name="mc_theme_g2_22">شب جنگل</string>
+    <string name="mc_theme_g2_23">سورمه‌ای نیمه‌شب</string>
+    <string name="mc_theme_g2_24">سایه ارغوانی</string>
+    <string name="mc_theme_g2_25">غروب یاقوت کبود</string>
+    <string name="mc_theme_g2_26">زیتونی و آلو</string>
+    <string name="mc_theme_g2_27">اخگر سوخته</string>
+    <string name="mc_theme_g2_28">برنز گرم</string>
+    <string name="mc_theme_g2_29">کاج و مس</string>
+    <string name="mc_theme_g2_31">مریم‌گلی تیره</string>
+    <string name="mc_theme_g2_32">آلوی غروب</string>
+    <string name="mc_theme_g2_33">بنفشه شب</string>
+    <string name="mc_theme_g2_34">رز کاکائویی</string>
+    <string name="mc_theme_g2_35">هلو اقیانوسی</string>
+    <string name="mc_theme_g2_36">زمرد ارغوانی</string>
+    <string name="mc_theme_g2_37">مرجان فولادی</string>
+    <string name="mc_theme_g2_38">اسطوخودوس گرافیت</string>
+    <string name="mc_theme_g2_39">سرخی توت</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">نئون</string>
+    <string name="mc_theme_g3_2">آسمان</string>
+    <string name="mc_theme_g3_3">کهکشان</string>
+    <string name="mc_theme_g3_4">سدیم آبی</string>
+    <string name="mc_theme_g3_5">ستاره زمردین</string>
+    <string name="mc_theme_g3_6">لاجوردی خنک</string>
+    <string name="mc_theme_g3_7">غروب طلایی</string>
+    <string name="mc_theme_g3_8">مه زمردین</string>
+    <string name="mc_theme_g3_9">افق ارغوانی</string>
+    <string name="mc_theme_g3_10">آسمان اقیانوس</string>
+    <string name="mc_theme_g3_11">طلای تیره</string>
+</resources>

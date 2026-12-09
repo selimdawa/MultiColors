@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Tema Seç</string>
+    <string name="mc_manage_themes">Temaları Yönet</string>
+    <string name="mc_edit">Düzenle</string>
+    <string name="mc_solid_colors">Düz Renkler</string>
+    <string name="mc_gradient_2_colors">2 Renkli Gradyanlar</string>
+    <string name="mc_gradient_3_colors">3 Renkli Gradyanlar</string>
+    <string name="mc_theme_custom">Özel</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Temel</string>
+    <string name="mc_theme_s2">Mavi</string>
+    <string name="mc_theme_s3">Turuncu</string>
+    <string name="mc_theme_s4">Fuşya</string>
+    <string name="mc_theme_s5">Kahverengi</string>
+    <string name="mc_theme_s6">Yeşil</string>
+    <string name="mc_theme_s7">Kayrak Grisi</string>
+    <string name="mc_theme_s8">Çivit Mavisi</string>
+    <string name="mc_theme_s9">Macun Yeşili</string>
+    <string name="mc_theme_s10">Mor</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Gün Batımı Şerbeti</string>
+    <string name="mc_theme_g2_2">Deniz Camı</string>
+    <string name="mc_theme_g2_3">Ejder Meyvesi</string>
+    <string name="mc_theme_g2_4">Okyanus Derinlikleri</string>
+    <string name="mc_theme_g2_5">Kuzey Işıkları</string>
+    <string name="mc_theme_g2_6">Deniz Mavisi</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Rölyef</string>
+    <string name="mc_theme_g2_9">Bakır</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Kum Taşı</string>
+    <string name="mc_theme_g2_12">Elektrik Darbesi</string>
+    <string name="mc_theme_g2_13">Canlı Nane</string>
+    <string name="mc_theme_g2_14">Koyu Orkide</string>
+    <string name="mc_theme_g2_15">Kayrak Gölgesi</string>
+    <string name="mc_theme_g2_16">Killi Toprak</string>
+    <string name="mc_theme_g2_17">Tozlu Mavi</string>
+    <string name="mc_theme_g2_18">Zeytin Bahçesi</string>
+    <string name="mc_theme_g2_19">Pastel Gül</string>
+    <string name="mc_theme_g2_20">Rustik Kömür</string>
+    <string name="mc_theme_g2_21">Şarap Obsidyeni</string>
+    <string name="mc_theme_g2_22">Orman Gecesi</string>
+    <string name="mc_theme_g2_23">Gece Yarısı Lacivert</string>
+    <string name="mc_theme_g2_24">Koyu Kırmızı Gölge</string>
+    <string name="mc_theme_g2_25">Safir Alacakaranlık</string>
+    <string name="mc_theme_g2_26">Zeytin Mürdüm</string>
+    <string name="mc_theme_g2_27">Yanık Kor</string>
+    <string name="mc_theme_g2_28">Sıcak Bronz</string>
+    <string name="mc_theme_g2_29">Çam ve Bakır</string>
+    <string name="mc_theme_g2_31">Koyu Adaçayı</string>
+    <string name="mc_theme_g2_32">Alacakaranlık Mürdüm</string>
+    <string name="mc_theme_g2_33">Gece Menekşesi</string>
+    <string name="mc_theme_g2_34">Kakaolu Gül</string>
+    <string name="mc_theme_g2_35">Okyanus Şeftalisi</string>
+    <string name="mc_theme_g2_36">Zümrüt Eflatun</string>
+    <string name="mc_theme_g2_37">Çelik Mercan</string>
+    <string name="mc_theme_g2_38">Grafit Lavanta</string>
+    <string name="mc_theme_g2_39">Böğürtlen Allığı</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Gökyüzü</string>
+    <string name="mc_theme_g3_3">Galaksi</string>
+    <string name="mc_theme_g3_4">Mavi Bulutsu</string>
+    <string name="mc_theme_g3_5">Zümrüt Yıldız</string>
+    <string name="mc_theme_g3_6">Serin Turkuaz</string>
+    <string name="mc_theme_g3_7">Altın Alacakaranlık</string>
+    <string name="mc_theme_g3_8">Zümrüt Sisi</string>
+    <string name="mc_theme_g3_9">Kızıl Ufuk</string>
+    <string name="mc_theme_g3_10">Okyanus Göğü</string>
+    <string name="mc_theme_g3_11">Koyu Altın</string>
+</resources>

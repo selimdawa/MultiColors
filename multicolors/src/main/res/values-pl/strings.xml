@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Wybierz motyw</string>
+    <string name="mc_manage_themes">Zarządzaj motywami</string>
+    <string name="mc_edit">Edytuj</string>
+    <string name="mc_solid_colors">Jednolite kolory</string>
+    <string name="mc_gradient_2_colors">Gradienty 2-kolorowe</string>
+    <string name="mc_gradient_3_colors">Gradienty 3-kolorowe</string>
+    <string name="mc_theme_custom">Niestandardowy</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Podstawowy</string>
+    <string name="mc_theme_s2">Niebieski</string>
+    <string name="mc_theme_s3">Pomarańczowy</string>
+    <string name="mc_theme_s4">Fuksja</string>
+    <string name="mc_theme_s5">Brązowy</string>
+    <string name="mc_theme_s6">Zielony</string>
+    <string name="mc_theme_s7">Łupkowy</string>
+    <string name="mc_theme_s8">Indygo</string>
+    <string name="mc_theme_s9">Cyjan</string>
+    <string name="mc_theme_s10">Fioletowy</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sorbet Zachodzącego Słońca</string>
+    <string name="mc_theme_g2_2">Morskie Szkło</string>
+    <string name="mc_theme_g2_3">Smoczy Owoc</string>
+    <string name="mc_theme_g2_4">Oceaniczne Głębiny</string>
+    <string name="mc_theme_g2_5">Zorza Polarna</string>
+    <string name="mc_theme_g2_6">Morski Niebieski</string>
+    <string name="mc_theme_g2_7">Kryształ</string>
+    <string name="mc_theme_g2_8">Ulga</string>
+    <string name="mc_theme_g2_9">Miedź</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Piaskowiec</string>
+    <string name="mc_theme_g2_12">Impuls Elektryczny</string>
+    <string name="mc_theme_g2_13">Wyrazista Mięta</string>
+    <string name="mc_theme_g2_14">Ciemna Storczyk</string>
+    <string name="mc_theme_g2_15">Cień Łupka</string>
+    <string name="mc_theme_g2_16">Gliniana Ziemia</string>
+    <string name="mc_theme_g2_17">Zakurzony Niebieski</string>
+    <string name="mc_theme_g2_18">Gaj Oliwny</string>
+    <string name="mc_theme_g2_19">Pastelowa Róż</string>
+    <string name="mc_theme_g2_20">Rustykalny Węgiel</string>
+    <string name="mc_theme_g2_21">Winny Obsydian</string>
+    <string name="mc_theme_g2_22">Leśna Noc</string>
+    <string name="mc_theme_g2_23">Północny Granat</string>
+    <string name="mc_theme_g2_24">Karmazynowy Cień</string>
+    <string name="mc_theme_g2_25">Szafirowy Zmierzch</string>
+    <string name="mc_theme_g2_26">Oliwkowa Śliwka</string>
+    <string name="mc_theme_g2_27">Płonący Żar</string>
+    <string name="mc_theme_g2_28">Ciepły Brąz</string>
+    <string name="mc_theme_g2_29">Sosna i Miedź</string>
+    <string name="mc_theme_g2_31">Ciemna Szałwia</string>
+    <string name="mc_theme_g2_32">Zimowa Śliwka</string>
+    <string name="mc_theme_g2_33">Nocny Fiołek</string>
+    <string name="mc_theme_g2_34">Kakaowa Róża</string>
+    <string name="mc_theme_g2_35">Oceaniczna Brzoskwinia</string>
+    <string name="mc_theme_g2_36">Szmaragdowy Fiołkoworóżowy</string>
+    <string name="mc_theme_g2_37">Stalowy Koral</string>
+    <string name="mc_theme_g2_38">Grafitowa Lawenda</string>
+    <string name="mc_theme_g2_39">Jagodowy Rumieniec</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Niebo</string>
+    <string name="mc_theme_g3_3">Galaktyka</string>
+    <string name="mc_theme_g3_4">Błękitna Mgławica</string>
+    <string name="mc_theme_g3_5">Szmaragdowa Gwiazda</string>
+    <string name="mc_theme_g3_6">Chłodny Lazur</string>
+    <string name="mc_theme_g3_7">Złoty Zmierzch</string>
+    <string name="mc_theme_g3_8">Szmaragdowa Mgła</string>
+    <string name="mc_theme_g3_9">Karmazynowy Horyzont</string>
+    <string name="mc_theme_g3_10">Oceaniczne Niebo</string>
+    <string name="mc_theme_g3_11">Ciemne Złoto</string>
+</resources>

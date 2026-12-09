@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Velg tema</string>
+    <string name="mc_manage_themes">Administrer temaer</string>
+    <string name="mc_edit">Rediger</string>
+    <string name="mc_solid_colors">Ensfargede</string>
+    <string name="mc_gradient_2_colors">2-fargede fargeoverganger</string>
+    <string name="mc_gradient_3_colors">3-fargede fargeoverganger</string>
+    <string name="mc_theme_custom">Tilpasset</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Basis</string>
+    <string name="mc_theme_s2">Blå</string>
+    <string name="mc_theme_s3">Oransje</string>
+    <string name="mc_theme_s4">Fuksia</string>
+    <string name="mc_theme_s5">Brun</string>
+    <string name="mc_theme_s6">Grønn</string>
+    <string name="mc_theme_s7">Skifer</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Lilla</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Solnedgangssorbet</string>
+    <string name="mc_theme_g2_2">Havglass</string>
+    <string name="mc_theme_g2_3">Dragefrukt</string>
+    <string name="mc_theme_g2_4">Havets dyp</string>
+    <string name="mc_theme_g2_5">Nordlys</string>
+    <string name="mc_theme_g2_6">Havblå</string>
+    <string name="mc_theme_g2_7">Krystall</string>
+    <string name="mc_theme_g2_8">Reliéf</string>
+    <string name="mc_theme_g2_9">Kopper</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Sandstein</string>
+    <string name="mc_theme_g2_12">Elektrisk puls</string>
+    <string name="mc_theme_g2_13">Frisk mynte</string>
+    <string name="mc_theme_g2_14">Mørk orkidé</string>
+    <string name="mc_theme_g2_15">Skifferskygge</string>
+    <string name="mc_theme_g2_16">Leirjord</string>
+    <string name="mc_theme_g2_17">Støvete blå</string>
+    <string name="mc_theme_g2_18">Olivenhage</string>
+    <string name="mc_theme_g2_19">Pastellrose</string>
+    <string name="mc_theme_g2_20">Rustikt trekull</string>
+    <string name="mc_theme_g2_21">Vin-obsidian</string>
+    <string name="mc_theme_g2_22">Skogsnatt</string>
+    <string name="mc_theme_g2_23">Midnattsmarineblå</string>
+    <string name="mc_theme_g2_24">Karmosinrød skygge</string>
+    <string name="mc_theme_g2_25">Safirskumring</string>
+    <string name="mc_theme_g2_26">Olivenplomme</string>
+    <string name="mc_theme_g2_27">Brændt glød</string>
+    <string name="mc_theme_g2_28">Varm bronse</string>
+    <string name="mc_theme_g2_29">Furu og kobber</string>
+    <string name="mc_theme_g2_31">Mørk salvie</string>
+    <string name="mc_theme_g2_32">Skumringsplomme</string>
+    <string name="mc_theme_g2_33">Nattfiol</string>
+    <string name="mc_theme_g2_34">Kakaorose</string>
+    <string name="mc_theme_g2_35">Oceansk fersken</string>
+    <string name="mc_theme_g2_36">Smaragd mauve</string>
+    <string name="mc_theme_g2_37">Stålkorall</string>
+    <string name="mc_theme_g2_38">Grafitlavendel</string>
+    <string name="mc_theme_g2_39">Bærrødme</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Himmel</string>
+    <string name="mc_theme_g3_3">Galakse</string>
+    <string name="mc_theme_g3_4">Blå tåke</string>
+    <string name="mc_theme_g3_5">Smaragdstjerne</string>
+    <string name="mc_theme_g3_6">Kjølig azurblå</string>
+    <string name="mc_theme_g3_7">Gylden skumring</string>
+    <string name="mc_theme_g3_8">Smaragdtåke</string>
+    <string name="mc_theme_g3_9">Karmosinrød horisont</string>
+    <string name="mc_theme_g3_10">Oceansk himmel</string>
+    <string name="mc_theme_g3_11">Mørkt gull</string>
+</resources>

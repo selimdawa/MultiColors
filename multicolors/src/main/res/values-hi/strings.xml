@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">थीम चुनें</string>
+    <string name="mc_manage_themes">थीम प्रबंधित करें</string>
+    <string name="mc_edit">संपादन करें</string>
+    <string name="mc_solid_colors">ठोस रंग</string>
+    <string name="mc_gradient_2_colors">2 रंगों के ग्रेडिएंट</string>
+    <string name="mc_gradient_3_colors">3 रंगों के ग्रेडिएंट</string>
+    <string name="mc_theme_custom">कस्टम</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">मूल</string>
+    <string name="mc_theme_s2">नीला</string>
+    <string name="mc_theme_s3">नारंगी</string>
+    <string name="mc_theme_s4">गहरा गुलाबी</string>
+    <string name="mc_theme_s5">भूरा</string>
+    <string name="mc_theme_s6">हरा</string>
+    <string name="mc_theme_s7">स्लेट</string>
+    <string name="mc_theme_s8">इंडिगो</string>
+    <string name="mc_theme_s9">टील</string>
+    <string name="mc_theme_s10">बैंगनी</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">सूर्यास्त शर्बत</string>
+    <string name="mc_theme_g2_2">समुद्री कांच</string>
+    <string name="mc_theme_g2_3">ड्रैगन फ्रूट</string>
+    <string name="mc_theme_g2_4">समुद्री गहराई</string>
+    <string name="mc_theme_g2_5">उत्तरी रोशनी</string>
+    <string name="mc_theme_g2_6">समुद्री नीला</string>
+    <string name="mc_theme_g2_7">क्रिस्टल</string>
+    <string name="mc_theme_g2_8">रिलीफ़</string>
+    <string name="mc_theme_g2_9">तांबा</string>
+    <string name="mc_theme_g2_10">ऑरा</string>
+    <string name="mc_theme_g2_11">ग्रिट</string>
+    <string name="mc_theme_g2_12">इलेक्ट्रिक पल्स</string>
+    <string name="mc_theme_g2_13">चमकदार पुदीना</string>
+    <string name="mc_theme_g2_14">गहरा ऑर्किड</string>
+    <string name="mc_theme_g2_15">स्लेट छाया</string>
+    <string name="mc_theme_g2_16">मिट्टी की धरती</string>
+    <string name="mc_theme_g2_17">धुंधला नीला</string>
+    <string name="mc_theme_g2_18">जैतून का बगीचा</string>
+    <string name="mc_theme_g2_19">पेस्टेल गुलाब</string>
+    <string name="mc_theme_g2_20">देहाती कोयला</string>
+    <string name="mc_theme_g2_21">वाइन ऑब्सीडियन</string>
+    <string name="mc_theme_g2_22">जंगल की रात</string>
+    <string name="mc_theme_g2_23">आधी रात का नेवी</string>
+    <string name="mc_theme_g2_24">गहरी लाल छाया</string>
+    <string name="mc_theme_g2_25">नीलम संध्या</string>
+    <string name="mc_theme_g2_26">जैतून आलूबुखारा</string>
+    <string name="mc_theme_g2_27">जलता हुआ अंगारा</string>
+    <string name="mc_theme_g2_28">गर्म कांस्य</string>
+    <string name="mc_theme_g2_29">पाइन तांबा</string>
+    <string name="mc_theme_g2_31">गहरा सेज</string>
+    <string name="mc_theme_g2_32">संध्या आलूचे</string>
+    <string name="mc_theme_g2_33">रात का बैंगनी</string>
+    <string name="mc_theme_g2_34">कोको गुलाब</string>
+    <string name="mc_theme_g2_35">समुद्री आड़ू</string>
+    <string name="mc_theme_g2_36">पन्ना मोव</string>
+    <string name="mc_theme_g2_37">स्टील मूंगा</string>
+    <string name="mc_theme_g2_38">ग्रेफाइट लेवेंडर</string>
+    <string name="mc_theme_g2_39">बेरी ब्लश</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">नियॉन</string>
+    <string name="mc_theme_g3_2">आसमान</string>
+    <string name="mc_theme_g3_3">आकाशगंगा</string>
+    <string name="mc_theme_g3_4">नीला नेबुला</string>
+    <string name="mc_theme_g3_5">पन्ना सितारा</string>
+    <string name="mc_theme_g3_6">शीतल आसमानी</string>
+    <string name="mc_theme_g3_7">सुनहरी संध्या</string>
+    <string name="mc_theme_g3_8">पन्ना कोहरा</string>
+    <string name="mc_theme_g3_9">गहरा लाल क्षितिज</string>
+    <string name="mc_theme_g3_10">समुद्री आसमान</string>
+    <string name="mc_theme_g3_11">गहरा सोना</string>
+</resources>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">ጭብጥ ይምረጡ</string>
+    <string name="mc_manage_themes">ጭብጦችን ያስተዳድሩ</string>
+    <string name="mc_edit">አርትዕ</string>
+    <string name="mc_solid_colors">ነጠላ ቀለሞች</string>
+    <string name="mc_gradient_2_colors">የ2 ቀለሞች ግራዲየንት</string>
+    <string name="mc_gradient_3_colors">የ3 ቀለሞች ግራዲየንት</string>
+    <string name="mc_theme_custom">ብጁ</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">መሰረታዊ</string>
+    <string name="mc_theme_s2">ሰማያዊ</string>
+    <string name="mc_theme_s3">ብርትኳናማ</string>
+    <string name="mc_theme_s4">ፉክሺያ</string>
+    <string name="mc_theme_s5">ቡናማ</string>
+    <string name="mc_theme_s6">አረንጓዴ</string>
+    <string name="mc_theme_s7">ስሌት</string>
+    <string name="mc_theme_s8">ኢንዲጎ</string>
+    <string name="mc_theme_s9">ቲል</string>
+    <string name="mc_theme_s10">ሐምራዊ</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">የፀሐይ መግቢያ ሶርቤት</string>
+    <string name="mc_theme_g2_2">የባህር መስተዋት</string>
+    <string name="mc_theme_g2_3">የዘንዶ ፍሬ</string>
+    <string name="mc_theme_g2_4">የውቅያኖስ ጥልቀት</string>
+    <string name="mc_theme_g2_5">የሰሜን መብራቶች</string>
+    <string name="mc_theme_g2_6">የባህር ሰማያዊ</string>
+    <string name="mc_theme_g2_7">ክሪስታል</string>
+    <string name="mc_theme_g2_8">እፎይታ</string>
+    <string name="mc_theme_g2_9">መዳብ</string>
+    <string name="mc_theme_g2_10">ኦራ</string>
+    <string name="mc_theme_g2_11">አሸዋ</string>
+    <string name="mc_theme_g2_12">የኤሌክትሪክ ምት</string>
+    <string name="mc_theme_g2_13">ደማቅ ከአንበሳ</string>
+    <string name="mc_theme_g2_14">ጥቁር ኦርኪድ</string>
+    <string name="mc_theme_g2_15">የስሌት ጥላ</string>
+    <string name="mc_theme_g2_16">የሸክላ አፈር</string>
+    <string name="mc_theme_g2_17">ትቢያማ ሰማያዊ</string>
+    <string name="mc_theme_g2_18">የወይራ አትክልት</string>
+    <string name="mc_theme_g2_19">ፓስቴል ጽጌሬዳ</string>
+    <string name="mc_theme_g2_20">ባህላዊ ከሰል</string>
+    <string name="mc_theme_g2_21">የወይን ኦብሲዲያን</string>
+    <string name="mc_theme_g2_22">የጫካ ሌሊት</string>
+    <string name="mc_theme_g2_23">እኩለ ሌሊት ኔቪ</string>
+    <string name="mc_theme_g2_24">ቀይ ጥላ</string>
+    <string name="mc_theme_g2_25">የሳፋየር ምሽት</string>
+    <string name="mc_theme_g2_26">የወይራ ፕለም</string>
+    <string name="mc_theme_g2_27">የነደደ ፍሕም</string>
+    <string name="mc_theme_g2_28">ሞቅ ያለ ነሐስ</string>
+    <string name="mc_theme_g2_29">የጥល់ መዳብ</string>
+    <string name="mc_theme_g2_31">ጥቁር ሴጅ</string>
+    <string name="mc_theme_g2_32">የምሽት ፕለም</string>
+    <string name="mc_theme_g2_33">የሌሊት ቫዮሌት</string>
+    <string name="mc_theme_g2_34">የኮኮዋ ጽጌሬዳ</string>
+    <string name="mc_theme_g2_35">የውቅያኖስ ፒች</string>
+    <string name="mc_theme_g2_36">ኤመራልድ ሞቭ</string>
+    <string name="mc_theme_g2_37">የብረት ኮራል</string>
+    <string name="mc_theme_g2_38">ግራፋይት ላቬንደር</string>
+    <string name="mc_theme_g2_39">የቤሪ ቅላት</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">ኒዮን</string>
+    <string name="mc_theme_g3_2">ሰማይ</string>
+    <string name="mc_theme_g3_3">ጋላክሲ</string>
+    <string name="mc_theme_g3_4">ሰማያዊ ኔቡላ</string>
+    <string name="mc_theme_g3_5">የኤመራልድ ኮከብ</string>
+    <string name="mc_theme_g3_6">ቀዝቃዛ አዙሬ</string>
+    <string name="mc_theme_g3_7">ወርቃማ ምሽት</string>
+    <string name="mc_theme_g3_8">የኤመራልድ ጉም</string>
+    <string name="mc_theme_g3_9">ቀይ አድማስ</string>
+    <string name="mc_theme_g3_10">የውቅያኖስ ሰማይ</string>
+    <string name="mc_theme_g3_11">ጥቁር ወርቅ</string>
+</resources>

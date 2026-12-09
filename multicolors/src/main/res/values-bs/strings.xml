@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Odaberi temu</string>
+    <string name="mc_manage_themes">Upravljanje temama</string>
+    <string name="mc_edit">Uredi</string>
+    <string name="mc_solid_colors">Jednobojno</string>
+    <string name="mc_gradient_2_colors">Gradijenti sa 2 boje</string>
+    <string name="mc_gradient_3_colors">Gradijenti sa 3 boje</string>
+    <string name="mc_theme_custom">Prilagođeno</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Osnovno</string>
+    <string name="mc_theme_s2">Plava</string>
+    <string name="mc_theme_s3">Narandžasta</string>
+    <string name="mc_theme_s4">Fuksija</string>
+    <string name="mc_theme_s5">Smeđa</string>
+    <string name="mc_theme_s6">Zelena</string>
+    <string name="mc_theme_s7">Škriljevac</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Tirkizna</string>
+    <string name="mc_theme_s10">Ljubičasta</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sorbet zalaska sunca</string>
+    <string name="mc_theme_g2_2">Morsko staklo</string>
+    <string name="mc_theme_g2_3">Zmajevo voće</string>
+    <string name="mc_theme_g2_4">Okeanske dubine</string>
+    <string name="mc_theme_g2_5">Polarna svjetlost</string>
+    <string name="mc_theme_g2_6">Morsko plava</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Reljef</string>
+    <string name="mc_theme_g2_9">Bakar</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Pješčar</string>
+    <string name="mc_theme_g2_12">Električni puls</string>
+    <string name="mc_theme_g2_13">Živahna nane</string>
+    <string name="mc_theme_g2_14">Tamna orhideja</string>
+    <string name="mc_theme_g2_15">Sjena škriljevca</string>
+    <string name="mc_theme_g2_16">Glinena zemlja</string>
+    <string name="mc_theme_g2_17">Zamućeno plava</string>
+    <string name="mc_theme_g2_18">Maslinik</string>
+    <string name="mc_theme_g2_19">Pastelna ruža</string>
+    <string name="mc_theme_g2_20">Rustikalni ćumur</string>
+    <string name="mc_theme_g2_21">Vinski opsidijan</string>
+    <string name="mc_theme_g2_22">Šumska noć</string>
+    <string name="mc_theme_g2_23">Ponoćno tamnoplava</string>
+    <string name="mc_theme_g2_24">Grimizna sjena</string>
+    <string name="mc_theme_g2_25">Safirni sumrak</string>
+    <string name="mc_theme_g2_26">Maslinasta šljiva</string>
+    <string name="mc_theme_g2_27">Izgorjeli žar</string>
+    <string name="mc_theme_g2_28">Topla bronza</string>
+    <string name="mc_theme_g2_29">Bor i bakar</string>
+    <string name="mc_theme_g2_31">Tamna žalfija</string>
+    <string name="mc_theme_g2_32">Sumračna šljiva</string>
+    <string name="mc_theme_g2_33">Noćna ljubičica</string>
+    <string name="mc_theme_g2_34">Kakao ruža</string>
+    <string name="mc_theme_g2_35">Oceanska breskva</string>
+    <string name="mc_theme_g2_36">Smaragdno ružičasto-ljubičasta</string>
+    <string name="mc_theme_g2_37">Čelični koral</string>
+    <string name="mc_theme_g2_38">Grafitna lavanda</string>
+    <string name="mc_theme_g2_39">Voćno rumenilo</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Nebo</string>
+    <string name="mc_theme_g3_3">Galaksija</string>
+    <string name="mc_theme_g3_4">Plava maglina</string>
+    <string name="mc_theme_g3_5">Smaragdna zvijezda</string>
+    <string name="mc_theme_g3_6">Hladna azurna</string>
+    <string name="mc_theme_g3_7">Zlatni sumrak</string>
+    <string name="mc_theme_g3_8">Smaragdna magla</string>
+    <string name="mc_theme_g3_9">Grimizni horizont</string>
+    <string name="mc_theme_g3_10">Oceansko nebo</string>
+    <string name="mc_theme_g3_11">Tamno zlato</string>
+</resources>

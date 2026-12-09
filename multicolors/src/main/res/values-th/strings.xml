@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">เลือกธีม</string>
+    <string name="mc_manage_themes">จัดการธีม</string>
+    <string name="mc_edit">แก้ไข</string>
+    <string name="mc_solid_colors">สีทึบ</string>
+    <string name="mc_gradient_2_colors">ไล่เฉดสี 2 สี</string>
+    <string name="mc_gradient_3_colors">ไล่เฉดสี 3 สี</string>
+    <string name="mc_theme_custom">กำหนดเอง</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">พื้นฐาน</string>
+    <string name="mc_theme_s2">น้ำเงิน</string>
+    <string name="mc_theme_s3">ส้ม</string>
+    <string name="mc_theme_s4">บานเย็น</string>
+    <string name="mc_theme_s5">น้ำตาล</string>
+    <string name="mc_theme_s6">เขียว</string>
+    <string name="mc_theme_s7">สเลท</string>
+    <string name="mc_theme_s8">คราม</string>
+    <string name="mc_theme_s9">เขียวไข่นกการเวก</string>
+    <string name="mc_theme_s10">ม่วง</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">ซอร์เบต์อาทิตย์อัสดง</string>
+    <string name="mc_theme_g2_2">แก้วทะเล</string>
+    <string name="mc_theme_g2_3">แก้วมังกร</string>
+    <string name="mc_theme_g2_4">ห้วงมหาสมุทร</string>
+    <string name="mc_theme_g2_5">แสงเหนือ</string>
+    <string name="mc_theme_g2_6">ฟ้าทะเล</string>
+    <string name="mc_theme_g2_7">คริสตัล</string>
+    <string name="mc_theme_g2_8">นูนต่ำ</string>
+    <string name="mc_theme_g2_9">ทองแดง</string>
+    <string name="mc_theme_g2_10">ออรา</string>
+    <string name="mc_theme_g2_11">กรวดหิน</string>
+    <string name="mc_theme_g2_12">พัลส์ไฟฟ้า</string>
+    <string name="mc_theme_g2_13">มิ้นต์สดใส</string>
+    <string name="mc_theme_g2_14">กล้วยไม้เข้ม</string>
+    <string name="mc_theme_g2_15">เงาสเลท</string>
+    <string name="mc_theme_g2_16">ดินเหนียว</string>
+    <string name="mc_theme_g2_17">ฟ้าหม่น</string>
+    <string name="mc_theme_g2_18">สวนมะกอก</string>
+    <string name="mc_theme_g2_19">กุหลาบพาสเทล</string>
+    <string name="mc_theme_g2_20">ถ่านคลาสสิก</string>
+    <string name="mc_theme_g2_21">ไวน์ออบซิเดียน</string>
+    <string name="mc_theme_g2_22">ป่ายามค่ำคืน</string>
+    <string name="mc_theme_g2_23">กรมท่าเที่ยงคืน</string>
+    <string name="mc_theme_g2_24">เงาสีชาด</string>
+    <string name="mc_theme_g2_25">ไพลินยามเย็น</string>
+    <string name="mc_theme_g2_26">มะกอกและพลัม</string>
+    <string name="mc_theme_g2_27">ถ่านมอดสนิท</string>
+    <string name="mc_theme_g2_28">บรอนซ์อบอุ่น</string>
+    <string name="mc_theme_g2_29">สนและทองแดง</string>
+    <string name="mc_theme_g2_31">เขียวเสจเข้ม</string>
+    <string name="mc_theme_g2_32">พลัมยามสลัว</string>
+    <string name="mc_theme_g2_33">ม่วงราตรี</string>
+    <string name="mc_theme_g2_34">กุหลาบโกโก้</string>
+    <string name="mc_theme_g2_35">พีชมหาสมุทร</string>
+    <string name="mc_theme_g2_36">มรกตอมม่วง</string>
+    <string name="mc_theme_g2_37">ปะการังเหล็ก</string>
+    <string name="mc_theme_g2_38">ลาเวนเดอร์กราไฟต์</string>
+    <string name="mc_theme_g2_39">เบอร์รีเขินอาย</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">นีออน</string>
+    <string name="mc_theme_g3_2">ท้องฟ้า</string>
+    <string name="mc_theme_g3_3">กาแล็กซี</string>
+    <string name="mc_theme_g3_4">เนบิวลาสีน้ำเงิน</string>
+    <string name="mc_theme_g3_5">ดาวมรกต</string>
+    <string name="mc_theme_g3_6">ฟ้าครามเย็นตา</string>
+    <string name="mc_theme_g3_7">ยามเย็นสีทอง</string>
+    <string name="mc_theme_g3_8">หมอกมรกต</string>
+    <string name="mc_theme_g3_9">ขอบฟ้าสีชาด</string>
+    <string name="mc_theme_g3_10">ฟ้ามหาสมุทร</string>
+    <string name="mc_theme_g3_11">ทองเข้ม</string>
+</resources>

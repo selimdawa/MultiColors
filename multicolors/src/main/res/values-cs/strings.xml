@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Vybrat motiv</string>
+    <string name="mc_manage_themes">Spravovat motivy</string>
+    <string name="mc_edit">Upravit</string>
+    <string name="mc_solid_colors">Jednolité barvy</string>
+    <string name="mc_gradient_2_colors">2barevné přechody</string>
+    <string name="mc_gradient_3_colors">3barevné přechody</string>
+    <string name="mc_theme_custom">Vlastní</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Základní</string>
+    <string name="mc_theme_s2">Modrá</string>
+    <string name="mc_theme_s3">Oranžová</string>
+    <string name="mc_theme_s4">Fuchsiová</string>
+    <string name="mc_theme_s5">Hnědá</string>
+    <string name="mc_theme_s6">Zelená</string>
+    <string name="mc_theme_s7">Břidlicová</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Tyrkysová</string>
+    <string name="mc_theme_s10">Fialová</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Západ slunce sorbet</string>
+    <string name="mc_theme_g2_2">Mořské sklo</string>
+    <string name="mc_theme_g2_3">Dračí ovoce</string>
+    <string name="mc_theme_g2_4">Oceánské hlubiny</string>
+    <string name="mc_theme_g2_5">Polární záře</string>
+    <string name="mc_theme_g2_6">Mořská modř</string>
+    <string name="mc_theme_g2_7">Křišťál</string>
+    <string name="mc_theme_g2_8">Reliéf</string>
+    <string name="mc_theme_g2_9">Měď</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Pískovec</string>
+    <string name="mc_theme_g2_12">Elektrický impuls</string>
+    <string name="mc_theme_g2_13">Svěží máta</string>
+    <string name="mc_theme_g2_14">Tmavá orchidej</string>
+    <string name="mc_theme_g2_15">Břidlicový stín</string>
+    <string name="mc_theme_g2_16">Jílovitá země</string>
+    <string name="mc_theme_g2_17">Kouřová modř</string>
+    <string name="mc_theme_g2_18">Olivový háj</string>
+    <string name="mc_theme_g2_19">Pastelová růže</string>
+    <string name="mc_theme_g2_20">Rustikální uhlí</string>
+    <string name="mc_theme_g2_21">Vínový obsidián</string>
+    <string name="mc_theme_g2_22">Lesní noc</string>
+    <string name="mc_theme_g2_23">Půlnoční námořní modř</string>
+    <string name="mc_theme_g2_24">Purpurový stín</string>
+    <string name="mc_theme_g2_25">Safírový soumrak</string>
+    <string name="mc_theme_g2_26">Olivová švestka</string>
+    <string name="mc_theme_g2_27">Žhavý uhlík</string>
+    <string name="mc_theme_g2_28">Teplý bronz</string>
+    <string name="mc_theme_g2_29">Borovice a měď</string>
+    <string name="mc_theme_g2_31">Tmavá šalvěj</string>
+    <string name="mc_theme_g2_32">Soumraková švestka</string>
+    <string name="mc_theme_g2_33">Noční fialka</string>
+    <string name="mc_theme_g2_34">Kakaová růže</string>
+    <string name="mc_theme_g2_35">Oceánská broskev</string>
+    <string name="mc_theme_g2_36">Smaragdově fialková</string>
+    <string name="mc_theme_g2_37">Ocelový korál</string>
+    <string name="mc_theme_g2_38">Grafitová levandule</string>
+    <string name="mc_theme_g2_39">Bobulový ruměnec</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Obloha</string>
+    <string name="mc_theme_g3_3">Galaxie</string>
+    <string name="mc_theme_g3_4">Modrá mlhovina</string>
+    <string name="mc_theme_g3_5">Smaragdová hvězda</string>
+    <string name="mc_theme_g3_6">Chladivá azurová</string>
+    <string name="mc_theme_g3_7">Zlatý soumrak</string>
+    <string name="mc_theme_g3_8">Smaragdová mlha</string>
+    <string name="mc_theme_g3_9">Purpurový obzor</string>
+    <string name="mc_theme_g3_10">Oceánská obloha</string>
+    <string name="mc_theme_g3_11">Tmavé zlato</string>
+</resources>

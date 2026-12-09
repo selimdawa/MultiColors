@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">থিম নির্বাচন করুন</string>
+    <string name="mc_manage_themes">থিম পরিচালনা করুন</string>
+    <string name="mc_edit">সম্পাদনা</string>
+    <string name="mc_solid_colors">এক রঙা</string>
+    <string name="mc_gradient_2_colors">২ রঙের গ্রেডিয়েন্ট</string>
+    <string name="mc_gradient_3_colors">৩ রঙের গ্রেডিয়েন্ট</string>
+    <string name="mc_theme_custom">কাস্টম</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">মৌলিক</string>
+    <string name="mc_theme_s2">নীল</string>
+    <string name="mc_theme_s3">কমলা</string>
+    <string name="mc_theme_s4">ফুশিয়া</string>
+    <string name="mc_theme_s5">বাদামী</string>
+    <string name="mc_theme_s6">সবুজ</string>
+    <string name="mc_theme_s7">স্লেট</string>
+    <string name="mc_theme_s8">ইন্ডিগো</string>
+    <string name="mc_theme_s9">টিল</string>
+    <string name="mc_theme_s10">বেগুনি</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">সূর্যাস্তের শরবত</string>
+    <string name="mc_theme_g2_2">সামুদ্রিক কাচ</string>
+    <string name="mc_theme_g2_3">ড্রাগন ফল</string>
+    <string name="mc_theme_g2_4">সাগরের গভীরতা</string>
+    <string name="mc_theme_g2_5">মেরুজ্যোতি</string>
+    <string name="mc_theme_g2_6">সামুদ্রিক নীল</string>
+    <string name="mc_theme_g2_7">স্ফটিক</string>
+    <string name="mc_theme_g2_8">রিলিফ</string>
+    <string name="mc_theme_g2_9">তামা</string>
+    <string name="mc_theme_g2_10">অরা</string>
+    <string name="mc_theme_g2_11">গ্রিট</string>
+    <string name="mc_theme_g2_12">বৈদ্যুতিক স্পন্দন</string>
+    <string name="mc_theme_g2_13">উজ্জ্বল পুদিনা</string>
+    <string name="mc_theme_g2_14">গাঢ় অর্কিড</string>
+    <string name="mc_theme_g2_15">স্লেট ছায়া</string>
+    <string name="mc_theme_g2_16">কাদামাটি</string>
+    <string name="mc_theme_g2_17">ধূলিমলিন নীল</string>
+    <string name="mc_theme_g2_18">জলপাই বাগান</string>
+    <string name="mc_theme_g2_19">প্যাস্টেল গোলাপ</string>
+    <string name="mc_theme_g2_20">গ্রাম্য কয়লা</string>
+    <string name="mc_theme_g2_21">ওয়াইন অবসিডিয়ান</string>
+    <string name="mc_theme_g2_22">বনের রাত</string>
+    <string name="mc_theme_g2_23">মধ্যরাতের নেভি</string>
+    <string name="mc_theme_g2_24">গাঢ় লাল ছায়া</string>
+    <string name="mc_theme_g2_25">নীলা গোধূলি</string>
+    <string name="mc_theme_g2_26">জলপাই প্লাম</string>
+    <string name="mc_theme_g2_27">পোড়া অঙ্গার</string>
+    <string name="mc_theme_g2_28">উষ্ণ ব্রোঞ্জ</string>
+    <string name="mc_theme_g2_29">পাইন তামা</string>
+    <string name="mc_theme_g2_31">গাঢ় সেজ</string>
+    <string name="mc_theme_g2_32">গোধূলির প্লাম</string>
+    <string name="mc_theme_g2_33">রাতের বায়োলেট</string>
+    <string name="mc_theme_g2_34">কোকো গোলাপ</string>
+    <string name="mc_theme_g2_35">সামুদ্রিক পিচ</string>
+    <string name="mc_theme_g2_36">পান্না মাউভ</string>
+    <string name="mc_theme_g2_37">ইস্পাত প্রবাল</string>
+    <string name="mc_theme_g2_38">গ্রাফাইট ল্যাভেন্ডার</string>
+    <string name="mc_theme_g2_39">বেরি ব্লাশ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">নিয়ন</string>
+    <string name="mc_theme_g3_2">আকাশ</string>
+    <string name="mc_theme_g3_3">ছায়াপথ</string>
+    <string name="mc_theme_g3_4">নীল নেবুলা</string>
+    <string name="mc_theme_g3_5">পান্না তারা</string>
+    <string name="mc_theme_g3_6">শীতল আসমানি</string>
+    <string name="mc_theme_g3_7">সোনালী গোধূলি</string>
+    <string name="mc_theme_g3_8">পান্না কুয়াশা</string>
+    <string name="mc_theme_g3_9">গাঢ় লাল দিগন্ত</string>
+    <string name="mc_theme_g3_10">সামুদ্রিক আকাশ</string>
+    <string name="mc_theme_g3_11">গাঢ় সোনা</string>
+</resources>

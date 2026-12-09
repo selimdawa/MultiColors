@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Yan Àkòrí</string>
+    <string name="mc_manage_themes">Àkóso Àwọn Àkòrí</string>
+    <string name="mc_edit">Àtúnṣe</string>
+    <string name="mc_solid_colors">Àwọn Àwọ̀ Kíkún</string>
+    <string name="mc_gradient_2_colors">Àwọ̀ Gradient 2</string>
+    <string name="mc_gradient_3_colors">Àwọ̀ Gradient 3</string>
+    <string name="mc_theme_custom">Àkànṣe</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Pátápátá</string>
+    <string name="mc_theme_s2">Aláwọ̀ Aró</string>
+    <string name="mc_theme_s3">Aláwọ̀ Ọsàn</string>
+    <string name="mc_theme_s4">Fukshia</string>
+    <string name="mc_theme_s5">Aláwọ̀ Kọfí</string>
+    <string name="mc_theme_s6">Aláwọ̀ Ewé</string>
+    <string name="mc_theme_s7">Sileti</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Aláwọ̀ Èso Àjàrà</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sherbet Iwọ-Oorun</string>
+    <string name="mc_theme_g2_2">Glasi Òkun</string>
+    <string name="mc_theme_g2_3">Èso Dírágónì</string>
+    <string name="mc_theme_g2_4">Ìjìnlẹ̀ Òkun</string>
+    <string name="mc_theme_g2_5">Àwọn Ìmọ́lẹ̀ Àríwá</string>
+    <string name="mc_theme_g2_6">Aró Òkun</string>
+    <string name="mc_theme_g2_7">Kristali</string>
+    <string name="mc_theme_g2_8">Ìtura</string>
+    <string name="mc_theme_g2_9">Idẹ</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Irin-àgbà</string>
+    <string name="mc_theme_g2_12">Ìgboná Iná Mọ̀nàmọ́ná</string>
+    <string name="mc_theme_g2_13">Ewé Minti</string>
+    <string name="mc_theme_g2_14">Orchid Dúdú</string>
+    <string name="mc_theme_g2_15">Iji Sileti</string>
+    <string name="mc_theme_g2_16">Ilẹ̀ Amọ̀</string>
+    <string name="mc_theme_g2_17">Aró Ekuru</string>
+    <string name="mc_theme_g2_18">Ọgbà Òróró</string>
+    <string name="mc_theme_g2_19">Rọ́ọ̀sì Pastel</string>
+    <string name="mc_theme_g2_20">Eérú Igbó</string>
+    <string name="mc_theme_g2_21">Òkúta Wáìnì</string>
+    <string name="mc_theme_g2_22">Òru Igbó</string>
+    <string name="mc_theme_g2_23">Aró Òru Pátápátá</string>
+    <string name="mc_theme_g2_24">Iji Pupa</string>
+    <string name="mc_theme_g2_25">Àṣálẹ́ Safire</string>
+    <string name="mc_theme_g2_26">Olifi ati Plum</string>
+    <string name="mc_theme_g2_27">Eyín Iná gbigbona</string>
+    <string name="mc_theme_g2_28">Idẹ Gbona</string>
+    <string name="mc_theme_g2_29">Pine ati Baba</string>
+    <string name="mc_theme_g2_31">Sage Dúdú</string>
+    <string name="mc_theme_g2_32">Plum Àṣálẹ́</string>
+    <string name="mc_theme_g2_33">Violet Òru</string>
+    <string name="mc_theme_g2_34">Rọ́ọ̀sì Koko</string>
+    <string name="mc_theme_g2_35">Èso Píìṣì Òkun</string>
+    <string name="mc_theme_g2_36">Emerald Mauve</string>
+    <string name="mc_theme_g2_37">Korali Irin</string>
+    <string name="mc_theme_g2_38">Lavender Grafaiti</string>
+    <string name="mc_theme_g2_39">Pupa Beri</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neoni</string>
+    <string name="mc_theme_g3_2">Òfurufú</string>
+    <string name="mc_theme_g3_3">Galaksi</string>
+    <string name="mc_theme_g3_4">Nebula Aró</string>
+    <string name="mc_theme_g3_5">Ìràwọ̀ Emerald</string>
+    <string name="mc_theme_g3_6">Azure Tutù</string>
+    <string name="mc_theme_g3_7">Àṣálẹ́ Wúrà</string>
+    <string name="mc_theme_g3_8">Iji Emerald</string>
+    <string name="mc_theme_g3_9">Ibi-ojú-ọjọ́ Pupa</string>
+    <string name="mc_theme_g3_10">Òfurufú Òkun</string>
+    <string name="mc_theme_g3_11">Wúrà Dúdú</string>
+</resources>

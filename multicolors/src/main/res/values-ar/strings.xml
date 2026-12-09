@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">أزرق مغبر</string>
     <string name="mc_theme_g2_18">حديقة الزيتون</string>
     <string name="mc_theme_g2_19">وردي هادئ</string>
+    <string name="mc_theme_g2_20">فحم ترابي</string>
+    <string name="mc_theme_g2_21">أوبسيديان نبيذي</string>
+    <string name="mc_theme_g2_22">غابة الليل</string>
+    <string name="mc_theme_g2_23">كحلي الليل</string>
+    <string name="mc_theme_g2_24">ظل قرمزي</string>
+    <string name="mc_theme_g2_25">شفق الياقوت</string>
+    <string name="mc_theme_g2_26">زيتوني وعنابي</string>
+    <string name="mc_theme_g2_27">جمر محترق</string>
+    <string name="mc_theme_g2_28">برونز دافئ</string>
+    <string name="mc_theme_g2_29">صنوبر ونحاس</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نيون</string>

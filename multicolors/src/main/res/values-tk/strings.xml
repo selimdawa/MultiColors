@@ -1,0 +1,75 @@
+<resources>
+    <string name="mc_select_theme">Fony saýlaň</string>
+    <string name="mc_manage_themes">Fonlary dolandyrmak</string>
+    <string name="mc_edit">Özgertmek</string>
+
+    <string name="mc_solid_colors">Ýeke-täk reňkler</string>
+    <string name="mc_gradient_2_colors">2 reňkli gradiýentler</string>
+    <string name="mc_gradient_3_colors">3 reňkli gradiýentler</string>
+    <string name="mc_theme_custom">Hususy</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Esasy</string>
+    <string name="mc_theme_s2">Gök</string>
+    <string name="mc_theme_s3">Mäş реňк</string>
+    <string name="mc_theme_s4">Fuksiýa</string>
+    <string name="mc_theme_s5">Goňur</string>
+    <string name="mc_theme_s6">Yaşyl</string>
+    <string name="mc_theme_s7">Boz taş</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Firuzä deňiz</string>
+    <string name="mc_theme_s10">Melewşe</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Gün batan şerbeti</string>
+    <string name="mc_theme_g2_2">Deňiz çüýşesi</string>
+    <string name="mc_theme_g2_3">Ajdaha miwesi</string>
+    <string name="mc_theme_g2_4">Okean çuňluklary</string>
+    <string name="mc_theme_g2_5">Demirgazyk çyralary</string>
+    <string name="mc_theme_g2_6">Deňiz göki</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Relef</string>
+    <string name="mc_theme_g2_9">Mis</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Çäge daş</string>
+    <string name="mc_theme_g2_12">Elektrik urgusy</string>
+    <string name="mc_theme_g2_13">Diri narpyz</string>
+    <string name="mc_theme_g2_14">Garaňky orhideýa</string>
+    <string name="mc_theme_g2_15">Şifer kölegesi</string>
+    <string name="mc_theme_g2_16">Pahsa toprak</string>
+    <string name="mc_theme_g2_17">Tozly gök</string>
+    <string name="mc_theme_g2_18">Zeýtun bagy</string>
+    <string name="mc_theme_g2_19">Pastel bägül</string>
+    <string name="mc_theme_g2_20">Kömür</string>
+    <string name="mc_theme_g2_21">Şerap obsidiany</string>
+    <string name="mc_theme_g2_22">Tokaý gijesi</string>
+    <string name="mc_theme_g2_23">Gije ýarym gök</string>
+    <string name="mc_theme_g2_24">Gyzyl kölege</string>
+    <string name="mc_theme_g2_25">Sapfir gijesi</string>
+    <string name="mc_theme_g2_26">Zeýtun garaly</string>
+    <string name="mc_theme_g2_27">Ýanan çog</string>
+    <string name="mc_theme_g2_28">Mähirli bürünç</string>
+    <string name="mc_theme_g2_29">Garagaç we mis</string>
+    <string name="mc_theme_g2_31">Garaňky adaçaý</string>
+    <string name="mc_theme_g2_32">Gije garaly</string>
+    <string name="mc_theme_g2_33">Gije melewşesi</string>
+    <string name="mc_theme_g2_34">Kakao bägüli</string>
+    <string name="mc_theme_g2_35">Okean şeftalisi</string>
+    <string name="mc_theme_g2_36">Zümret mov</string>
+    <string name="mc_theme_g2_37">Polat merjen</string>
+    <string name="mc_theme_g2_38">Grafit lawandasy</string>
+    <string name="mc_theme_g2_39">Ýertutan gyzyly</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Asman</string>
+    <string name="mc_theme_g3_3">Galaktika</string>
+    <string name="mc_theme_g3_4">Gök dumanlyk</string>
+    <string name="mc_theme_g3_5">Zümret ýyldyz</string>
+    <string name="mc_theme_g3_6">Sowuk mawy</string>
+    <string name="mc_theme_g3_7">Altyn gije</string>
+    <string name="mc_theme_g3_8">Zümret dumany</string>
+    <string name="mc_theme_g3_9">Gyzyl ufuk</string>
+    <string name="mc_theme_g3_10">Okean asmany</string>
+    <string name="mc_theme_g3_11">Garaňky altyn</string>
+</resources>

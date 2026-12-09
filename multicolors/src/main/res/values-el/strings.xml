@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Επιλογή θέματος</string>
+    <string name="mc_manage_themes">Διαχείριση θεμάτων</string>
+    <string name="mc_edit">Επεξεργασία</string>
+    <string name="mc_solid_colors">Συμπαγή χρώματα</string>
+    <string name="mc_gradient_2_colors">Διαβαθμίσεις 2 χρωμάτων</string>
+    <string name="mc_gradient_3_colors">Διαβαθμίσεις 3 χρωμάτων</string>
+    <string name="mc_theme_custom">Προσαρμοσμένο</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Βασικό</string>
+    <string name="mc_theme_s2">Μπλε</string>
+    <string name="mc_theme_s3">Πορτοκαλί</string>
+    <string name="mc_theme_s4">Φούξια</string>
+    <string name="mc_theme_s5">Καφέ</string>
+    <string name="mc_theme_s6">Πράσινο</string>
+    <string name="mc_theme_s7">Σχιστόλιθος</string>
+    <string name="mc_theme_s8">Ινδικό μπλε</string>
+    <string name="mc_theme_s9">Σιαν</string>
+    <string name="mc_theme_s10">Μοβ</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Σορμπέ ηλιοβασιλέματος</string>
+    <string name="mc_theme_g2_2">Γυαλί θαλάσσης</string>
+    <string name="mc_theme_g2_3">Φρούτο του δράκου</string>
+    <string name="mc_theme_g2_4">Ωκεάνια βάθη</string>
+    <string name="mc_theme_g2_5">Βόρειο σέλας</string>
+    <string name="mc_theme_g2_6">Μπλε της θάλασσας</string>
+    <string name="mc_theme_g2_7">Κρύσταλλο</string>
+    <string name="mc_theme_g2_8">Ανάγλυφο</string>
+    <string name="mc_theme_g2_9">Χαλκός</string>
+    <string name="mc_theme_g2_10">Άυρα</string>
+    <string name="mc_theme_g2_11">Άμμος</string>
+    <string name="mc_theme_g2_12">Ηλεκτρικός παλμός</string>
+    <string name="mc_theme_g2_13">Ζωντανή μέντα</string>
+    <string name="mc_theme_g2_14">Σκούρα ορχιδέα</string>
+    <string name="mc_theme_g2_15">Σκιά σχιστόλιθου</string>
+    <string name="mc_theme_g2_16">Πήλινη γη</string>
+    <string name="mc_theme_g2_17">Σκονισμένο μπλε</string>
+    <string name="mc_theme_g2_18">Ελαιώνας</string>
+    <string name="mc_theme_g2_19">Παστέλ τριαντάφυλλο</string>
+    <string name="mc_theme_g2_20">Ρουστίκ κάρβουνο</string>
+    <string name="mc_theme_g2_21">Οψιδιανός κρασιού</string>
+    <string name="mc_theme_g2_22">Νύχτα στο δάσος</string>
+    <string name="mc_theme_g2_23">Μεσονύχτιο ναυτικό μπλε</string>
+    <string name="mc_theme_g2_24">Κατακόκκινη σκιά</string>
+    <string name="mc_theme_g2_25">Δειλινό σαπφείρου</string>
+    <string name="mc_theme_g2_26">Ελιά και δαμάσκηνο</string>
+    <string name="mc_theme_g2_27">Καμμένο κάρβουνο</string>
+    <string name="mc_theme_g2_28">Θερμός μπρούντζος</string>
+    <string name="mc_theme_g2_29">Πεύκο και χαλκός</string>
+    <string name="mc_theme_g2_31">Σκούρο φασκόμηλο</string>
+    <string name="mc_theme_g2_32">Δειλινό δαμάσκηνο</string>
+    <string name="mc_theme_g2_33">Νυχτερινή βιολέτα</string>
+    <string name="mc_theme_g2_34">Τριαντάφυλλο κακάο</string>
+    <string name="mc_theme_g2_35">Ωκεάνιο ροδάκινο</string>
+    <string name="mc_theme_g2_36">Σμαραγδένιο μωβ</string>
+    <string name="mc_theme_g2_37">Ατσάλινο κοράλλι</string>
+    <string name="mc_theme_g2_38">Γραφίτης λεβάντα</string>
+    <string name="mc_theme_g2_39">Κόκκινο μούρο</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Νέον</string>
+    <string name="mc_theme_g3_2">Ουρανός</string>
+    <string name="mc_theme_g3_3">Γαλαξίας</string>
+    <string name="mc_theme_g3_4">Μπλε νεφέλωμα</string>
+    <string name="mc_theme_g3_5">Σμαραγδένιο αστέρι</string>
+    <string name="mc_theme_g3_6">Δροσερό γαλάζιο</string>
+    <string name="mc_theme_g3_7">Χρυσό δειλινό</string>
+    <string name="mc_theme_g3_8">Σμαραγδένια ομίχλη</string>
+    <string name="mc_theme_g3_9">Κατακόκκινος ορίζοντας</string>
+    <string name="mc_theme_g3_10">Ωκεάνιος ουρανός</string>
+    <string name="mc_theme_g3_11">Σκούρος χρυσός</string>
+</resources>

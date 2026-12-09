@@ -39,6 +39,24 @@
     <string name="mc_theme_g2_17">Azul Empoeirado</string>
     <string name="mc_theme_g2_18">Jardim de oliveiras</string>
     <string name="mc_theme_g2_19">Rosa Pastel</string>
+    <string name="mc_theme_g2_20">Carvão Rústico</string>
+    <string name="mc_theme_g2_21">Obsidiana Vinho</string>
+    <string name="mc_theme_g2_22">Noite da Floresta</string>
+    <string name="mc_theme_g2_23">Azul Meia-Noite</string>
+    <string name="mc_theme_g2_24">Sombra Carmesim</string>
+    <string name="mc_theme_g2_25">Crepúsculo de Safira</string>
+    <string name="mc_theme_g2_26">Azeitona e Ameixa</string>
+    <string name="mc_theme_g2_27">Brasa Queimada</string>
+    <string name="mc_theme_g2_28">Bronze Quente</string>
+    <string name="mc_theme_g2_29">Pinho e Cobre</string>
+    <string name="mc_theme_g2_32">Ameixa do Crepúsculo</string>
+    <string name="mc_theme_g2_33">Violeta Noturna</string>
+    <string name="mc_theme_g2_34">Rosa Cacau</string>
+    <string name="mc_theme_g2_35">Pêssego Oceânico</string>
+    <string name="mc_theme_g2_36">Malva Esmeralda</string>
+    <string name="mc_theme_g2_37">Coral de Aço</string>
+    <string name="mc_theme_g2_38">Grafite e Lavanda</string>
+    <string name="mc_theme_g2_39">Rubor de Baga</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Họrọ Isiokwu</string>
+    <string name="mc_manage_themes">Jikwaa Isiokwu</string>
+    <string name="mc_edit">Kọọ</string>
+    <string name="mc_solid_colors">Agba Ndị Siri Ike</string>
+    <string name="mc_gradient_2_colors">Gradient Agba 2</string>
+    <string name="mc_gradient_3_colors">Gradient Agba 3</string>
+    <string name="mc_theme_custom">Nke Gị</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Nke Mbụ</string>
+    <string name="mc_theme_s2">Akwụkwọ Ndụ Anụnụ</string>
+    <string name="mc_theme_s3">Oroma</string>
+    <string name="mc_theme_s4">Fukshia</string>
+    <string name="mc_theme_s5">Kọfị</string>
+    <string name="mc_theme_s6">Akwụkwọ Ndụ</string>
+    <string name="mc_theme_s7">Sụleti</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Odo Odo</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sherbet Anwụ Nda</string>
+    <string name="mc_theme_g2_2">Ugogbe Osimiri</string>
+    <string name="mc_theme_g2_3">Mkpụrụ Dragon</string>
+    <string name="mc_theme_g2_4">Omimi Osimiri</string>
+    <string name="mc_theme_g2_5">Ihe Ndị Ugwu</string>
+    <string name="mc_theme_g2_6">Akwụkwọ Ndụ Anụnụ Osimiri</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Enyemaka</string>
+    <string name="mc_theme_g2_9">Ọla Kọpa</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Ájá</string>
+    <string name="mc_theme_g2_12">Ụda Ọkụ Ebe Ahụ</string>
+    <string name="mc_theme_g2_13">Minti Na-enwu Enwu</string>
+    <string name="mc_theme_g2_14">Orchid Ọchịchịrị</string>
+    <string name="mc_theme_g2_15">Ndo Sụleti</string>
+    <string name="mc_theme_g2_16">Ala Ulo</string>
+    <string name="mc_theme_g2_17">Anụnụ Uzuzu</string>
+    <string name="mc_theme_g2_18">Ubi Olive</string>
+    <string name="mc_theme_g2_19">Rose Pastel</string>
+    <string name="mc_theme_g2_20">Igbudụ Ọkụ</string>
+    <string name="mc_theme_g2_21">Obsidian Mmanya</string>
+    <string name="mc_theme_g2_22">Abalị Ọhịa</string>
+    <string name="mc_theme_g2_23">Anụnụ Etiti Abalị</string>
+    <string name="mc_theme_g2_24">Ndo Mba Mba</string>
+    <string name="mc_theme_g2_25">Mgbede Safir</string>
+    <string name="mc_theme_g2_26">Olive na Plum</string>
+    <string name="mc_theme_g2_27">Ịhịhịa Ọkụ</string>
+    <string name="mc_theme_g2_28">Ọla Bronze Na-ekpo Ọkụ</string>
+    <string name="mc_theme_g2_29">Pine na Ọla Kọpa</string>
+    <string name="mc_theme_g2_31">Sage Ọchịchịrị</string>
+    <string name="mc_theme_g2_32">Plum Mgbede</string>
+    <string name="mc_theme_g2_33">Violet Abalị</string>
+    <string name="mc_theme_g2_34">Rose Koko</string>
+    <string name="mc_theme_g2_35">Peach Osimiri</string>
+    <string name="mc_theme_g2_36">Emerald Mauve</string>
+    <string name="mc_theme_g2_37">Coral Ígwè</string>
+    <string name="mc_theme_g2_38">Lavender Grafait</string>
+    <string name="mc_theme_g2_39">Uhie Beri</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Niyon</string>
+    <string name="mc_theme_g3_2">Eluigwe</string>
+    <string name="mc_theme_g3_3">Galaksi</string>
+    <string name="mc_theme_g3_4">Nebula Anụnụ</string>
+    <string name="mc_theme_g3_5">Kpakpando Emerald</string>
+    <string name="mc_theme_g3_6">Azure Jụụ</string>
+    <string name="mc_theme_g3_7">Mgbede Ọlaedee</string>
+    <string name="mc_theme_g3_8">Igwe Emerald</string>
+    <string name="mc_theme_g3_9">Uche Uhie</string>
+    <string name="mc_theme_g3_10">Eluigwe Osimiri</string>
+    <string name="mc_theme_g3_11">Ọlaedee Ọchịchịrị</string>
+</resources>

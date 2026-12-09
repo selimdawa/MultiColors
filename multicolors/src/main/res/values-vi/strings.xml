@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Chọn chủ đề</string>
+    <string name="mc_manage_themes">Quản lý chủ đề</string>
+    <string name="mc_edit">Chỉnh sửa</string>
+    <string name="mc_solid_colors">Màu đơn</string>
+    <string name="mc_gradient_2_colors">Chuyển màu 2 sắc</string>
+    <string name="mc_gradient_3_colors">Chuyển màu 3 sắc</string>
+    <string name="mc_theme_custom">Tùy chỉnh</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Cơ bản</string>
+    <string name="mc_theme_s2">Xanh dương</string>
+    <string name="mc_theme_s3">Cam</string>
+    <string name="mc_theme_s4">Hồng cánh sen</string>
+    <string name="mc_theme_s5">Nâu</string>
+    <string name="mc_theme_s6">Xanh lá</string>
+    <string name="mc_theme_s7">Xám đá</string>
+    <string name="mc_theme_s8">Xàm chàm</string>
+    <string name="mc_theme_s9">Xanh ngọc</string>
+    <string name="mc_theme_s10">Tím</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Kem hoàng hôn</string>
+    <string name="mc_theme_g2_2">Thủy tinh biển</string>
+    <string name="mc_theme_g2_3">Thanh long</string>
+    <string name="mc_theme_g2_4">Đáy đại dương</string>
+    <string name="mc_theme_g2_5">Bắc cực quang</string>
+    <string name="mc_theme_g2_6">Xanh biển</string>
+    <string name="mc_theme_g2_7">Pha lê</string>
+    <string name="mc_theme_g2_8">Chạm khắc</string>
+    <string name="mc_theme_g2_9">Đồng</string>
+    <string name="mc_theme_g2_10">Hào quang</string>
+    <string name="mc_theme_g2_11">Hạt cát</string>
+    <string name="mc_theme_g2_12">Xung điện</string>
+    <string name="mc_theme_g2_13">Bạc hà tươi</string>
+    <string name="mc_theme_g2_14">Lan thẫm</string>
+    <string name="mc_theme_g2_15">Bóng xám đá</string>
+    <string name="mc_theme_g2_16">Đất sét</string>
+    <string name="mc_theme_g2_17">Xanh bụi</string>
+    <string name="mc_theme_g2_18">Vườn ô liu</string>
+    <string name="mc_theme_g2_19">Hồng nhạt</string>
+    <string name="mc_theme_g2_20">Than mộc mạc</string>
+    <string name="mc_theme_g2_21">Hắc diệu thạch đỏ</string>
+    <string name="mc_theme_g2_22">Đêm rừng rậm</string>
+    <string name="mc_theme_g2_23">Xanh thẫm nửa đêm</string>
+    <string name="mc_theme_g2_24">Bóng đỏ thẫm</string>
+    <string name="mc_theme_g2_25">Chiều Sapphire</string>
+    <string name="mc_theme_g2_26">Mận ô liu</string>
+    <string name="mc_theme_g2_27">Than hồng rực</string>
+    <string name="mc_theme_g2_28">Đồng thau ấm</string>
+    <string name="mc_theme_g2_29">Thông và đồng</string>
+    <string name="mc_theme_g2_31">Xanh xám thẫm</string>
+    <string name="mc_theme_g2_32">Mận chạng vạng</string>
+    <string name="mc_theme_g2_33">Tím đêm</string>
+    <string name="mc_theme_g2_34">Hồng Ca cao</string>
+    <string name="mc_theme_g2_35">Đào biển</string>
+    <string name="mc_theme_g2_36">Ngọc lục bảo tím nhạt</string>
+    <string name="mc_theme_g2_37">San hô thép</string>
+    <string name="mc_theme_g2_38">Oải hương đá mịn</string>
+    <string name="mc_theme_g2_39">Ứng đỏ quả mộng</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Bầu trời</string>
+    <string name="mc_theme_g3_3">Ngân hà</string>
+    <string name="mc_theme_g3_4">Tinh vân xanh</string>
+    <string name="mc_theme_g3_5">Sao ngọc lục bảo</string>
+    <string name="mc_theme_g3_6">Xanh mát</string>
+    <string name="mc_theme_g3_7">Hoàng hôn vàng</string>
+    <string name="mc_theme_g3_8">Sương ngọc lục bảo</string>
+    <string name="mc_theme_g3_9">Chân trời đỏ thẫm</string>
+    <string name="mc_theme_g3_10">Bầu trời đại dương</string>
+    <string name="mc_theme_g3_11">Vàng thẫm</string>
+</resources>

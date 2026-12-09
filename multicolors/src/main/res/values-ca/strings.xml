@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Selecciona el tema</string>
+    <string name="mc_manage_themes">Gestiona els temes</string>
+    <string name="mc_edit">Edita</string>
+    <string name="mc_solid_colors">Colors sòlids</string>
+    <string name="mc_gradient_2_colors">Gradients de 2 colors</string>
+    <string name="mc_gradient_3_colors">Gradients de 3 colors</string>
+    <string name="mc_theme_custom">Personalitzat</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Bàsic</string>
+    <string name="mc_theme_s2">Blau</string>
+    <string name="mc_theme_s3">Taronja</string>
+    <string name="mc_theme_s4">Fúcsia</string>
+    <string name="mc_theme_s5">Marró</string>
+    <string name="mc_theme_s6">Verd</string>
+    <string name="mc_theme_s7">Pissarra</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Turquesa</string>
+    <string name="mc_theme_s10">Llila</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Sorbit de posta de sol</string>
+    <string name="mc_theme_g2_2">Vidre de mar</string>
+    <string name="mc_theme_g2_3">Fruit del drac</string>
+    <string name="mc_theme_g2_4">Profunditats oceàniques</string>
+    <string name="mc_theme_g2_5">Aurora boreal</string>
+    <string name="mc_theme_g2_6">Blau de mar</string>
+    <string name="mc_theme_g2_7">Cristall</string>
+    <string name="mc_theme_g2_8">Relleu</string>
+    <string name="mc_theme_g2_9">Coure</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Sora</string>
+    <string name="mc_theme_g2_12">Pulsació elèctrica</string>
+    <string name="mc_theme_g2_13">Menta vibrant</string>
+    <string name="mc_theme_g2_14">Orquídia fosca</string>
+    <string name="mc_theme_g2_15">Ombra de pissarra</string>
+    <string name="mc_theme_g2_16">Terra d\'argila</string>
+    <string name="mc_theme_g2_17">Blau polsós</string>
+    <string name="mc_theme_g2_18">Jardí d\'oliveres</string>
+    <string name="mc_theme_g2_19">Rosa pastel</string>
+    <string name="mc_theme_g2_20">Carbó rústic</string>
+    <string name="mc_theme_g2_21">Obsidiana de vi</string>
+    <string name="mc_theme_g2_22">Nit de bosc</string>
+    <string name="mc_theme_g2_23">Blau marí de mitjanit</string>
+    <string name="mc_theme_g2_24">Ombra carmesí</string>
+    <string name="mc_theme_g2_25">Crepuscle de safir</string>
+    <string name="mc_theme_g2_26">Oliva i pruna</string>
+    <string name="mc_theme_g2_27">Brasa cremada</string>
+    <string name="mc_theme_g2_28">Bronze càlid</string>
+    <string name="mc_theme_g2_29">Pi i coure</string>
+    <string name="mc_theme_g2_31">Sàlvia fosca</string>
+    <string name="mc_theme_g2_32">Pruna de crepuscle</string>
+    <string name="mc_theme_g2_33">Violeta de nit</string>
+    <string name="mc_theme_g2_34">Rosa cacau</string>
+    <string name="mc_theme_g2_35">Pressec oceànic</string>
+    <string name="mc_theme_g2_36">Esmeralda malva</string>
+    <string name="mc_theme_g2_37">Coral d\'acer</string>
+    <string name="mc_theme_g2_38">Espígol grafit</string>
+    <string name="mc_theme_g2_39">Llavis de fruita</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neó</string>
+    <string name="mc_theme_g3_2">Cel</string>
+    <string name="mc_theme_g3_3">Galàxia</string>
+    <string name="mc_theme_g3_4">Nebulosa blava</string>
+    <string name="mc_theme_g3_5">Estel d\'esmeralda</string>
+    <string name="mc_theme_g3_6">Atzur fresc</string>
+    <string name="mc_theme_g3_7">Crepuscle daurat</string>
+    <string name="mc_theme_g3_8">Boira d\'esmeralda</string>
+    <string name="mc_theme_g3_9">Horitzó carmesí</string>
+    <string name="mc_theme_g3_10">Cel oceànic</string>
+    <string name="mc_theme_g3_11">Or fosc</string>
+</resources>

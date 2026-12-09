@@ -1,0 +1,75 @@
+<resources>
+    <string name="mc_select_theme">Mövzu seçin</string>
+    <string name="mc_manage_themes">Mövzuları idarə et</string>
+    <string name="mc_edit">Düzəliş et</string>
+    <string name="mc_solid_colors">Bütöv rənglər</string>
+    <string name="mc_gradient_2_colors">2 rəngli qradiyentlər</string>
+    <string name="mc_gradient_3_colors">3 rəngli qradiyentlər</string>
+    <string name="mc_theme_custom">Xüsusi</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Əsas</string>
+    <string name="mc_theme_s2">Mavi</string>
+    <string name="mc_theme_s3">Narıncı</string>
+    <string name="mc_theme_s4">Fuksiya</string>
+    <string name="mc_theme_s5">Qəhvəyi</string>
+    <string name="mc_theme_s6">Yaşıl</string>
+    <string name="mc_theme_s7">Boz daş</string>
+    <string name="mc_theme_s8">İndiqo</string>
+    <string name="mc_theme_s9">Tünd firuzəyi</string>
+    <string name="mc_theme_s10">Bənövşəyi</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Qürub şərbəti</string>
+    <string name="mc_theme_g2_2">Dəniz şüşəsi</string>
+    <string name="mc_theme_g2_3">Əjdaha meyvəsi</string>
+    <string name="mc_theme_g2_4">Okean dərinlikləri</string>
+    <string name="mc_theme_g2_5">Şimal işıqları</string>
+    <string name="mc_theme_g2_6">Dəniz mavisi</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Relyef</string>
+    <string name="mc_theme_g2_9">Mis</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Qrit</string>
+    <string name="mc_theme_g2_12">Elektrik nəbzi</string>
+    <string name="mc_theme_g2_13">Canlı nanə</string>
+    <string name="mc_theme_g2_14">Tünd orxideya</string>
+    <string name="mc_theme_g2_15">Şifer kölgəsi</string>
+    <string name="mc_theme_g2_16">Gilli torpaq</string>
+    <string name="mc_theme_g2_17">Tozlu mavi</string>
+    <string name="mc_theme_g2_18">Zeytun bağı</string>
+    <string name="mc_theme_g2_19">Pastel qızılgül</string>
+    <string name="mc_theme_g2_20">Rustik kömür</string>
+    <string name="mc_theme_g2_21">Şərab obsidiani</string>
+    <string name="mc_theme_g2_22">Meşə gecəsi</string>
+    <string name="mc_theme_g2_23">Gecə yarısı lacivərd</string>
+    <string name="mc_theme_g2_24">Al-qırmızı kölgə</string>
+    <string name="mc_theme_g2_25">Sapfir qürubu</string>
+    <string name="mc_theme_g2_26">Zeytun gavalı</string>
+    <string name="mc_theme_g2_27">Yanmış köz</string>
+    <string name="mc_theme_g2_28">İsti bürünc</string>
+    <string name="mc_theme_g2_29">Şam və mis</string>
+    <string name="mc_theme_g2_31">Tünd adaçayı</string>
+    <string name="mc_theme_g2_32">Alaqaranlıq gavalı</string>
+    <string name="mc_theme_g2_33">Gecə bənövşəsi</string>
+    <string name="mc_theme_g2_34">Kakao qızılgül</string>
+    <string name="mc_theme_g2_35">Okean şaftalısı</string>
+    <string name="mc_theme_g2_36">Zümrüd mov</string>
+    <string name="mc_theme_g2_37">Polad mərcan</string>
+    <string name="mc_theme_g2_38">Qrafit lavanda</string>
+    <string name="mc_theme_g2_39">Giləmeyvə ənliyi</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Səma</string>
+    <string name="mc_theme_g3_3">Qalaktika</string>
+    <string name="mc_theme_g3_4">Mavi dumanlıq</string>
+    <string name="mc_theme_g3_5">Zümrüd ulduz</string>
+    <string name="mc_theme_g3_6">Sərin lacivərd</string>
+    <string name="mc_theme_g3_7">Qızılı qürub</string>
+    <string name="mc_theme_g3_8">Zümrüd dumanı</string>
+
+    <string name="mc_theme_g3_9">Al-qırmızı üfüq</string>
+    <string name="mc_theme_g3_10">Okean səması</string>
+    <string name="mc_theme_g3_11">Tünd qızıl</string>
+</resources>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Rûkar hilbijêre</string>
+    <string name="mc_manage_themes">Rûkaran birêve bibe</string>
+    <string name="mc_edit">Sertêvkirin</string>
+    <string name="mc_solid_colors">Rengên sade</string>
+    <string name="mc_gradient_2_colors">Gradientên 2 rengî</string>
+    <string name="mc_gradient_3_colors">Gradientên 3 rengî</string>
+    <string name="mc_theme_custom">Teybetî</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Bingehîn</string>
+    <string name="mc_theme_s2">Kesk</string>
+    <string name="mc_theme_s3">Narencî</string>
+    <string name="mc_theme_s4">Fûşya</string>
+    <string name="mc_theme_s5">Qehweyî</string>
+    <string name="mc_theme_s6">Kesk</string>
+    <string name="mc_theme_s7">Axa slêtê</string>
+    <string name="mc_theme_s8">Îndîgo</string>
+    <string name="mc_theme_s9">Fîrûzî</string>
+    <string name="mc_theme_s10">Mûr</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Şerbeta Rojava</string>
+    <string name="mc_theme_g2_2">Cama Deryayê</string>
+    <string name="mc_theme_g2_3">Fêkiyê Ejdehayê</string>
+    <string name="mc_theme_g2_4">Kûrahiya Okyanûsê</string>
+    <string name="mc_theme_g2_5">Roniya Bakur</string>
+    <string name="mc_theme_g2_6">Şînayiya Deryayê</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Rêlîf</string>
+    <string name="mc_theme_g2_9">Sifir</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Xîç</string>
+    <string name="mc_theme_g2_12">Pûlsa Elektrîkê</string>
+    <string name="mc_theme_g2_13">Nənaya Geş</string>
+    <string name="mc_theme_g2_14">Orkîdeya Tarî</string>
+    <string name="mc_theme_g2_15">Sêbura Slêtê</string>
+    <string name="mc_theme_g2_16">Axa Kerpîçê</string>
+    <string name="mc_theme_g2_17">Şîniya Tozî</string>
+    <string name="mc_theme_g2_18">Baxçeyê Zeytûnê</string>
+    <string name="mc_theme_g2_19">Gula Pastel</string>
+    <string name="mc_theme_g2_20">Rijûyê Gundan</string>
+    <string name="mc_theme_g2_21">Obsîdiyana Meyê</string>
+    <string name="mc_theme_g2_22">Şeva Daristanê</string>
+    <string name="mc_theme_g2_23">Şîniya Nîveka Şevê</string>
+    <string name="mc_theme_g2_24">Siya Sor</string>
+    <string name="mc_theme_g2_25">Banga Safîrî</string>
+    <string name="mc_theme_g2_26">Zeytûn û Helûç</string>
+    <string name="mc_theme_g2_27">Pîzoza Şewitî</string>
+    <string name="mc_theme_g2_28">Bronza Germ</string>
+    <string name="mc_theme_g2_29">Pînar û Sifir</string>
+    <string name="mc_theme_g2_31">Sageyê Tarî</string>
+    <string name="mc_theme_g2_32">Helûça Bango</string>
+    <string name="mc_theme_g2_33">Birewşa Şevê</string>
+    <string name="mc_theme_g2_34">Gula Kakao</string>
+    <string name="mc_theme_g2_35">Hêra Okyanûsê</string>
+    <string name="mc_theme_g2_36">Zümrüda Mauve</string>
+    <string name="mc_theme_g2_37">Mircana Polatî</string>
+    <string name="mc_theme_g2_38">Lavenderê Grafîtî</string>
+    <string name="mc_theme_g2_39">Şermiya Tûyê</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Ezman</string>
+    <string name="mc_theme_g3_3">Geleksî</string>
+    <string name="mc_theme_g3_4">Nebulaya Şîn</string>
+    <string name="mc_theme_g3_5">Stêrka Zümrüdî</string>
+    <string name="mc_theme_g3_6">Ezmanê Hênik</string>
+    <string name="mc_theme_g3_7">Banga Zêrîn</string>
+    <string name="mc_theme_g3_8">Têla Zümrüdî</string>
+    <string name="mc_theme_g3_9">Ufuka Sor</string>
+    <string name="mc_theme_g3_10">Ezmanê Okyanûsê</string>
+    <string name="mc_theme_g3_11">Zêrê Tarî</string>
+</resources>

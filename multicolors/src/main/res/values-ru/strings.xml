@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Выбор темы</string>
+    <string name="mc_manage_themes">Управление темами</string>
+    <string name="mc_edit">Изменить</string>
+    <string name="mc_solid_colors">Сплошные цвета</string>
+    <string name="mc_gradient_2_colors">Градиенты из 2 цветов</string>
+    <string name="mc_gradient_3_colors">Градиенты из 3 цветов</string>
+    <string name="mc_theme_custom">Пользовательская</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Базовая</string>
+    <string name="mc_theme_s2">Синяя</string>
+    <string name="mc_theme_s3">Оранжевая</string>
+    <string name="mc_theme_s4">Фуксия</string>
+    <string name="mc_theme_s5">Коричневая</string>
+    <string name="mc_theme_s6">Зеленая</string>
+    <string name="mc_theme_s7">Сланцевая</string>
+    <string name="mc_theme_s8">Индиго</string>
+    <string name="mc_theme_s9">Бирюзовая</string>
+    <string name="mc_theme_s10">Фиолетовая</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Закатный сорбет</string>
+    <string name="mc_theme_g2_2">Морское стекло</string>
+    <string name="mc_theme_g2_3">Питахайя</string>
+    <string name="mc_theme_g2_4">Океанические глубины</string>
+    <string name="mc_theme_g2_5">Северное сияние</string>
+    <string name="mc_theme_g2_6">Морской синий</string>
+    <string name="mc_theme_g2_7">Кристалл</string>
+    <string name="mc_theme_g2_8">Рельеф</string>
+    <string name="mc_theme_g2_9">Медь</string>
+    <string name="mc_theme_g2_10">Аура</string>
+    <string name="mc_theme_g2_11">Текстура</string>
+    <string name="mc_theme_g2_12">Электрический импульс</string>
+    <string name="mc_theme_g2_13">Яркая мята</string>
+    <string name="mc_theme_g2_14">Темная орхидея</string>
+    <string name="mc_theme_g2_15">Сланцевая тень</string>
+    <string name="mc_theme_g2_16">Глиняная земля</string>
+    <string name="mc_theme_g2_17">Пыльно-синий</string>
+    <string name="mc_theme_g2_18">Оливковый сад</string>
+    <string name="mc_theme_g2_19">Пастельная роза</string>
+    <string name="mc_theme_g2_20">Древесный уголь</string>
+    <string name="mc_theme_g2_21">Винный обсидиан</string>
+    <string name="mc_theme_g2_22">Лесная ночь</string>
+    <string name="mc_theme_g2_23">Полночный темно-синий</string>
+    <string name="mc_theme_g2_24">Багровая тень</string>
+    <string name="mc_theme_g2_25">Сапфировые сумерки</string>
+    <string name="mc_theme_g2_26">Оливковая слива</string>
+    <string name="mc_theme_g2_27">Горящий уголь</string>
+    <string name="mc_theme_g2_28">Теплая бронза</string>
+    <string name="mc_theme_g2_29">Сосна и медь</string>
+    <string name="mc_theme_g2_31">Темный шалфей</string>
+    <string name="mc_theme_g2_32">Сумеречная слива</string>
+    <string name="mc_theme_g2_33">Ночная фиалка</string>
+    <string name="mc_theme_g2_34">Какао-роза</string>
+    <string name="mc_theme_g2_35">Океанический персик</string>
+    <string name="mc_theme_g2_36">Изумрудный розово-лиловый</string>
+    <string name="mc_theme_g2_37">Стальной Коралл</string>
+    <string name="mc_theme_g2_38">Графитовая лаванда</string>
+    <string name="mc_theme_g2_39">Ягодный румянец</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Неон</string>
+    <string name="mc_theme_g3_2">Небо</string>
+    <string name="mc_theme_g3_3">Галактика</string>
+    <string name="mc_theme_g3_4">Голубая туманность</string>
+    <string name="mc_theme_g3_5">Изумрудная звезда</string>
+    <string name="mc_theme_g3_6">Прохладный лазурный</string>
+    <string name="mc_theme_g3_7">Золотой закат</string>
+    <string name="mc_theme_g3_8">Изумрудный туман</string>
+    <string name="mc_theme_g3_9">Багровый горизонт</string>
+    <string name="mc_theme_g3_10">Океаническое небо</string>
+    <string name="mc_theme_g3_11">Темное золото</string>
+</resources>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">ٿيم چونڊيو</string>
+    <string name="mc_manage_themes">ٿيمز جو انتظام ڪريو</string>
+    <string name="mc_edit">ترميم</string>
+    <string name="mc_solid_colors">پڪا رنگ</string>
+    <string name="mc_gradient_2_colors">2 رنگن جا گريڊئينٽ</string>
+    <string name="mc_gradient_3_colors">3 رنگن جا گريڊئينٽ</string>
+    <string name="mc_theme_custom">مخصوص</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">بنيادي</string>
+    <string name="mc_theme_s2">نيرو</string>
+    <string name="mc_theme_s3">نارنگي</string>
+    <string name="mc_theme_s4">گلابي</string>
+    <string name="mc_theme_s5">بقاڻي</string>
+    <string name="mc_theme_s6">سائو</string>
+    <string name="mc_theme_s7">سليٽي</string>
+    <string name="mc_theme_s8">نيلي</string>
+    <string name="mc_theme_s9">فيروزي</string>
+    <string name="mc_theme_s10">જામڻي</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">سانجهيءَ جو شربت</string>
+    <string name="mc_theme_g2_2">ਸਮੁੰਦਰੀ ਸ਼ੀਸ਼ੋ</string>
+    <string name="mc_theme_g2_3">ڊريگن فروٽ</string>
+    <string name="mc_theme_g2_4">سمنڊ جون اونهايون</string>
+    <string name="mc_theme_g2_5">اتراھين روشنيون</string>
+    <string name="mc_theme_g2_6">سمندري نيرو</string>
+    <string name="mc_theme_g2_7">كرسٽل</string>
+    <string name="mc_theme_g2_8">راحت</string>
+    <string name="mc_theme_g2_9">ٽامو</string>
+    <string name="mc_theme_g2_10">اورا</string>
+    <string name="mc_theme_g2_11">ريت</string>
+    <string name="mc_theme_g2_12">برقي ڌڙڪن</string>
+    <string name="mc_theme_g2_13">روشن ڦودينو</string>
+    <string name="mc_theme_g2_14">گاڙهو اورڪڊ</string>
+    <string name="mc_theme_g2_15">سليٽي پاڇو</string>
+    <string name="mc_theme_g2_16">مٽيءَ جي ڌرتي</string>
+    <string name="mc_theme_g2_17">ڌوڙيل نيرو</string>
+    <string name="mc_theme_g2_18">زيتون جو ਬਾਗ</string>
+    <string name="mc_theme_g2_19">پاسٽل گلاب</string>
+    <string name="mc_theme_g2_20">ڪوئلو</string>
+    <string name="mc_theme_g2_21">وائين اوبسيڊين</string>
+    <string name="mc_theme_g2_22">جنگل جي رات</string>
+    <string name="mc_theme_g2_23">اڌ رات جو نيوي</string>
+    <string name="mc_theme_g2_24">گاڙهو ڳاڙهو پاڇو</string>
+    <string name="mc_theme_g2_25">ياقوت سانجهه</string>
+    <string name="mc_theme_g2_26">زيتون آلوبخارو</string>
+    <string name="mc_theme_g2_27">سڙيل چڻنگ</string>
+    <string name="mc_theme_g2_28">گرم برونز</string>
+    <string name="mc_theme_g2_29">صنوبر ۽ ٽامو</string>
+    <string name="mc_theme_g2_31">گاڙهو سيج</string>
+    <string name="mc_theme_g2_32">سانجهيءَ جو آلوبخارو</string>
+    <string name="mc_theme_g2_33">رات جو بنفشو</string>
+    <string name="mc_theme_g2_34">ڪوڪو گلاب</string>
+    <string name="mc_theme_g2_35">سمندري آڙو</string>
+    <string name="mc_theme_g2_36">زمردي موو</string>
+    <string name="mc_theme_g2_37">اسٽيل مرجان</string>
+    <string name="mc_theme_g2_38">گرافائيٽ ليوينڊر</string>
+    <string name="mc_theme_g2_39">بيري سرخ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">نيون</string>
+    <string name="mc_theme_g3_2">آسمان</string>
+    <string name="mc_theme_g3_3">كهكشان</string>
+    <string name="mc_theme_g3_4">نيرو نيبولا</string>
+    <string name="mc_theme_g3_5">زمردي تارو</string>
+    <string name="mc_theme_g3_6">ٿڌو لاجوردي</string>
+    <string name="mc_theme_g3_7">سونهري سانجهه</string>
+    <string name="mc_theme_g3_8">زمردي ڌنڌ</string>
+    <string name="mc_theme_g3_9">ڳاڙهو افق</string>
+    <string name="mc_theme_g3_10">سمندري آسمان</string>
+    <string name="mc_theme_g3_11">گاڙهو سون</string>
+</resources>

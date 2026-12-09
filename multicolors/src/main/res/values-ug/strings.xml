@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">ئۇسلۇب تاللاش</string>
+    <string name="mc_manage_themes">ئۇسلۇبلارنى باشقۇرۇش</string>
+    <string name="mc_edit">تەھرىرلەش</string>
+    <string name="mc_solid_colors">ساپ رەڭلەر</string>
+    <string name="mc_gradient_2_colors">2 خىل رەڭلىك گرادېيېنت</string>
+    <string name="mc_gradient_3_colors">3 خىل رەڭلىك گرادېيېنت</string>
+    <string name="mc_theme_custom">ئىختىيارىي</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">ئاساسىي</string>
+    <string name="mc_theme_s2">كۆك</string>
+    <string name="mc_theme_s3">قىزغۇچ سېرىق</string>
+    <string name="mc_theme_s4">توق قىزىل</string>
+    <string name="mc_theme_s5">جىگەررەڭ</string>
+    <string name="mc_theme_s6">يېشىل</string>
+    <string name="mc_theme_s7">كۈلرەڭ تاش</string>
+    <string name="mc_theme_s8">ئىندىگو</string>
+    <string name="mc_theme_s9">توق يېشىل كۆك</string>
+    <string name="mc_theme_s10">بىنەپشە</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">كۈن پېتىش شەرپىتى</string>
+    <string name="mc_theme_g2_2">دېڭىز ئەينىكى</string>
+    <string name="mc_theme_g2_3">ئەجدىھا مېۋىسى</string>
+    <string name="mc_theme_g2_4">ئوكيان چوڭقۇرلىقى</string>
+    <string name="mc_theme_g2_5">شىمالىي قۇتب نۇرى</string>
+    <string name="mc_theme_g2_6">دېڭىز كۆكى</string>
+    <string name="mc_theme_g2_7">كرىستال</string>
+    <string name="mc_theme_g2_8">بەدەل</string>
+    <string name="mc_theme_g2_9">مىس</string>
+    <string name="mc_theme_g2_10">ئاورا</string>
+    <string name="mc_theme_g2_11">قۇم تاش</string>
+    <string name="mc_theme_g2_12">ئېلېكتر ئېنېرگىيە زەر Fetch</string>
+    <string name="mc_theme_g2_13">جانلىق يالپۇز</string>
+    <string name="mc_theme_g2_14">توق ئورخىدېيە</string>
+    <string name="mc_theme_g2_15">كۈلرەڭ تاش كۆلەڭگىسى</string>
+    <string name="mc_theme_g2_16">لاي تۇپراق</string>
+    <string name="mc_theme_g2_17">چاڭ-توزانلىق كۆك</string>
+    <string name="mc_theme_g2_18">زەيتۇن بېغى</string>
+    <string name="mc_theme_g2_19">پاستېل قىزىلگۈل</string>
+    <string name="mc_theme_g2_20">ياغاچ كۆمۈرى</string>
+    <string name="mc_theme_g2_21">شاراب ئوبسىدىيان</string>
+    <string name="mc_theme_g2_22">ورمان كېچىسى</string>
+    <string name="mc_theme_g2_23">يېرىم كېچە كۆكى</string>
+    <string name="mc_theme_g2_24">قېنىق قىزىل كۆلەڭگە</string>
+    <string name="mc_theme_g2_25">ياقۇت ەكىس كېچىسى</string>
+    <string name="mc_theme_g2_26">زەيتۇن ئۆرۈك</string>
+    <string name="mc_theme_g2_27">كۆيگەن چوغ</string>
+    <string name="mc_theme_g2_28">ئىسسىق برونزا</string>
+    <string name="mc_theme_g2_29">قارشىغاي ۋە مىس</string>
+    <string name="mc_theme_g2_31">توق سەيجى</string>
+    <string name="mc_theme_g2_32">كەچلىك ئۆرۈك</string>
+    <string name="mc_theme_g2_33">كېچىدىكى بىنەپشە</string>
+    <string name="mc_theme_g2_34">كوكۇس قىزىلگۈل</string>
+    <string name="mc_theme_g2_35">ئوكيان شاپتۇلى</string>
+    <string name="mc_theme_g2_36">زۇمرەت موۋ</string>
+    <string name="mc_theme_g2_37">پولات مارجان</string>
+    <string name="mc_theme_g2_38">گرافىت لاۋاندا</string>
+    <string name="mc_theme_g2_39">بېرى قىزىلى</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">نېئون</string>
+    <string name="mc_theme_g3_2">ئاسمان</string>
+    <string name="mc_theme_g3_3">سامان يولى</string>
+    <string name="mc_theme_g3_4">كۆك تۇمانلىق</string>
+    <string name="mc_theme_g3_5">زۇمرەت يۇلتۇز</string>
+    <string name="mc_theme_g3_6">سالقىن ئاسمان كۆكى</string>
+    <string name="mc_theme_g3_7">ئالتۇن كۈن پېتىش</string>
+    <string name="mc_theme_g3_8">زۇمرەت تۇمان</string>
+    <string name="mc_theme_g3_9">قېنىق قىزىل ئۇپۇق</string>
+    <string name="mc_theme_g3_10">ئوكيان ئاسمىنى</string>
+    <string name="mc_theme_g3_11">توق ئالتۇن</string>
+</resources>

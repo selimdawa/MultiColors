@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Интихоби мавзӯъ</string>
+    <string name="mc_manage_themes">Идоракунии мавзӯъҳо</string>
+    <string name="mc_edit">Вироиш</string>
+    <string name="mc_solid_colors">Рангҳои яклухт</string>
+    <string name="mc_gradient_2_colors">Градиентҳои 2-ранга</string>
+    <string name="mc_gradient_3_colors">Градиентҳои 3-ранга</string>
+    <string name="mc_theme_custom">Мутобиқшуда</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Асосӣ</string>
+    <string name="mc_theme_s2">Кӯк</string>
+    <string name="mc_theme_s3">Зардолуӣ</string>
+    <string name="mc_theme_s4">Фуксия</string>
+    <string name="mc_theme_s5">Ҷигарӣ</string>
+    <string name="mc_theme_s6">Шаш ранг</string>
+    <string name="mc_theme_s7">Сланец</string>
+    <string name="mc_theme_s8">Индиго</string>
+    <string name="mc_theme_s9">Фирӯзаӣ</string>
+    <string name="mc_theme_s10">Сиёҳтоб</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Шарбати ғуруб</string>
+    <string name="mc_theme_g2_2">Шишаи баҳрӣ</string>
+    <string name="mc_theme_g2_3">Меваи аждаҳо</string>
+    <string name="mc_theme_g2_4">Чуқурии океан</string>
+    <string name="mc_theme_g2_5">Равшании шимолӣ</string>
+    <string name="mc_theme_g2_6">Кӯки баҳрӣ</string>
+    <string name="mc_theme_g2_7">Кристалл</string>
+    <string name="mc_theme_g2_8">Релеф</string>
+    <string name="mc_theme_g2_9">Мис</string>
+    <string name="mc_theme_g2_10">Аура</string>
+    <string name="mc_theme_g2_11">Регсанг</string>
+    <string name="mc_theme_g2_12">Импулси электрикӣ</string>
+    <string name="mc_theme_g2_13">Ялпии дурахшон</string>
+    <string name="mc_theme_g2_14">Орхидеяи торик</string>
+    <string name="mc_theme_g2_15">Сояи сланец</string>
+    <string name="mc_theme_g2_16">Замини гилӣ</string>
+    <string name="mc_theme_g2_17">Кӯки гардолуд</string>
+    <string name="mc_theme_g2_18">Боғи зайтун</string>
+    <string name="mc_theme_g2_19">Гули пастелӣ</string>
+    <string name="mc_theme_g2_20">Зуғоли деҳотӣ</string>
+    <string name="mc_theme_g2_21">Обсидиани шаробӣ</string>
+    <string name="mc_theme_g2_22">Шаби ҷангал</string>
+    <string name="mc_theme_g2_23">Кӯки нисфи шаб</string>
+    <string name="mc_theme_g2_24">Сояи сурхи тира</string>
+    <string name="mc_theme_g2_25">Ғуруби сапфир</string>
+    <string name="mc_theme_g2_26">Зайтуну олу</string>
+    <string name="mc_theme_g2_27">Оташи сӯхта</string>
+    <string name="mc_theme_g2_28">Бронзи гарм</string>
+    <string name="mc_theme_g2_29">Санавбар ва мис</string>
+    <string name="mc_theme_g2_31">Сеҷи торик</string>
+    <string name="mc_theme_g2_32">Олуи ғурубӣ</string>
+    <string name="mc_theme_g2_33">Бинафшаи шабона</string>
+    <string name="mc_theme_g2_34">Гули какао</string>
+    <string name="mc_theme_g2_35">Шафтолуи океанӣ</string>
+    <string name="mc_theme_g2_36">Зумруди мов</string>
+    <string name="mc_theme_g2_37">Марҷони пӯлодӣ</string>
+    <string name="mc_theme_g2_38">Лавандаи графитӣ</string>
+    <string name="mc_theme_g2_39">Сурхии мевагӣ</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Неон</string>
+    <string name="mc_theme_g3_2">Осмон</string>
+    <string name="mc_theme_g3_3">Галактика</string>
+    <string name="mc_theme_g3_4">Туманоти кӯк</string>
+    <string name="mc_theme_g3_5">Ситораи зумрудӣ</string>
+    <string name="mc_theme_g3_6">Осмони салкын</string>
+    <string name="mc_theme_g3_7">Ғуруби тиллоӣ</string>
+    <string name="mc_theme_g3_8">Меҳи зумрудӣ</string>
+    <string name="mc_theme_g3_9">Уфуқи сурх</string>
+    <string name="mc_theme_g3_10">Осмони океанӣ</string>
+    <string name="mc_theme_g3_11">Тиллои торик</string>
+</resources>

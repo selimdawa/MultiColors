@@ -1,0 +1,74 @@
+<resources>
+    <string name="mc_select_theme">Thema selecteren</string>
+    <string name="mc_manage_themes">Thema\'s beheren</string>
+    <string name="mc_edit">Bewerken</string>
+    <string name="mc_solid_colors">Effen kleuren</string>
+    <string name="mc_gradient_2_colors">2-kleurige verloopkleuren</string>
+    <string name="mc_gradient_3_colors">3-kleurige verloopkleuren</string>
+    <string name="mc_theme_custom">Aangepast</string>
+
+    <!-- Solids -->
+    <string name="mc_theme_s1">Basis</string>
+    <string name="mc_theme_s2">Blauw</string>
+    <string name="mc_theme_s3">Oranje</string>
+    <string name="mc_theme_s4">Fuchsia</string>
+    <string name="mc_theme_s5">Bruin</string>
+    <string name="mc_theme_s6">Groen</string>
+    <string name="mc_theme_s7">Leisteen</string>
+    <string name="mc_theme_s8">Indigo</string>
+    <string name="mc_theme_s9">Teal</string>
+    <string name="mc_theme_s10">Paars</string>
+
+    <!-- 2-Color Gradients -->
+    <string name="mc_theme_g2_1">Zonsondergang Sorbet</string>
+    <string name="mc_theme_g2_2">Zeeglas</string>
+    <string name="mc_theme_g2_3">Drakenfruit</string>
+    <string name="mc_theme_g2_4">Oceanische Diepten</string>
+    <string name="mc_theme_g2_5">Noorderlicht</string>
+    <string name="mc_theme_g2_6">Zeeblauw</string>
+    <string name="mc_theme_g2_7">Kristal</string>
+    <string name="mc_theme_g2_8">Reliëf</string>
+    <string name="mc_theme_g2_9">Koper</string>
+    <string name="mc_theme_g2_10">Aura</string>
+    <string name="mc_theme_g2_11">Zandsteen</string>
+    <string name="mc_theme_g2_12">Elektrische Puls</string>
+    <string name="mc_theme_g2_13">Levendige Munt</string>
+    <string name="mc_theme_g2_14">Donkere Orchidee</string>
+    <string name="mc_theme_g2_15">Leisteen Schaduw</string>
+    <string name="mc_theme_g2_16">Klei Aarde</string>
+    <string name="mc_theme_g2_17">Stoffig Blauw</string>
+    <string name="mc_theme_g2_18">Olijftuin</string>
+    <string name="mc_theme_g2_19">Pastelroos</string>
+    <string name="mc_theme_g2_20">Rustiek Houtskool</string>
+    <string name="mc_theme_g2_21">Wijn Obsidian</string>
+    <string name="mc_theme_g2_22">Bosnacht</string>
+    <string name="mc_theme_g2_23">Middernacht Marineblauw</string>
+    <string name="mc_theme_g2_24">Kermisrood Schaduw</string>
+    <string name="mc_theme_g2_25">Saffier Schemering</string>
+    <string name="mc_theme_g2_26">Olijf Pruim</string>
+    <string name="mc_theme_g2_27">Verbrande Sintel</string>
+    <string name="mc_theme_g2_28">Warm Brons</string>
+    <string name="mc_theme_g2_29">Den en Koper</string>
+    <string name="mc_theme_g2_31">Donkere Salie</string>
+    <string name="mc_theme_g2_32">Schemer Pruim</string>
+    <string name="mc_theme_g2_33">Nacht Violet</string>
+    <string name="mc_theme_g2_34">Cacao Roos</string>
+    <string name="mc_theme_g2_35">Oceanische Perzik</string>
+    <string name="mc_theme_g2_36">Smaragd Mauve</string>
+    <string name="mc_theme_g2_37">Staal Koraal</string>
+    <string name="mc_theme_g2_38">Grafiet Lavendel</string>
+    <string name="mc_theme_g2_39">Bessen Bloos</string>
+
+    <!-- 3-Color Gradients -->
+    <string name="mc_theme_g3_1">Neon</string>
+    <string name="mc_theme_g3_2">Lucht</string>
+    <string name="mc_theme_g3_3">Melkweg</string>
+    <string name="mc_theme_g3_4">Blauwe Nebula</string>
+    <string name="mc_theme_g3_5">Smaragden Ster</string>
+    <string name="mc_theme_g3_6">Koel Azuur</string>
+    <string name="mc_theme_g3_7">Gouden Schemering</string>
+    <string name="mc_theme_g3_8">Smaragden Nevel</string>
+    <string name="mc_theme_g3_9">Karmijnrode Horizon</string>
+    <string name="mc_theme_g3_10">Oceanische Lucht</string>
+    <string name="mc_theme_g3_11">Donker Goud</string>
+</resources>
