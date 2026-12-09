@@ -5,11 +5,6 @@
     <string name="mc_solid_colors">Colori a tinta unita</string>
     <string name="mc_gradient_2_colors">Gradienti a 2 colori</string>
     <string name="mc_gradient_3_colors">Gradienti a 3 colori</string>
-    <string name="mc_custom_color">Colore personalizzato</string>
-    <string name="mc_pick_color">Scegli un colore</string>
-    <string name="mc_save_theme">Salva tema</string>
-    <string name="mc_hex_code">Codice esadecimale</string>
-    <string name="mc_cancel">Annulla</string>
     <string name="mc_theme_custom">Personalizzato</string>
 
     <!-- Solids -->

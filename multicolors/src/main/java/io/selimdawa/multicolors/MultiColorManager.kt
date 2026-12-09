@@ -20,7 +20,6 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.core.content.res.ResourcesCompat
 import androidx.core.graphics.drawable.toDrawable
-import androidx.core.graphics.toColorInt
 import androidx.core.view.isNotEmpty
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
@@ -38,7 +37,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
 import android.R as AndroidR
 import androidx.appcompat.R as AppCompatR
 
@@ -58,18 +59,21 @@ object MultiColorManager {
     private val managerScope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
     private val _currentThemeId = MutableStateFlow(DATA.DEFAULT_THEME_ID)
+
     /**
      * Reactive StateFlow representing the currently selected theme ID.
      */
     val currentThemeId: StateFlow<String> = _currentThemeId.asStateFlow()
 
     private val _nightMode = MutableStateFlow(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM)
+
     /**
      * Reactive StateFlow representing the current night mode setting.
      */
     val nightMode: StateFlow<Int> = _nightMode.asStateFlow()
 
     private val _hiddenThemes = MutableStateFlow<Set<String>>(emptySet())
+
     /**
      * Reactive StateFlow representing the set of theme IDs hidden by the user.
      */
@@ -91,6 +95,20 @@ object MultiColorManager {
      * Sets up reactive DataStore observers and activity lifecycle callbacks.
      */
     fun init(application: Application) {
+        // Read initial values synchronously to avoid race condition on first activity startup
+        val savedThemeId: String
+        val savedNightMode: Int
+
+        runBlocking {
+            val prefs = application.multiColorDataStore.data.first()
+            savedThemeId = prefs[themeKey] ?: DATA.DEFAULT_THEME_ID
+            savedNightMode = prefs[nightModeKey] ?: AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
+        }
+
+        _currentThemeId.value = savedThemeId
+        _nightMode.value = savedNightMode
+        AppCompatDelegate.setDefaultNightMode(savedNightMode)
+
         preloadThemesIdle(application)
 
         managerScope.launch(Dispatchers.IO) {
@@ -204,9 +222,11 @@ object MultiColorManager {
             try {
                 performApplyTheme(context, themeId)
             } catch (_: Exception) {
+                // Safe Mode: Fallback to default theme
                 _currentThemeId.value = DATA.DEFAULT_THEME_ID
                 context.setTheme(R.style.MC_Base_Theme)
 
+                // Persist the fallback theme to prevent future crashes
                 managerScope.launch(Dispatchers.IO) {
                     context.multiColorDataStore.edit { prefs ->
                         prefs[themeKey] = DATA.DEFAULT_THEME_ID
@@ -457,6 +477,7 @@ object MultiColorManager {
                     GradientDrawable(theme.orientation, theme.darkColors.toIntArray())
                 }
             }
+
             theme.colors.isNotEmpty() -> {
                 if (theme.colors.size == 1) {
                     GradientDrawable().apply {

@@ -2,7 +2,13 @@ package io.selimdawa.multicolors
 
 import android.animation.ValueAnimator
 import android.content.Context
-import android.graphics.*
+import android.graphics.BlurMaskFilter
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Matrix
+import android.graphics.Paint
+import android.graphics.RectF
+import android.graphics.SweepGradient
 import android.util.AttributeSet
 import android.view.View
 import android.view.animation.LinearInterpolator
@@ -15,12 +21,15 @@ class RedBlueAnimatedBorderView @JvmOverloads constructor(
     context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
 ) : View(context, attrs, defStyleAttr) {
 
-    private var borderThickness = context.dpToPx(4f)
-    private var cornerRadius = context.dpToPx(12f)
-    private var glowRadius = 0f
+    var borderThickness = context.dpToPx(4f)
+        private set
+    var cornerRadius = context.dpToPx(12f)
+        private set
+    var glowRadius = 0f
+        private set
     private var glowAlpha = 0.5f
     private var rotationAngle = 0f
-    
+
     private val redColor = Color.RED
     private val blueColor = Color.BLUE
 
@@ -39,32 +48,42 @@ class RedBlueAnimatedBorderView @JvmOverloads constructor(
     private var animator: ValueAnimator? = null
 
     init {
-        setLayerType(LAYER_TYPE_SOFTWARE, null)
-        
         context.theme.obtainStyledAttributes(
             attrs, R.styleable.MultiColorBorderLayout, 0, 0
         ).apply {
             try {
-                borderThickness = getDimension(R.styleable.MultiColorBorderLayout_mc_border_thickness, context.dpToPx(4f))
-                cornerRadius = getDimension(R.styleable.MultiColorBorderLayout_mc_corner_radius, context.dpToPx(12f))
+                borderThickness = getDimension(
+                    R.styleable.MultiColorBorderLayout_mc_border_thickness,
+                    context.dpToPx(4f)
+                )
+                cornerRadius = getDimension(
+                    R.styleable.MultiColorBorderLayout_mc_corner_radius,
+                    context.dpToPx(12f)
+                )
                 glowRadius = getDimension(R.styleable.MultiColorBorderLayout_mc_glow_radius, 0f)
                 glowAlpha = getFloat(R.styleable.MultiColorBorderLayout_mc_glow_alpha, 0.5f)
-                val duration = getInteger(R.styleable.MultiColorBorderLayout_mc_border_rotation_duration, 2000).toLong()
+                val duration = getInteger(
+                    R.styleable.MultiColorBorderLayout_mc_border_rotation_duration,
+                    2000
+                ).toLong()
                 startAnimation(duration)
             } finally {
                 recycle()
             }
         }
-        
+
         paint.strokeWidth = borderThickness
         updateGlowSettings()
     }
 
     private fun updateGlowSettings() {
-        if (glowRadius > 0) {
+        if (glowRadius > 0f) {
+            setLayerType(LAYER_TYPE_SOFTWARE, null)
             glowPaint.strokeWidth = borderThickness + (glowRadius * 0.5f)
             glowPaint.maskFilter = BlurMaskFilter(glowRadius, BlurMaskFilter.Blur.NORMAL)
             glowPaint.alpha = (glowAlpha * 255).toInt()
+        } else {
+            setLayerType(LAYER_TYPE_NONE, null)
         }
     }
 
@@ -133,6 +152,7 @@ class RedBlueAnimatedBorderView @JvmOverloads constructor(
     fun setGlowRadius(radiusDp: Float) {
         glowRadius = context.dpToPx(radiusDp)
         updateGlowSettings()
+        updateShader()
         invalidate()
     }
 

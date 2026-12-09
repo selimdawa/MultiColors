@@ -5,11 +5,6 @@
     <string name="mc_solid_colors">Einfarbige Farben</string>
     <string name="mc_gradient_2_colors">2 Farben Farbverläufe</string>
     <string name="mc_gradient_3_colors">3 Farben Farbverläufe</string>
-    <string name="mc_custom_color">Eigene Farbe</string>
-    <string name="mc_pick_color">Farbe wählen</string>
-    <string name="mc_save_theme">Thema speichern</string>
-    <string name="mc_hex_code">Hex-Code</string>
-    <string name="mc_cancel">Abbrechen</string>
     <string name="mc_theme_custom">Benutzerdefiniert</string>
 
     <!-- Solids -->

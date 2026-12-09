@@ -73,8 +73,9 @@ class RedBlueBorderLayout @JvmOverloads constructor(
     }
 
     private fun updateInternalPadding() {
-        // This is a simplification; ideally we'd store the latest values
-        val padding = context.dpToPxInt(8f)
+        val thickness = borderView.borderThickness
+        val glow = borderView.glowRadius
+        val padding = (thickness + (glow * 1.5f)).toInt()
         setPadding(padding, padding, padding, padding)
     }
 }

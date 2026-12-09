@@ -5,11 +5,6 @@
     <string name="mc_solid_colors">Couleurs unies</string>
     <string name="mc_gradient_2_colors">Dégradés 2 couleurs</string>
     <string name="mc_gradient_3_colors">Dégradés 3 couleurs</string>
-    <string name="mc_custom_color">Couleur personnalisée</string>
-    <string name="mc_pick_color">Choisir une couleur</string>
-    <string name="mc_save_theme">Enregistrer le thème</string>
-    <string name="mc_hex_code">Code hexadécimal</string>
-    <string name="mc_cancel">Annuler</string>
     <string name="mc_theme_custom">Personnalisé</string>
 
     <!-- Solids -->

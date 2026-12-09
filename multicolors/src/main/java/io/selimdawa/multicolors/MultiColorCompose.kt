@@ -13,10 +13,11 @@ import android.graphics.drawable.GradientDrawable
 import android.util.TypedValue
 import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.RepeatMode
 import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
@@ -43,6 +44,7 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -50,6 +52,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
@@ -65,6 +68,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
+import kotlinx.coroutines.launch
 
 /**
  * CompositionLocal to provide the current MultiColorTheme data.
@@ -181,7 +185,7 @@ fun MultiColorCircleBorder(
         Brush.sweepGradient(sweepColors)
     }
 
-    Canvas(modifier = modifier) {
+    Canvas(modifier = modifier.graphicsLayer(compositingStrategy = CompositingStrategy.Offscreen)) {
         val strokeWidth = thickness.toPx()
         val glowPx = glowRadius.toPx()
 
@@ -329,7 +333,7 @@ fun MultiColorRectBorder(
         sweepColors.map { it.toArgb() }.toIntArray()
     }
 
-    Canvas(modifier = modifier) {
+    Canvas(modifier = modifier.graphicsLayer(compositingStrategy = CompositingStrategy.Offscreen)) {
         val strokeWidth = thickness.toPx()
         val glowPx = glowRadius.toPx()
         val cornerPx = cornerRadius.toPx()
@@ -464,17 +468,50 @@ fun MultiColorNightModeButton(
     val isNightMode =
         (configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) == Configuration.UI_MODE_NIGHT_YES
 
+    val scope = rememberCoroutineScope()
     val trackColor = MultiColorCompose.colors.firstOrNull() ?: Color.Gray
     val tint = when (iconColorMode) {
         0 -> trackColor
         else -> if (isNightMode) Color.White else Color.Black
     }
 
-    // Icon rotation animation
-    var iconRotation by remember { mutableFloatStateOf(0f) }
-    val animatedRotation by animateFloatAsState(
-        targetValue = iconRotation, animationSpec = tween(400), label = "NightModeButtonRotation"
-    )
+    val rotationAnim = remember { Animatable(0f) }
+    val scaleAnim = remember { Animatable(1.0f) }
+    val alphaAnim = remember { Animatable(1.0f) }
+
+    val isTransitioning = remember { NightModeAnimationHelper.isTransitioning }
+
+    LaunchedEffect(isNightMode) {
+        if (isTransitioning) {
+            if (isNightMode) {
+                rotationAnim.snapTo(-180f)
+                scaleAnim.snapTo(0.5f)
+                alphaAnim.snapTo(0f)
+
+                launch {
+                    rotationAnim.animateTo(0f, tween(400, easing = FastOutSlowInEasing))
+                }
+                launch {
+                    alphaAnim.animateTo(1f, tween(400))
+                }
+                launch {
+                    scaleAnim.animateTo(1.2f, tween(400, easing = FastOutSlowInEasing))
+                    scaleAnim.animateTo(1.0f, tween(150))
+                }
+            } else {
+                rotationAnim.snapTo(0f)
+                scaleAnim.snapTo(0.8f)
+                alphaAnim.snapTo(0f)
+
+                launch {
+                    alphaAnim.animateTo(1f, tween(400))
+                }
+                launch {
+                    scaleAnim.animateTo(1.0f, tween(400, easing = FastOutSlowInEasing))
+                }
+            }
+        }
+    }
 
     var positionInWindow by remember { mutableStateOf(Offset.Zero) }
     var size by remember { mutableStateOf(IntSize.Zero) }
@@ -483,8 +520,14 @@ fun MultiColorNightModeButton(
         if (NightModeAnimationHelper.isTransitioning) return@IconButton
         val activity = findActivity(context) ?: return@IconButton
 
-        // Start icon rotation
-        if (isNightMode) iconRotation += 180f
+        if (isNightMode) {
+            scope.launch {
+                rotationAnim.animateTo(
+                    rotationAnim.value + 180f,
+                    tween(400, easing = FastOutSlowInEasing)
+                )
+            }
+        }
 
         val animationType =
             if (isNightMode) NightModeAnimationHelper.AnimationType.INWARD else NightModeAnimationHelper.AnimationType.OUTWARD
@@ -492,7 +535,6 @@ fun MultiColorNightModeButton(
         val startX = (positionInWindow.x + size.width / 2f).toInt()
         val startY = (positionInWindow.y + size.height / 2f).toInt()
 
-        // Small delay for Sun rotation (matching View version's 100ms)
         val delay = if (isNightMode) 100L else 0L
 
         val performAction = {
@@ -503,7 +545,6 @@ fun MultiColorNightModeButton(
                 activity, startX, startY, animationType
             ) {
                 MultiColorManager.setNightMode(context, newMode)
-                // MultiColorManager now handles automatic recreation for all activity types
             }
         }
 
@@ -520,7 +561,12 @@ fun MultiColorNightModeButton(
             painter = painterResource(if (isNightMode) lightIconRes else darkIconRes),
             contentDescription = "Toggle Night Mode",
             tint = tint,
-            modifier = Modifier.graphicsLayer(rotationZ = animatedRotation)
+            modifier = Modifier.graphicsLayer(
+                rotationZ = rotationAnim.value,
+                scaleX = scaleAnim.value,
+                scaleY = scaleAnim.value,
+                alpha = alphaAnim.value
+            )
         )
     }
 }
@@ -650,31 +696,33 @@ object MultiColorCompose {
     val mc_basic @Composable get() = rememberColor(R.attr.mc_basic)
 
     /** Shortcut for mc_gradient as a Brush */
-    val mc_gradient: Brush @Composable get() {
-        val theme = theme
-        val colors = colors
-        return remember(colors, theme) {
-            // Ensure we only use 2 colors for mc_gradient to keep it "straight"
-            val gradientColors = if (colors.size >= 2) {
-                listOf(colors.first(), colors.last())
-            } else if (colors.isNotEmpty()) {
-                listOf(colors[0], colors[0])
-            } else {
-                listOf(Color.Transparent, Color.Transparent)
+    val mc_gradient: Brush
+        @Composable get() {
+            val theme = theme
+            val colors = colors
+            return remember(colors, theme) {
+                // Ensure we only use 2 colors for mc_gradient to keep it "straight"
+                val gradientColors = if (colors.size >= 2) {
+                    listOf(colors.first(), colors.last())
+                } else if (colors.isNotEmpty()) {
+                    listOf(colors[0], colors[0])
+                } else {
+                    listOf(Color.Transparent, Color.Transparent)
+                }
+                Brush.verticalGradient(gradientColors)
             }
-            Brush.verticalGradient(gradientColors)
         }
-    }
 
     /** Shortcut for mc_gradient_3 as a Brush */
-    val mc_gradient_3: Brush @Composable get() {
-        val track = mc_track
-        val center = mc_center
-        val tick = mc_tick
-        return remember(track, center, tick) {
-            Brush.verticalGradient(listOf(track, center, tick))
+    val mc_gradient_3: Brush
+        @Composable get() {
+            val track = mc_track
+            val center = mc_center
+            val tick = mc_tick
+            return remember(track, center, tick) {
+                Brush.verticalGradient(listOf(track, center, tick))
+            }
         }
-    }
 
     /** Shortcut for mc_center */
     val mc_center @Composable get() = rememberColor(R.attr.mc_center)

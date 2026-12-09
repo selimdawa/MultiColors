@@ -5,11 +5,6 @@
     <string name="mc_solid_colors">ألوان سادة</string>
     <string name="mc_gradient_2_colors">تدرجات من لونين</string>
     <string name="mc_gradient_3_colors">تدرجات من 3 ألوان</string>
-    <string name="mc_custom_color">لون مخصص</string>
-    <string name="mc_pick_color">اختر لوناً</string>
-    <string name="mc_save_theme">حفظ السمة</string>
-    <string name="mc_hex_code">رمز الـ Hex</string>
-    <string name="mc_cancel">إلغاء</string>
     <string name="mc_theme_custom">مخصص</string>
 
     <!-- Solids -->
