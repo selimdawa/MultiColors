@@ -255,12 +255,6 @@
         <item name="mc_tick">@color/mc_g2_27_tick</item>
     </style>
 
-    <style name="Theme.MC.G2_28" parent="MC_Base_Theme">
-        <item name="mc_bg">@drawable/mc_gradient</item>
-        <item name="mc_track">@color/mc_g2_28_track</item>
-        <item name="mc_tick">@color/mc_g2_28_tick</item>
-    </style>
-
     <style name="Theme.MC.G2_29" parent="MC_Base_Theme">
         <item name="mc_bg">@drawable/mc_gradient</item>
         <item name="mc_track">@color/mc_g2_29_track</item>

@@ -52,7 +52,6 @@ object ThemeRegistry {
             MultiColorTheme("G2_25", R.string.mc_theme_g2_25, R.style.Theme_MC_G2_25),
             MultiColorTheme("G2_26", R.string.mc_theme_g2_26, R.style.Theme_MC_G2_26),
             MultiColorTheme("G2_27", R.string.mc_theme_g2_27, R.style.Theme_MC_G2_27),
-            MultiColorTheme("G2_28", R.string.mc_theme_g2_28, R.style.Theme_MC_G2_28),
             MultiColorTheme("G2_29", R.string.mc_theme_g2_29, R.style.Theme_MC_G2_29),
 
             // 3-Color Gradients
