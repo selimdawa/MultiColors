@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Pölyinen sininen</string>
     <string name="mc_theme_g2_18">Oliivipuutarha</string>
     <string name="mc_theme_g2_19">Pastelliruusu</string>
+    <string name="mc_theme_g2_20">Rustiikkinen puuhiili</string>
+    <string name="mc_theme_g2_21">Viiniobsidiaani</string>
+    <string name="mc_theme_g2_22">Metsäyö</string>
+    <string name="mc_theme_g2_23">Keskiyön laivastonsininen</string>
+    <string name="mc_theme_g2_24">Karmiininpunainen varjo</string>
+    <string name="mc_theme_g2_25">Safiirihämärä</string>
+    <string name="mc_theme_g2_26">Oliiviluumu</string>
+    <string name="mc_theme_g2_27">Palanut hiillos</string>
+    <string name="mc_theme_g2_28">Lämmin pronssi</string>
+    <string name="mc_theme_g2_29">Männynkuparinen</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karmiininpunainen horisontti</string>
     <string name="mc_theme_g3_10">Valtameritaivas</string>
     <string name="mc_theme_g3_11">Tumma kulta</string>
+    <string name="mc_theme_g3_12">Jäätikönsininen</string>
+    <string name="mc_theme_g3_13">Kirsikkakola</string>
+    <string name="mc_theme_g3_14">Pistaasi</string>
+    <string name="mc_theme_g3_15">Laventeli</string>
+    <string name="mc_theme_g3_16">Trooppinen aqua</string>
+    <string name="mc_theme_g3_17">Rubiininpunainen</string>
+    <string name="mc_theme_g3_18">Aavikkohiekka</string>
+    <string name="mc_theme_g3_19">Sähkönsyaani</string>
+    <string name="mc_theme_g3_20">Oliiviluksus</string>
+    <string name="mc_theme_g3_21">Persikkasorbet</string>
 </resources>

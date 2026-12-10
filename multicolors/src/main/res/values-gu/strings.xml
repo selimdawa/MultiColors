@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ધૂંધળો વાદળી</string>
     <string name="mc_theme_g2_18">જૈતુન બગીચો</string>
     <string name="mc_theme_g2_19">પેસ્ટલ ગુલાબ</string>
+    <string name="mc_theme_g2_20">ગ્રામીણ કોલસો</string>
+    <string name="mc_theme_g2_21">વાઇન ઓબસિડિયન</string>
+    <string name="mc_theme_g2_22">જંગલની રાત</string>
+    <string name="mc_theme_g2_23">મધ્યરાત્રિ નેવી</string>
+    <string name="mc_theme_g2_24">ઘેરો લાલ પડછાયો</string>
+    <string name="mc_theme_g2_25">નીલમણિ સંધ્યા</string>
+    <string name="mc_theme_g2_26">જેતુન આલૂ</string>
+    <string name="mc_theme_g2_27">બળેલા અંગારા</string>
+    <string name="mc_theme_g2_28">હૂંફાળું કાંસું</string>
+    <string name="mc_theme_g2_29">પાઇન તાંબુ</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">નિયોન</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ઘેરો લાલ ક્ષિતિજ</string>
     <string name="mc_theme_g3_10">સમુદ્રી આકાશ</string>
     <string name="mc_theme_g3_11">ઘેરૂં સોનું</string>
+    <string name="mc_theme_g3_12">હિમનદી વાદળી</string>
+    <string name="mc_theme_g3_13">ચેરી કોલા</string>
+    <string name="mc_theme_g3_14">પિસ્તા</string>
+    <string name="mc_theme_g3_15">લેવેન્ડર</string>
+    <string name="mc_theme_g3_16">ટ્રોપિકલ એક્વા</string>
+    <string name="mc_theme_g3_17">માણેક લાલ</string>
+    <string name="mc_theme_g3_18">રણની રેતી</string>
+    <string name="mc_theme_g3_19">ઇલેક્ટ્રિક સિયાન</string>
+    <string name="mc_theme_g3_20">જેતુન લક્સ</string>
+    <string name="mc_theme_g3_21">પીચ શરબત</string>
 </resources>

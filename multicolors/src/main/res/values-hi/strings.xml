@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">धुंधला नीला</string>
     <string name="mc_theme_g2_18">जैतून का बगीचा</string>
     <string name="mc_theme_g2_19">पेस्टेल गुलाब</string>
+    <string name="mc_theme_g2_20">देहाती कोयला</string>
+    <string name="mc_theme_g2_21">वाइन ऑब्सीडियन</string>
+    <string name="mc_theme_g2_22">जंगल की रात</string>
+    <string name="mc_theme_g2_23">आधी रात का नेवी</string>
+    <string name="mc_theme_g2_24">गहरा लाल साया</string>
+    <string name="mc_theme_g2_25">नीलम संध्या</string>
+    <string name="mc_theme_g2_26">जैतून आलूबुखारा</string>
+    <string name="mc_theme_g2_27">जला हुआ अंगारा</string>
+    <string name="mc_theme_g2_28">गर्म कांस्य</string>
+    <string name="mc_theme_g2_29">पाइन तांबा</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">नियॉन</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">गहरा लाल क्षितिज</string>
     <string name="mc_theme_g3_10">समुद्री आसमान</string>
     <string name="mc_theme_g3_11">गहरा सोना</string>
+    <string name="mc_theme_g3_12">ग्लेशियर नीला</string>
+    <string name="mc_theme_g3_13">चेरी कोला</string>
+    <string name="mc_theme_g3_14">पिस्ता</string>
+    <string name="mc_theme_g3_15">लैवेंडर</string>
+    <string name="mc_theme_g3_16">ट्रॉपिकल एक्वा</string>
+    <string name="mc_theme_g3_17">रूबी लाल</string>
+    <string name="mc_theme_g3_18">रेगिस्तानी रेत</string>
+    <string name="mc_theme_g3_19">इलेक्ट्रिक सियान</string>
+    <string name="mc_theme_g3_20">ऑलिव लक्स</string>
+    <string name="mc_theme_g3_21">आड़ू शर्बत</string>
 </resources>

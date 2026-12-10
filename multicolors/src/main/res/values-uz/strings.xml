@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Changli koʻk</string>
     <string name="mc_theme_g2_18">Zaytun bogʻi</string>
     <string name="mc_theme_g2_19">Pastel atirgul</string>
+    <string name="mc_theme_g2_20">Qishloq koʻmiri</string>
+    <string name="mc_theme_g2_21">Vinoli obsidiyan</string>
+    <string name="mc_theme_g2_22">Oʻrmon tuni</string>
+    <string name="mc_theme_g2_23">Yarim tungi toʻq koʻk</string>
+    <string name="mc_theme_g2_24">Qizgʻish soya</string>
+    <string name="mc_theme_g2_25">Safir gʻurub</string>
+    <string name="mc_theme_g2_26">Zaytun olxori</string>
+    <string name="mc_theme_g2_27">Yonib bitgan choʻgʻ</string>
+    <string name="mc_theme_g2_28">Illiq bronza</string>
+    <string name="mc_theme_g2_29">Qaragʻay misi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Toʻq qizil ufq</string>
     <string name="mc_theme_g3_10">Okean osmoni</string>
     <string name="mc_theme_g3_11">Toʻq oltin</string>
+    <string name="mc_theme_g3_12">Muzlik koʻki</string>
+    <string name="mc_theme_g3_13">Olabota kola</string>
+    <string name="mc_theme_g3_14">Pista</string>
+    <string name="mc_theme_g3_15">Lavanda</string>
+    <string name="mc_theme_g3_16">Tropik akva</string>
+    <string name="mc_theme_g3_17">Yoqut qizil</string>
+    <string name="mc_theme_g3_18">Sahro qumi</string>
+    <string name="mc_theme_g3_19">Elektrik siyan</string>
+    <string name="mc_theme_g3_20">Lyuks zaytun</string>
+    <string name="mc_theme_g3_21">Shaftoli sharbati</string>
 </resources>

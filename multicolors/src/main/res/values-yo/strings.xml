@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Aró Ekuru</string>
     <string name="mc_theme_g2_18">Ọgbà Òróró</string>
     <string name="mc_theme_g2_19">Rọ́ọ̀sì Pastel</string>
+    <string name="mc_theme_g2_20">Eéhú İkọ̀kọ̀</string>
+    <string name="mc_theme_g2_21">Obsidian Waini</string>
+    <string name="mc_theme_g2_22">Òru Ninu Igbo</string>
+    <string name="mc_theme_g2_23">Aró Òru Ọ̀gànjọ́</string>
+    <string name="mc_theme_g2_24">Iji Pupa Fọ́nfọ́n</string>
+    <string name="mc_theme_g2_25">Àṣálẹ́ Sapphire</string>
+    <string name="mc_theme_g2_26">Olive Plum</string>
+    <string name="mc_theme_g2_27">Ẹyin Iná gbigbona</string>
+    <string name="mc_theme_g2_28">Bronzi Gbona</string>
+    <string name="mc_theme_g2_29">Idẹ Pine</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neoni</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Ibi-ojú-ọjọ́ Pupa</string>
     <string name="mc_theme_g3_10">Òfurufú Òkun</string>
     <string name="mc_theme_g3_11">Wúrà Dúdú</string>
+    <string name="mc_theme_g3_12">Aró Glacier</string>
+    <string name="mc_theme_g3_13">Cherry Cola</string>
+    <string name="mc_theme_g3_14">Pistachio</string>
+    <string name="mc_theme_g3_15">Lavender</string>
+    <string name="mc_theme_g3_16">Aqua Tropical</string>
+    <string name="mc_theme_g3_17">Pupa Ruby</string>
+    <string name="mc_theme_g3_18">Ẹ̀yìn Ìyàngbẹ</string>
+    <string name="mc_theme_g3_19">Cyan Iná Mọ̀nàmọ́ná</string>
+    <string name="mc_theme_g3_20">Olive Oloju-Agbara</string>
+    <string name="mc_theme_g3_21">Peach Sorbet</string>
 </resources>

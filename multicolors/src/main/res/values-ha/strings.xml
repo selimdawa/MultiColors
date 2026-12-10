@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Shudi Mai Kura</string>
     <string name="mc_theme_g2_18">Gonar Zaitun</string>
     <string name="mc_theme_g2_19">Furen Rose Mai Taushi</string>
+    <string name="mc_theme_g2_20">Gawayin Kauye</string>
+    <string name="mc_theme_g2_21">Gilashin Ruwan Inabi</string>
+    <string name="mc_theme_g2_22">Daren Daji</string>
+    <string name="mc_theme_g2_23">Shudin Tsakiyar Dare</string>
+    <string name="mc_theme_g2_24">Inuwar Jaja</string>
+    <string name="mc_theme_g2_25">Magaribar Safir</string>
+    <string name="mc_theme_g2_26">Plam din Zaitun</string>
+    <string name="mc_theme_g2_27">Garwashin Wuta</string>
+    <string name="mc_theme_g2_28">Taushi mai Dumi</string>
+    <string name="mc_theme_g2_29">Tagulla ta Pine</string>
 
 
     <!-- 3-Color Gradients -->
@@ -53,4 +63,14 @@
     <string name="mc_theme_g3_9">Fadar Jini</string>
     <string name="mc_theme_g3_10">Saman Teku</string>
     <string name="mc_theme_g3_11">Gwal Mai Duhu</string>
+    <string name="mc_theme_g3_12">Shudin Kankara</string>
+    <string name="mc_theme_g3_13">Cola ta Cherry</string>
+    <string name="mc_theme_g3_14">Pistachio</string>
+    <string name="mc_theme_g3_15">Lavender</string>
+    <string name="mc_theme_g3_16">Ruwan Wuraren Zafi</string>
+    <string name="mc_theme_g3_17">Jajan Ruby</string>
+    <string name="mc_theme_g3_18">Yushin Hamada</string>
+    <string name="mc_theme_g3_19">Shudin Lantarki</string>
+    <string name="mc_theme_g3_20">Zaitun Mai Daraja</string>
+    <string name="mc_theme_g3_21">Sharbat din Peach</string>
 </resources>

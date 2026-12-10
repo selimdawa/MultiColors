@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Xanh bụi</string>
     <string name="mc_theme_g2_18">Vườn ô liu</string>
     <string name="mc_theme_g2_19">Hồng nhạt</string>
+    <string name="mc_theme_g2_20">Than mộc mạc</string>
+    <string name="mc_theme_g2_21">Đá núi lửa rượu vang</string>
+    <string name="mc_theme_g2_22">Đêm rừng rậm</string>
+    <string name="mc_theme_g2_23">Xanh đen nửa đêm</string>
+    <string name="mc_theme_g2_24">Bóng đỏ thẫm</string>
+    <string name="mc_theme_g2_25">Hoàng hôn lam ngọc</string>
+    <string name="mc_theme_g2_26">Mận ô liu</string>
+    <string name="mc_theme_g2_27">Than hồng cháy</string>
+    <string name="mc_theme_g2_28">Đồng ấm</string>
+    <string name="mc_theme_g2_29">Đồng thông</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Chân trời đỏ thẫm</string>
     <string name="mc_theme_g3_10">Bầu trời đại dương</string>
     <string name="mc_theme_g3_11">Vàng thẫm</string>
+    <string name="mc_theme_g3_12">Xanh băng giá</string>
+    <string name="mc_theme_g3_13">Cola anh đào</string>
+    <string name="mc_theme_g3_14">Hạt dẻ cười</string>
+    <string name="mc_theme_g3_15">Oải hương</string>
+    <string name="mc_theme_g3_16">Xanh biển nhiệt đới</string>
+    <string name="mc_theme_g3_17">Đỏ hồng ngọc</string>
+    <string name="mc_theme_g3_18">Cát sa mạc</string>
+    <string name="mc_theme_g3_19">Xanh lơ điện</string>
+    <string name="mc_theme_g3_20">Ô liu sang trọng</string>
+    <string name="mc_theme_g3_21">Kem kem đào</string>
 </resources>

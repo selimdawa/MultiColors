@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Dammig blå</string>
     <string name="mc_theme_g2_18">Olivträdgård</string>
     <string name="mc_theme_g2_19">Pastellros</string>
+    <string name="mc_theme_g2_20">Rustikt träkol</string>
+    <string name="mc_theme_g2_21">Vinobsidian</string>
+    <string name="mc_theme_g2_22">Skogsnatt</string>
+    <string name="mc_theme_g2_23">Midnattsmarin</string>
+    <string name="mc_theme_g2_24">Karmosinröd skugga</string>
+    <string name="mc_theme_g2_25">Safirskymning</string>
+    <string name="mc_theme_g2_26">Olivenplommon</string>
+    <string name="mc_theme_g2_27">Bränd glöd</string>
+    <string name="mc_theme_g2_28">Varm brons</string>
+    <string name="mc_theme_g2_29">Tallkoppar</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karmosinröd horisont</string>
     <string name="mc_theme_g3_10">Oceanisk himmel</string>
     <string name="mc_theme_g3_11">Mörkt guld</string>
+    <string name="mc_theme_g3_12">Glaciärblå</string>
+    <string name="mc_theme_g3_13">Körsbärscola</string>
+    <string name="mc_theme_g3_14">Pistasch</string>
+    <string name="mc_theme_g3_15">Lavendel</string>
+    <string name="mc_theme_g3_16">Tropisk aqua</string>
+    <string name="mc_theme_g3_17">Rubinröd</string>
+    <string name="mc_theme_g3_18">Ökensand</string>
+    <string name="mc_theme_g3_19">Elektrisk cyan</string>
+    <string name="mc_theme_g3_20">Oliven lyx</string>
+    <string name="mc_theme_g3_21">Persikosorbet</string>
 </resources>

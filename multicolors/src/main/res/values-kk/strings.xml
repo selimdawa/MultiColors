@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Шаңды көк</string>
     <string name="mc_theme_g2_18">Зайтүн бағы</string>
     <string name="mc_theme_g2_19">Пастель раушаны</string>
+    <string name="mc_theme_g2_20">Ауылдық көмір</string>
+    <string name="mc_theme_g2_21">Шарап обсидианы</string>
+    <string name="mc_theme_g2_22">Орман түні</string>
+    <string name="mc_theme_g2_23">Түн ортасындағы көк</string>
+    <string name="mc_theme_g2_24">Қанық қызыл көлеңке</string>
+    <string name="mc_theme_g2_25">Сапфир ымырт</string>
+    <string name="mc_theme_g2_26">Зайтүн қара өрік</string>
+    <string name="mc_theme_g2_27">Жанған шоқ</string>
+    <string name="mc_theme_g2_28">Жылы қола</string>
+    <string name="mc_theme_g2_29">Қарағай мысы</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Қанық қызыл көкжиек</string>
     <string name="mc_theme_g3_10">Мұхит аспаны</string>
     <string name="mc_theme_g3_11">Қара алтын</string>
+    <string name="mc_theme_g3_12">Мұздық көк</string>
+    <string name="mc_theme_g3_13">Шие кола</string>
+    <string name="mc_theme_g3_14">Пісте</string>
+    <string name="mc_theme_g3_15">Лаванда</string>
+    <string name="mc_theme_g3_16">Тропиктік аква</string>
+    <string name="mc_theme_g3_17">Яхонт қызыл</string>
+    <string name="mc_theme_g3_18">Шөл құмы</string>
+    <string name="mc_theme_g3_19">Электрлі көгілдір</string>
+    <string name="mc_theme_g3_20">Люкс зайтүн</string>
+    <string name="mc_theme_g3_21">Шабдалы шербеті</string>
 </resources>

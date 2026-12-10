@@ -60,24 +60,24 @@
     <color name="mc_olive_tick">#445626</color>
     <color name="mc_pastel_rose_track">#C97B84</color>
     <color name="mc_pastel_rose_tick">#A35861</color>
-    <color name="mc_g2_20_track">#E05A3F</color>
-    <color name="mc_g2_20_tick">#3D2B27</color>
-    <color name="mc_g2_21_track">#8C3A5C</color>
-    <color name="mc_g2_21_tick">#3A3A3D</color>
-    <color name="mc_g2_22_track">#31694A</color>
-    <color name="mc_g2_22_tick">#404043</color>
-    <color name="mc_g2_23_track">#265380</color>
-    <color name="mc_g2_23_tick">#313338</color>
-    <color name="mc_g2_24_track">#A32440</color>
-    <color name="mc_g2_24_tick">#332D2E</color>
-    <color name="mc_g2_25_track">#C4593E</color>
-    <color name="mc_g2_25_tick">#1D3F66</color>
-    <color name="mc_g2_26_track">#687743</color>
-    <color name="mc_g2_26_tick">#7E2340</color>
-    <color name="mc_g2_27_track">#B85233</color>
-    <color name="mc_g2_27_tick">#424245</color>
-    <color name="mc_g2_28_track">#A66141</color>
-    <color name="mc_g2_28_tick">#2D613D</color>
+    <color name="mc_rustic_charcoal_track">#E05A3F</color>
+    <color name="mc_rustic_charcoal_tick">#3D2B27</color>
+    <color name="mc_wine_obsidian_track">#8C3A5C</color>
+    <color name="mc_wine_obsidian_tick">#3A3A3D</color>
+    <color name="mc_forest_night_track">#31694A</color>
+    <color name="mc_forest_night_tick">#404043</color>
+    <color name="mc_midnight_navy_track">#265380</color>
+    <color name="mc_midnight_navy_tick">#313338</color>
+    <color name="mc_crimson_shadow_track">#A32440</color>
+    <color name="mc_crimson_shadow_tick">#332D2E</color>
+    <color name="mc_sapphire_dusk_track">#C4593E</color>
+    <color name="mc_sapphire_dusk_tick">#1D3F66</color>
+    <color name="mc_olive_plum_track">#687743</color>
+    <color name="mc_olive_plum_tick">#7E2340</color>
+    <color name="mc_burnt_ember_track">#B85233</color>
+    <color name="mc_burnt_ember_tick">#424245</color>
+    <color name="mc_warm_bronze_track">#A66141</color>
+    <color name="mc_warm_bronze_tick">#2D613D</color>
 
     <!-- 3-Color Gradients -->
     <color name="mc_neon_track">#1D93A3</color>
@@ -107,8 +107,8 @@
     <color name="mc_crimson_horizon_center">#943126</color>
     <color name="mc_oceanic_sky_track">#117864</color>
     <color name="mc_oceanic_sky_center">#0B4D40</color>
-    <color name="mc_dark_gold_track">#8A6E2F</color>
-    <color name="mc_dark_gold_center">#5E4B20</color>
+    <color name="mc_dark_gold_track">#C49F2C</color>
+    <color name="mc_dark_gold_center">#785E26</color>
     <color name="mc_dark_gold_tick">#141414</color>
 
     <!-- Custom Avatar Rainbow Colors -->
@@ -123,4 +123,44 @@
     <color name="mc_avatar_9">#00FFFF</color>
     <color name="mc_avatar_10">#ADFF2F</color>
 
+    <!-- 3-Color Gradients New Palettes -->
+    <color name="mc_glacier_blue_track">#1579E6</color>
+    <color name="mc_glacier_blue_center">#0D3E7C</color>
+    <color name="mc_glacier_blue_tick">#0A1F44</color>
+
+    <color name="mc_cherry_cola_track">#8F001A</color>
+    <color name="mc_cherry_cola_center">#540012</color>
+    <color name="mc_cherry_cola_tick">#2B010B</color>
+
+    <color name="mc_pistachio_track">#5B8F43</color>
+    <color name="mc_pistachio_center">#2E5D2C</color>
+    <color name="mc_pistachio_tick">#1B3B1A</color>
+
+    <color name="mc_lavender_track">#9671F6</color>
+    <color name="mc_lavender_center">#6C44D9</color>
+    <color name="mc_lavender_tick">#4B2E83</color>
+
+    <color name="mc_tropical_aqua_track">#00B3A6</color>
+    <color name="mc_tropical_aqua_center">#007E7A</color>
+    <color name="mc_tropical_aqua_tick">#004D4D</color>
+
+    <color name="mc_ruby_red_track">#E11D3A</color>
+    <color name="mc_ruby_red_center">#8F0417</color>
+    <color name="mc_ruby_red_tick">#5B0A14</color>
+
+    <color name="mc_desert_sand_track">#A0673A</color>
+    <color name="mc_desert_sand_center">#6B4426</color>
+    <color name="mc_desert_sand_tick">#3E2A1F</color>
+
+    <color name="mc_electric_cyan_track">#007EA7</color>
+    <color name="mc_electric_cyan_center">#003E5C</color>
+    <color name="mc_electric_cyan_tick">#001F2E</color>
+
+    <color name="mc_olive_luxe_track">#7A9F2A</color>
+    <color name="mc_olive_luxe_center">#4D6B17</color>
+    <color name="mc_olive_luxe_tick">#2B3A0A</color>
+
+    <color name="mc_peach_sorbet_track">#FF7A59</color>
+    <color name="mc_peach_sorbet_center">#C24D33</color>
+    <color name="mc_peach_sorbet_tick">#7A2E1E</color>
 </resources>

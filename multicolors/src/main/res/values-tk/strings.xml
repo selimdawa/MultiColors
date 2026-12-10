@@ -40,6 +40,16 @@
     <string name="mc_theme_g2_17">Tozly gök</string>
     <string name="mc_theme_g2_18">Zeýtun bagy</string>
     <string name="mc_theme_g2_19">Pastel bägül</string>
+    <string name="mc_theme_g2_20">Oba kömüri</string>
+    <string name="mc_theme_g2_21">Şerap obsidiany</string>
+    <string name="mc_theme_g2_22">Tokay gijesi</string>
+    <string name="mc_theme_g2_23">Ýarym gije deňiz göki</string>
+    <string name="mc_theme_g2_24">Al-gyzyl kölege</string>
+    <string name="mc_theme_g2_25">Safir gijesi</string>
+    <string name="mc_theme_g2_26">Zeýtun garaly</string>
+    <string name="mc_theme_g2_27">Ýanan köz</string>
+    <string name="mc_theme_g2_28">Maýmyn bürünç</string>
+    <string name="mc_theme_g2_29">Porsyn misi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -53,4 +63,14 @@
     <string name="mc_theme_g3_9">Gyzyl ufuk</string>
     <string name="mc_theme_g3_10">Okean asmany</string>
     <string name="mc_theme_g3_11">Garaňky altyn</string>
+    <string name="mc_theme_g3_12">Buzluk göki</string>
+    <string name="mc_theme_g3_13">Wişne kola</string>
+    <string name="mc_theme_g3_14">Pisse</string>
+    <string name="mc_theme_g3_15">Lawanda</string>
+    <string name="mc_theme_g3_16">Tropiki akwa</string>
+    <string name="mc_theme_g3_17">Ýakut gyzyl</string>
+    <string name="mc_theme_g3_18">Çöl çägesi</string>
+    <string name="mc_theme_g3_19">Elektrik cyan</string>
+    <string name="mc_theme_g3_20">Lüks zeýtun</string>
+    <string name="mc_theme_g3_21">Şeftali şerbeti</string>
 </resources>

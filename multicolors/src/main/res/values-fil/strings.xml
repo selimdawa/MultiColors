@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Maputing Asul</string>
     <string name="mc_theme_g2_18">Halaman ng Olibo</string>
     <string name="mc_theme_g2_19">Pastel na Rosas</string>
+    <string name="mc_theme_g2_20">Rustikong Uling</string>
+    <string name="mc_theme_g2_21">Bino Obsidian</string>
+    <string name="mc_theme_g2_22">Gabi sa Gubat</string>
+    <string name="mc_theme_g2_23">Hatinggabi Navy</string>
+    <string name="mc_theme_g2_24">Anino ng Karmin</string>
+    <string name="mc_theme_g2_25">Takipsilim ng Sapiro</string>
+    <string name="mc_theme_g2_26">Olibo at Prunes</string>
+    <string name="mc_theme_g2_27">Sunog na Baga</string>
+    <string name="mc_theme_g2_28">Mainit na Bronse</string>
+    <string name="mc_theme_g2_29">Tanso ng Pino</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Mapulang Ufok</string>
     <string name="mc_theme_g3_10">Langit sa Karagatan</string>
     <string name="mc_theme_g3_11">Madilim na Ginto</string>
+    <string name="mc_theme_g3_12">Yelo Asul</string>
+    <string name="mc_theme_g3_13">Tseri Kola</string>
+    <string name="mc_theme_g3_14">Pistatsyo</string>
+    <string name="mc_theme_g3_15">Labender</string>
+    <string name="mc_theme_g3_16">Tropikal na Akwa</string>
+    <string name="mc_theme_g3_17">Pulang Rubi</string>
+    <string name="mc_theme_g3_18">Buhangin ng Disyerto</string>
+    <string name="mc_theme_g3_19">Kuryenteng Siyan</string>
+    <string name="mc_theme_g3_20">Luksuryosong Olibo</string>
+    <string name="mc_theme_g3_21">Sorbet ng Pores</string>
 </resources>

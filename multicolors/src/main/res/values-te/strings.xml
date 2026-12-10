@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">దుమ్ము నీలం</string>
     <string name="mc_theme_g2_18">ఆలివ్ తోట</string>
     <string name="mc_theme_g2_19">పాస్టెల్ గులాబీ</string>
+    <string name="mc_theme_g2_20">గ్రామీణ బొగ్గు</string>
+    <string name="mc_theme_g2_21">వైన్ అబ్సిడియన్</string>
+    <string name="mc_theme_g2_22">అటవీ రాత్రి</string>
+    <string name="mc_theme_g2_23">అర్ధరాత్రి నేవీ</string>
+    <string name="mc_theme_g2_24">ఎరుపు నీడ</string>
+    <string name="mc_theme_g2_25">ఇంద్రనీలం సంధ్య</string>
+    <string name="mc_theme_g2_26">ఆలివ్ ప్లమ్</string>
+    <string name="mc_theme_g2_27">కాలిన కనక</string>
+    <string name="mc_theme_g2_28">వెచ్చని కంచు</string>
+    <string name="mc_theme_g2_29">పైన్ రాగి</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">నియాన్</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">గాఢ ఎరుపు దిగంతం</string>
     <string name="mc_theme_g3_10">సముద్ర ఆకాశం</string>
     <string name="mc_theme_g3_11">గాఢ బంగారం</string>
+    <string name="mc_theme_g3_12">హిమనీనదం నీలం</string>
+    <string name="mc_theme_g3_13">చెర్రీ కోలా</string>
+    <string name="mc_theme_g3_14">పిస్తా</string>
+    <string name="mc_theme_g3_15">లావెండర్</string>
+    <string name="mc_theme_g3_16">ఉష్ణమండల ఆక్వా</string>
+    <string name="mc_theme_g3_17">రూబీ ఎరుపు</string>
+    <string name="mc_theme_g3_18">ఎడారి ఇసుక</string>
+    <string name="mc_theme_g3_19">ఎలక్ట్రిక్ సయాన్</string>
+    <string name="mc_theme_g3_20">ఆలివ్ లక్స్</string>
+    <string name="mc_theme_g3_21">పీచ్ షెర్బెట్</string>
 </resources>

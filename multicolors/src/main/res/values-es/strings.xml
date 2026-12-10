@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Azul Polvoriento</string>
     <string name="mc_theme_g2_18">Jardín de Olivos</string>
     <string name="mc_theme_g2_19">Rosa Pastel</string>
+    <string name="mc_theme_g2_20">Carbón Rústico</string>
+    <string name="mc_theme_g2_21">Obsidiana Vino</string>
+    <string name="mc_theme_g2_22">Noche de Bosque</string>
+    <string name="mc_theme_g2_23">Azul Marino de Medianoche</string>
+    <string name="mc_theme_g2_24">Sombra Carmesí</string>
+    <string name="mc_theme_g2_25">Crepúsculo Zafiro</string>
+    <string name="mc_theme_g2_26">Ciruela Olivo</string>
+    <string name="mc_theme_g2_27">Ascua Quemada</string>
+    <string name="mc_theme_g2_28">Bronce Cálido</string>
+    <string name="mc_theme_g2_29">Cobre Pino</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neón</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Horizonte Carmesí</string>
     <string name="mc_theme_g3_10">Cielo Oceánico</string>
     <string name="mc_theme_g3_11">Oro Oscuro</string>
+    <string name="mc_theme_g3_12">Azul Glaciar</string>
+    <string name="mc_theme_g3_13">Refresco de Cereza</string>
+    <string name="mc_theme_g3_14">Pistacho</string>
+    <string name="mc_theme_g3_15">Lavanda</string>
+    <string name="mc_theme_g3_16">Aqua Tropical</string>
+    <string name="mc_theme_g3_17">Rojo Rubí</string>
+    <string name="mc_theme_g3_18">Arena del Desierto</string>
+    <string name="mc_theme_g3_19">Cian Eléctrico</string>
+    <string name="mc_theme_g3_20">Olivo Lujo</string>
+    <string name="mc_theme_g3_21">Sorbete de Melocotón</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Димно плава</string>
     <string name="mc_theme_g2_18">Маслињак</string>
     <string name="mc_theme_g2_19">Пастелна ружа</string>
+    <string name="mc_theme_g2_20">Рустикални ћумур</string>
+    <string name="mc_theme_g2_21">Вински опсидијан</string>
+    <string name="mc_theme_g2_22">Шумска ноћ</string>
+    <string name="mc_theme_g2_23">Поноћно плава</string>
+    <string name="mc_theme_g2_24">Гримизна сенка</string>
+    <string name="mc_theme_g2_25">Сафирни сумрак</string>
+    <string name="mc_theme_g2_26">Маслинаста шљива</string>
+    <string name="mc_theme_g2_27">Изгорели жар</string>
+    <string name="mc_theme_g2_28">Топла бронза</string>
+    <string name="mc_theme_g2_29">Боров бакар</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Пурпурни хоризонт</string>
     <string name="mc_theme_g3_10">Океанско небо</string>
     <string name="mc_theme_g3_11">Тамно злато</string>
+    <string name="mc_theme_g3_12">Глечерско плава</string>
+    <string name="mc_theme_g3_13">Вишња кола</string>
+    <string name="mc_theme_g3_14">Пистаћ</string>
+    <string name="mc_theme_g3_15">Леванда</string>
+    <string name="mc_theme_g3_16">Тропска аква</string>
+    <string name="mc_theme_g3_17">Рубинско црвена</string>
+    <string name="mc_theme_g3_18">Пустињски песак</string>
+    <string name="mc_theme_g3_19">Електрични цијан</string>
+    <string name="mc_theme_g3_20">Луксузна маслина</string>
+    <string name="mc_theme_g3_21">Сорбе од брескве</string>
 </resources>

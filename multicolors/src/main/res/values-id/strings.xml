@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Biru Berdebu</string>
     <string name="mc_theme_g2_18">Taman Zaitun</string>
     <string name="mc_theme_g2_19">Mawar Pastel</string>
+    <string name="mc_theme_g2_20">Arang Rústik</string>
+    <string name="mc_theme_g2_21">Obsidiana Anggur</string>
+    <string name="mc_theme_g2_22">Malam Hutan</string>
+    <string name="mc_theme_g2_23">Biru Dongker Tengah Malam</string>
+    <string name="mc_theme_g2_24">Bayangan Merah Tua</string>
+    <string name="mc_theme_g2_25">Senja Safir</string>
+    <string name="mc_theme_g2_26">Plum Zaitun</string>
+    <string name="mc_theme_g2_27">Bara Terbakar</string>
+    <string name="mc_theme_g2_28">Perunggu Hangat</string>
+    <string name="mc_theme_g2_29">Tembaga Pinus</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Cakrawala Merah Tua</string>
     <string name="mc_theme_g3_10">Langit Samudra</string>
     <string name="mc_theme_g3_11">Emas Gelap</string>
+    <string name="mc_theme_g3_12">Biru Gletser</string>
+    <string name="mc_theme_g3_13">Kola Ceri</string>
+    <string name="mc_theme_g3_14">Pistachio</string>
+    <string name="mc_theme_g3_15">Lavender</string>
+    <string name="mc_theme_g3_16">Aqua Tropis</string>
+    <string name="mc_theme_g3_17">Merah Rubi</string>
+    <string name="mc_theme_g3_18">Pasir Gurun</string>
+    <string name="mc_theme_g3_19">Sian Elektrik</string>
+    <string name="mc_theme_g3_20">Zaitun Mewah</string>
+    <string name="mc_theme_g3_21">Sorbet Persik</string>
 </resources>

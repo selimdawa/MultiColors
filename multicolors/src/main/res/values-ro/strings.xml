@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Albastru prăfuit</string>
     <string name="mc_theme_g2_18">Grădină de măslini</string>
     <string name="mc_theme_g2_19">Trandafir pastel</string>
+    <string name="mc_theme_g2_20">Cărbune rustic</string>
+    <string name="mc_theme_g2_21">Obsidian de vin</string>
+    <string name="mc_theme_g2_22">Noapte în pădure</string>
+    <string name="mc_theme_g2_23">Albastru marin de miezul nopții</string>
+    <string name="mc_theme_g2_24">Umbră carmin</string>
+    <string name="mc_theme_g2_25">Amurg safir</string>
+    <string name="mc_theme_g2_26">Prună măslinie</string>
+    <string name="mc_theme_g2_27">Jăratic ars</string>
+    <string name="mc_theme_g2_28">Bronz cald</string>
+    <string name="mc_theme_g2_29">Cupru de pin</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Orizont carmin</string>
     <string name="mc_theme_g3_10">Cer oceanic</string>
     <string name="mc_theme_g3_11">Aur închis</string>
+    <string name="mc_theme_g3_12">Albastru glaciar</string>
+    <string name="mc_theme_g3_13">Cola de cireșe</string>
+    <string name="mc_theme_g3_14">Fistic</string>
+    <string name="mc_theme_g3_15">Lavandă</string>
+    <string name="mc_theme_g3_16">Aqua tropical</string>
+    <string name="mc_theme_g3_17">Roșu rubiniu</string>
+    <string name="mc_theme_g3_18">Nisip de deșert</string>
+    <string name="mc_theme_g3_19">Cian electric</string>
+    <string name="mc_theme_g3_20">Măslină lux</string>
+    <string name="mc_theme_g3_21">Șerbet de piersici</string>
 </resources>

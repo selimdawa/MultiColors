@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ትቢያማ ሰማያዊ</string>
     <string name="mc_theme_g2_18">የወይራ አትክልት</string>
     <string name="mc_theme_g2_19">ፓስቴል ጽጌሬዳ</string>
+    <string name="mc_theme_g2_20">ገጠሬ የከሰል ቀልም</string>
+    <string name="mc_theme_g2_21">የወይን ኦብሲዲያን</string>
+    <string name="mc_theme_g2_22">የጫካ ምሽት</string>
+    <string name="mc_theme_g2_23">የእኩለ ሌሊት ሰማያዊ</string>
+    <string name="mc_theme_g2_24">ቀይ ጥላ</string>
+    <string name="mc_theme_g2_25">የሳፋየር ምሽት</string>
+    <string name="mc_theme_g2_26">የወይራ ፕለም</string>
+    <string name="mc_theme_g2_27">የነደደ ፍም</string>
+    <string name="mc_theme_g2_28">ሞቅ ያለ ነሐስ</string>
+    <string name="mc_theme_g2_29">የጥስ መዳብ</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">ኒዮን</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ቀይ አድማስ</string>
     <string name="mc_theme_g3_10">የውቅያኖስ ሰማይ</string>
     <string name="mc_theme_g3_11">ጥቁር ወርቅ</string>
+    <string name="mc_theme_g3_12">የበረዶ ሰማያዊ</string>
+    <string name="mc_theme_g3_13">የቼሪ ኮላ</string>
+    <string name="mc_theme_g3_14">ፒስታቺዮ</string>
+    <string name="mc_theme_g3_15">ላቬንደር</string>
+    <string name="mc_theme_g3_16">ሞቃታማ አኳ</string>
+    <string name="mc_theme_g3_17">ሩቢ ቀይ</string>
+    <string name="mc_theme_g3_18">የበርሃ አሸዋ</string>
+    <string name="mc_theme_g3_19">ኤሌክትሪክ ሳያን</string>
+    <string name="mc_theme_g3_20">የቅንጦት ወይራ</string>
+    <string name="mc_theme_g3_21">የኮክ ሶርቤት</string>
 </resources>

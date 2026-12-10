@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">E kaltër me pluhur</string>
     <string name="mc_theme_g2_18">Kopsht ullinjsh</string>
     <string name="mc_theme_g2_19">Trëndafil pastel</string>
+    <string name="mc_theme_g2_20">Qymyr rustik</string>
+    <string name="mc_theme_g2_21">Obsidiane verë</string>
+    <string name="mc_theme_g2_22">Natë pylli</string>
+    <string name="mc_theme_g2_23">E kaltër errët mesnate</string>
+    <string name="mc_theme_g2_24">Hije e kuqe</string>
+    <string name="mc_theme_g2_25">Mbrëmje safiri</string>
+    <string name="mc_theme_g2_26">Kumbull ulliri</string>
+    <string name="mc_theme_g2_27">Prush i djegur</string>
+    <string name="mc_theme_g2_28">Bronz i ngrohtë</string>
+    <string name="mc_theme_g2_29">Bakër pahu</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Horizont i kuq</string>
     <string name="mc_theme_g3_10">Qiell oqeanik</string>
     <string name="mc_theme_g3_11">Ar i errët</string>
+    <string name="mc_theme_g3_12">E kaltër akullnaje</string>
+    <string name="mc_theme_g3_13">Kola qershie</string>
+    <string name="mc_theme_g3_14">Pëstëk</string>
+    <string name="mc_theme_g3_15">Lavandë</string>
+    <string name="mc_theme_g3_16">Akva tropikale</string>
+    <string name="mc_theme_g3_17">E kuqe rubini</string>
+    <string name="mc_theme_g3_18">Rërë shkretëtire</string>
+    <string name="mc_theme_g3_19">Cian elektrik</string>
+    <string name="mc_theme_g3_20">Ulli luksoz</string>
+    <string name="mc_theme_g3_21">Sorbet pjeshke</string>
 </resources>

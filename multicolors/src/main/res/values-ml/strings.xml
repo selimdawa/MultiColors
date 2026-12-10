@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ഡസ്റ്റി ബ്ലൂ</string>
     <string name="mc_theme_g2_18">ഒലിവ് തോട്ടം</string>
     <string name="mc_theme_g2_19">പാസ്റ്റൽ റോസ്</string>
+    <string name="mc_theme_g2_20">ഗ്രാമീണ കരി</string>
+    <string name="mc_theme_g2_21">വൈൻ ഒബ്സിഡിയൻ</string>
+    <string name="mc_theme_g2_22">കാട്ടുരാത്രി</string>
+    <string name="mc_theme_g2_23">അർദ്ധരാത്രി നേവി</string>
+    <string name="mc_theme_g2_24">കടും ചുവപ്പ് തണൽ</string>
+    <string name="mc_theme_g2_25">സഫയർ സന്ധ്യ</string>
+    <string name="mc_theme_g2_26">ഒലിവ് പ്ലം</string>
+    <string name="mc_theme_g2_27">കരിഞ്ഞ കനൽ</string>
+    <string name="mc_theme_g2_28">ചൂടുള്ള വെങ്കലം</string>
+    <string name="mc_theme_g2_29">പൈൻ ചെമ്പ്</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">നിയോൺ</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ചുവപ്പ് ചക്രവാളം</string>
     <string name="mc_theme_g3_10">ഓഷ്യാനിക് സ്കൈ</string>
     <string name="mc_theme_g3_11">ഇരുണ്ട സ്വർണ്ണം</string>
+    <string name="mc_theme_g3_12">മഞ്ഞുപാളി നീല</string>
+    <string name="mc_theme_g3_13">ചെറി കോള</string>
+    <string name="mc_theme_g3_14">പിസ്ത</string>
+    <string name="mc_theme_g3_15">ലാവെൻഡർ</string>
+    <string name="mc_theme_g3_16">ട്രോപ്പിക്കൽ ആക്വാ</string>
+    <string name="mc_theme_g3_17">റൂബി ചുവപ്പ്</string>
+    <string name="mc_theme_g3_18">മരുഭൂമി മണൽ</string>
+    <string name="mc_theme_g3_19">ഇലക്ട്രിക് സയാൻ</string>
+    <string name="mc_theme_g3_20">ഒലിവ് ലക്സ്</string>
+    <string name="mc_theme_g3_21">പീച്ച് ഷെർബെറ്റ്</string>
 </resources>

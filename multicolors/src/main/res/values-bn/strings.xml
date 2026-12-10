@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ধূলিমলিন নীল</string>
     <string name="mc_theme_g2_18">জলপাই বাগান</string>
     <string name="mc_theme_g2_19">প্যাস্টেল গোলাপ</string>
+    <string name="mc_theme_g2_20">গ্রামীণ কয়লা</string>
+    <string name="mc_theme_g2_21">ওয়াইন অবসিডিয়ান</string>
+    <string name="mc_theme_g2_22">বনের রাত</string>
+    <string name="mc_theme_g2_23">মাঝরাতের নেভি</string>
+    <string name="mc_theme_g2_24">গভীর লাল ছায়া</string>
+    <string name="mc_theme_g2_25">নীলকান্তমনি গোধূলি</string>
+    <string name="mc_theme_g2_26">জলপাই আলুবোখারা</string>
+    <string name="mc_theme_g2_27">পোড়া অঙ্গার</string>
+    <string name="mc_theme_g2_28">উষ্ণ ব্রোঞ্জ</string>
+    <string name="mc_theme_g2_29">পাইন তামাক</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">নিয়ন</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">গাঢ় লাল দিগন্ত</string>
     <string name="mc_theme_g3_10">সামুদ্রিক আকাশ</string>
     <string name="mc_theme_g3_11">গাঢ় সোনা</string>
+    <string name="mc_theme_g3_12">হিমবাহ নীল</string>
+    <string name="mc_theme_g3_13">চেরি কোলা</string>
+    <string name="mc_theme_g3_14">পিস্তা</string>
+    <string name="mc_theme_g3_15">ল্যাভেন্ডার</string>
+    <string name="mc_theme_g3_16">ট্রপিক্যাল অ্যাকুয়া</string>
+    <string name="mc_theme_g3_17">রুবি লাল</string>
+    <string name="mc_theme_g3_18">মরুভূমির বালি</string>
+    <string name="mc_theme_g3_19">ইলেকট্রিক সায়ান</string>
+    <string name="mc_theme_g3_20">অলিভ লাক্স</string>
+    <string name="mc_theme_g3_21">পিচ শরবত</string>
 </resources>

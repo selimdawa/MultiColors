@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Tozlu Mavi</string>
     <string name="mc_theme_g2_18">Zeytin Bahçesi</string>
     <string name="mc_theme_g2_19">Pastel Gül</string>
+    <string name="mc_theme_g2_20">Kırsal Kömür</string>
+    <string name="mc_theme_g2_21">Şarap Obsidyen</string>
+    <string name="mc_theme_g2_22">Orman Gecesi</string>
+    <string name="mc_theme_g2_23">Gece Yarısı Lacivert</string>
+    <string name="mc_theme_g2_24">Kızıl Gölge</string>
+    <string name="mc_theme_g2_25">Safir Alacakaranlık</string>
+    <string name="mc_theme_g2_26">Zeytin Mürdüm</string>
+    <string name="mc_theme_g2_27">Yanık Kor</string>
+    <string name="mc_theme_g2_28">Sıcak Bronz</string>
+    <string name="mc_theme_g2_29">Çam Bakır</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Kızıl Ufuk</string>
     <string name="mc_theme_g3_10">Okyanus Göğü</string>
     <string name="mc_theme_g3_11">Koyu Altın</string>
+    <string name="mc_theme_g3_12">Buzul Mavisi</string>
+    <string name="mc_theme_g3_13">Vişneli Kola</string>
+    <string name="mc_theme_g3_14">Antep Fıstığı</string>
+    <string name="mc_theme_g3_15">Lavanta</string>
+    <string name="mc_theme_g3_16">Tropikal Su</string>
+    <string name="mc_theme_g3_17">Yakut Kırmızısı</string>
+    <string name="mc_theme_g3_18">Çöl Kumu</string>
+    <string name="mc_theme_g3_19">Elektrik Camgöbeği</string>
+    <string name="mc_theme_g3_20">Lüks Zeytin</string>
+    <string name="mc_theme_g3_21">Şeftali Şerbeti</string>
 </resources>

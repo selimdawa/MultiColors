@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ダスティブルー</string>
     <string name="mc_theme_g2_18">オリーブガーデン</string>
     <string name="mc_theme_g2_19">パステルローズ</string>
+    <string name="mc_theme_g2_20">ラスティックチャコール</string>
+    <string name="mc_theme_g2_21">ワインオブシディアン</string>
+    <string name="mc_theme_g2_22">フォレストナイト</string>
+    <string name="mc_theme_g2_23">ミッドナイトネイビー</string>
+    <string name="mc_theme_g2_24">クリムゾンシャドウ</string>
+    <string name="mc_theme_g2_25">サファイアダスク</string>
+    <string name="mc_theme_g2_26">オリーブプラム</string>
+    <string name="mc_theme_g2_27">バーントエンバー</string>
+    <string name="mc_theme_g2_28">ウォームブロンズ</string>
+    <string name="mc_theme_g2_29">パインカッパー</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">ネオン</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">クリムゾンホライゾン</string>
     <string name="mc_theme_g3_10">オーシャニックスカイ</string>
     <string name="mc_theme_g3_11">ダークゴールド</string>
+    <string name="mc_theme_g3_12">グレイシャーブルー</string>
+    <string name="mc_theme_g3_13">チェリーコーラ</string>
+    <string name="mc_theme_g3_14">ピスタチオ</string>
+    <string name="mc_theme_g3_15">ラベンダー</string>
+    <string name="mc_theme_g3_16">トロピカルアクア</string>
+    <string name="mc_theme_g3_17">ルビーレッド</string>
+    <string name="mc_theme_g3_18">デザートサンド</string>
+    <string name="mc_theme_g3_19">エレクトリックシアン</string>
+    <string name="mc_theme_g3_20">オリーブリュクス</string>
+    <string name="mc_theme_g3_21">ピーチシャーベット</string>
 </resources>

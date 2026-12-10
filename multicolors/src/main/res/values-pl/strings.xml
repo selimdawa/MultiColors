@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Zakurzony Niebieski</string>
     <string name="mc_theme_g2_18">Gaj Oliwny</string>
     <string name="mc_theme_g2_19">Pastelowa Róż</string>
+    <string name="mc_theme_g2_20">Rustykalny Węgiel</string>
+    <string name="mc_theme_g2_21">Winny Obsydian</string>
+    <string name="mc_theme_g2_22">Leśna Noc</string>
+    <string name="mc_theme_g2_23">Północny Granat</string>
+    <string name="mc_theme_g2_24">Karmazynowy Cień</string>
+    <string name="mc_theme_g2_25">Szafirowy Zmierzch</string>
+    <string name="mc_theme_g2_26">Oliwkowa Śliwka</string>
+    <string name="mc_theme_g2_27">Przypalony Żar</string>
+    <string name="mc_theme_g2_28">Ciepły Brąz</string>
+    <string name="mc_theme_g2_29">Sosnowa Miedź</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karmazynowy Horyzont</string>
     <string name="mc_theme_g3_10">Oceaniczne Niebo</string>
     <string name="mc_theme_g3_11">Ciemne Złoto</string>
+    <string name="mc_theme_g3_12">Lodowcowy Błękit</string>
+    <string name="mc_theme_g3_13">Wiśniowa Cola</string>
+    <string name="mc_theme_g3_14">Pistacja</string>
+    <string name="mc_theme_g3_15">Lawenda</string>
+    <string name="mc_theme_g3_16">Tropikalna Akwa</string>
+    <string name="mc_theme_g3_17">Rubinowa Czerwień</string>
+    <string name="mc_theme_g3_18">Pustynny Piasek</string>
+    <string name="mc_theme_g3_19">Elektryczny Cyjan</string>
+    <string name="mc_theme_g3_20">Luksusowa Oliwka</string>
+    <string name="mc_theme_g3_21">Brzoskwiniowy Sorbet</string>
 </resources>

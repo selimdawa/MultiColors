@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Димно синьо</string>
     <string name="mc_theme_g2_18">Маслинова градина</string>
     <string name="mc_theme_g2_19">Пастелна роза</string>
+    <string name="mc_theme_g2_20">Рустикален въглен</string>
+    <string name="mc_theme_g2_21">Винен обсидиан</string>
+    <string name="mc_theme_g2_22">Горска нощ</string>
+    <string name="mc_theme_g2_23">Полунощно синьо</string>
+    <string name="mc_theme_g2_24">Пурпурна сянка</string>
+    <string name="mc_theme_g2_25">Сапфирен полумрак</string>
+    <string name="mc_theme_g2_26">Маслинена слива</string>
+    <string name="mc_theme_g2_27">Изгоряла жарава</string>
+    <string name="mc_theme_g2_28">Топъл бронз</string>
+    <string name="mc_theme_g2_29">Борова мед</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Пурпурен хоризонт</string>
     <string name="mc_theme_g3_10">Океанско небе</string>
     <string name="mc_theme_g3_11">Тъмно злато</string>
+    <string name="mc_theme_g3_12">Ледниково синьо</string>
+    <string name="mc_theme_g3_13">Черешова кола</string>
+    <string name="mc_theme_g3_14">Шамфъстък</string>
+    <string name="mc_theme_g3_15">Лавандула</string>
+    <string name="mc_theme_g3_16">Тропическа аква</string>
+    <string name="mc_theme_g3_17">Рубинено червено</string>
+    <string name="mc_theme_g3_18">Пустинен пясък</string>
+    <string name="mc_theme_g3_19">Електриков циан</string>
+    <string name="mc_theme_g3_20">Луксозна маслина</string>
+    <string name="mc_theme_g3_21">Прасковен сорбе</string>
 </resources>

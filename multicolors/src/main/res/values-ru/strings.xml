@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Пыльно-синий</string>
     <string name="mc_theme_g2_18">Оливковый сад</string>
     <string name="mc_theme_g2_19">Пастельная роза</string>
+    <string name="mc_theme_g2_20">Деревенский уголь</string>
+    <string name="mc_theme_g2_21">Винный обсидиан</string>
+    <string name="mc_theme_g2_22">Лесная ночь</string>
+    <string name="mc_theme_g2_23">Полночный темно-синий</string>
+    <string name="mc_theme_g2_24">Багровая тень</string>
+    <string name="mc_theme_g2_25">Сапфировые сумерки</string>
+    <string name="mc_theme_g2_26">Оливковая слива</string>
+    <string name="mc_theme_g2_27">Выжженный уголь</string>
+    <string name="mc_theme_g2_28">Теплая бронза</string>
+    <string name="mc_theme_g2_29">Сосновая медь</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Багровый горизонт</string>
     <string name="mc_theme_g3_10">Океаническое небо</string>
     <string name="mc_theme_g3_11">Темное золото</string>
+    <string name="mc_theme_g3_12">Ледниковый синий</string>
+    <string name="mc_theme_g3_13">Вишневая кола</string>
+    <string name="mc_theme_g3_14">Фисташковый</string>
+    <string name="mc_theme_g3_15">Лаванда</string>
+    <string name="mc_theme_g3_16">Тропический аква</string>
+    <string name="mc_theme_g3_17">Рубиново-красный</string>
+    <string name="mc_theme_g3_18">Пустынный песок</string>
+    <string name="mc_theme_g3_19">Электрический циан</string>
+    <string name="mc_theme_g3_20">Оливковый люкс</string>
+    <string name="mc_theme_g3_21">Персиковый сорбет</string>
 </resources>

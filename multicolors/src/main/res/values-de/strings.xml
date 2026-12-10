@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Staubiges Blau</string>
     <string name="mc_theme_g2_18">Olivengarten</string>
     <string name="mc_theme_g2_19">Pastellrosa</string>
+    <string name="mc_theme_g2_20">Rustikale Holzkohle</string>
+    <string name="mc_theme_g2_21">Wein-Obsidian</string>
+    <string name="mc_theme_g2_22">Waldnacht</string>
+    <string name="mc_theme_g2_23">Mitternachtsblau</string>
+    <string name="mc_theme_g2_24">Karminroter Schatten</string>
+    <string name="mc_theme_g2_25">Saphirdämmerung</string>
+    <string name="mc_theme_g2_26">Olivenpflaume</string>
+    <string name="mc_theme_g2_27">Verbrannte Glut</string>
+    <string name="mc_theme_g2_28">Warme Bronze</string>
+    <string name="mc_theme_g2_29">Kiefer-Kupfer</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karminroter Horizont</string>
     <string name="mc_theme_g3_10">Ozeanischer Himmel</string>
     <string name="mc_theme_g3_11">Dunkelgold</string>
+    <string name="mc_theme_g3_12">Gletscherblau</string>
+    <string name="mc_theme_g3_13">Kirsch-Cola</string>
+    <string name="mc_theme_g3_14">Pistazie</string>
+    <string name="mc_theme_g3_15">Lavendel</string>
+    <string name="mc_theme_g3_16">Tropisches Aqua</string>
+    <string name="mc_theme_g3_17">Rubinrot</string>
+    <string name="mc_theme_g3_18">Wüstensand</string>
+    <string name="mc_theme_g3_19">Elektrisches Cyan</string>
+    <string name="mc_theme_g3_20">Oliven-Luxus</string>
+    <string name="mc_theme_g3_21">Pfirsich-Sorbet</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ਧੁੰਦਲਾ ਨੀਲਾ</string>
     <string name="mc_theme_g2_18">ਜੈਤੂਨ ਦਾ ਬਾਗ</string>
     <string name="mc_theme_g2_19">ਪੇਸਟਲ ਗੁਲਾਬ</string>
+    <string name="mc_theme_g2_20">ਦਿਹਾਤੀ ਕੋਲਾ</string>
+    <string name="mc_theme_g2_21">ਵਾਈਨ ਓਬਸੀਡੀਅਨ</string>
+    <string name="mc_theme_g2_22">ਜੰਗਲ ਦੀ ਰਾਤ</string>
+    <string name="mc_theme_g2_23">ਅੱਧੀ ਰਾਤ ਨੇਵੀ</string>
+    <string name="mc_theme_g2_24">ਗੂੜ੍ਹਾ ਲਾਲ ਪਰਛਾਵਾਂ</string>
+    <string name="mc_theme_g2_25">ਨੀਲਮ ਸ਼ਾਮ</string>
+    <string name="mc_theme_g2_26">ਜੈਤੂਨ ਆਲੂਬੁਖਾਰਾ</string>
+    <string name="mc_theme_g2_27">ਸੜਿਆ ਅੰਗਿਆਰ</string>
+    <string name="mc_theme_g2_28">ਨਿੱਘਾ ਕਾਂਸਾ</string>
+    <string name="mc_theme_g2_29">ਪਾਈਨ ਤਾਂਬਾ</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">ਨੀਓਨ</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ਗੂੜ੍ਹਾ ਲਾਲ ਅਫਕ</string>
     <string name="mc_theme_g3_10">ਸਮੁੰਦਰੀ ਅਸਮਾਨ</string>
     <string name="mc_theme_g3_11">ਗੂੜ੍ਹਾ ਸੋਨਾ</string>
+    <string name="mc_theme_g3_12">ਗਲੇਸ਼ੀਅਰ ਨੀਲਾ</string>
+    <string name="mc_theme_g3_13">ਚੈਰੀ ਕੋਲਾ</string>
+    <string name="mc_theme_g3_14">ਪਿਸਤਾ</string>
+    <string name="mc_theme_g3_15">ਲੈਵੇਂਡਰ</string>
+    <string name="mc_theme_g3_16">ਟ੍ਰੋਪਿਕਲ ਐਕਵਾ</string>
+    <string name="mc_theme_g3_17">ਰੂਬੀ ਲਾਲ</string>
+    <string name="mc_theme_g3_18">ਰੇਗਿਸਤਾਨੀ ਰੇਤ</string>
+    <string name="mc_theme_g3_19">ਇਲੈਕਟ੍ਰਿਕ ਸਿਆਨ</string>
+    <string name="mc_theme_g3_20">ਓਲਿਵ ਲਕਸ</string>
+    <string name="mc_theme_g3_21">ਆੜੂ ਸ਼ਰਬਤ</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Tozlu mavi</string>
     <string name="mc_theme_g2_18">Zeytun bağı</string>
     <string name="mc_theme_g2_19">Pastel qızılgül</string>
+    <string name="mc_theme_g2_20">Kənd kömürü</string>
+    <string name="mc_theme_g2_21">Şərab obsidiani</string>
+    <string name="mc_theme_g2_22">Meşə gecəsi</string>
+    <string name="mc_theme_g2_23">Gece yarısı tünd mavi</string>
+    <string name="mc_theme_g2_24">Al-qırmızı kölgə</string>
+    <string name="mc_theme_g2_25">Səfir qürub</string>
+    <string name="mc_theme_g2_26">Zeytun gavalı</string>
+    <string name="mc_theme_g2_27">Yaxılmış köz</string>
+    <string name="mc_theme_g2_28">İsti bürünc</string>
+    <string name="mc_theme_g2_29">Şam misi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -53,4 +63,14 @@
     <string name="mc_theme_g3_9">Al-qırmızı üfüq</string>
     <string name="mc_theme_g3_10">Okean səması</string>
     <string name="mc_theme_g3_11">Tünd qızıl</string>
+    <string name="mc_theme_g3_12">Buzlaq mavisi</string>
+    <string name="mc_theme_g3_13">Albalı kola</string>
+    <string name="mc_theme_g3_14">Püstə</string>
+    <string name="mc_theme_g3_15">Lavanda</string>
+    <string name="mc_theme_g3_16">Tropik akva</string>
+    <string name="mc_theme_g3_17">Yaqut qırmızı</string>
+    <string name="mc_theme_g3_18">Səhra qumu</string>
+    <string name="mc_theme_g3_19">Elektrik cyan</string>
+    <string name="mc_theme_g3_20">Lüks zeytun</string>
+    <string name="mc_theme_g3_21">Şaftalı şərbəti</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Димчасто-синій</string>
     <string name="mc_theme_g2_18">Оливковий сад</string>
     <string name="mc_theme_g2_19">Пастельна троянда</string>
+    <string name="mc_theme_g2_20">Рустикальне вугілля</string>
+    <string name="mc_theme_g2_21">Винний обсидіан</string>
+    <string name="mc_theme_g2_22">Лісова ніч</string>
+    <string name="mc_theme_g2_23">Полуничний темно-синій</string>
+    <string name="mc_theme_g2_24">Багряна тінь</string>
+    <string name="mc_theme_g2_25">Сапфірові сутінки</string>
+    <string name="mc_theme_g2_26">Оливкова слива</string>
+    <string name="mc_theme_g2_27">Випалене жаре</string>
+    <string name="mc_theme_g2_28">Тепла бронза</string>
+    <string name="mc_theme_g2_29">Соснова мідь</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Багряний горизонт</string>
     <string name="mc_theme_g3_10">Океанічне небо</string>
     <string name="mc_theme_g3_11">Темне золото</string>
+    <string name="mc_theme_g3_12">Льодовиковий синій</string>
+    <string name="mc_theme_g3_13">Вишнева кола</string>
+    <string name="mc_theme_g3_14">Фісташковий</string>
+    <string name="mc_theme_g3_15">Лаванда</string>
+    <string name="mc_theme_g3_16">Тропічний аква</string>
+    <string name="mc_theme_g3_17">Рубіново-червоний</string>
+    <string name="mc_theme_g3_18">Пустельний пісок</string>
+    <string name="mc_theme_g3_19">Електричний ціан</string>
+    <string name="mc_theme_g3_20">Оливковий люкс</string>
+    <string name="mc_theme_g3_21">Персиковий сорбет</string>
 </resources>

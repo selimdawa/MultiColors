@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ฟ้าหม่น</string>
     <string name="mc_theme_g2_18">สวนมะกอก</string>
     <string name="mc_theme_g2_19">กุหลาบพาสเทล</string>
+    <string name="mc_theme_g2_20">ถ่านไม้แบบดั้งเดิม</string>
+    <string name="mc_theme_g2_21">ออบซิเดียนไวน์</string>
+    <string name="mc_theme_g2_22">คืนในพงไพร</string>
+    <string name="mc_theme_g2_23">สีกรมท่าเที่ยงคืน</string>
+    <string name="mc_theme_g2_24">เงาสีชาด</string>
+    <string name="mc_theme_g2_25">ยามเย็นไพลิน</string>
+    <string name="mc_theme_g2_26">พลัมมะกอก</string>
+    <string name="mc_theme_g2_27">ถ่านคุไหม้</string>
+    <string name="mc_theme_g2_28">บรอนซ์อบอุ่น</string>
+    <string name="mc_theme_g2_29">ทองแดงสน</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">นีออน</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ขอบฟ้าสีชาด</string>
     <string name="mc_theme_g3_10">ฟ้ามหาสมุทร</string>
     <string name="mc_theme_g3_11">ทองเข้ม</string>
+    <string name="mc_theme_g3_12">ฟ้าธานน้ำแข็ง</string>
+    <string name="mc_theme_g3_13">เชอร์รี่โค้ก</string>
+    <string name="mc_theme_g3_14">พิสทาชิโอ</string>
+    <string name="mc_theme_g3_15">ลาเวนเดอร์</string>
+    <string name="mc_theme_g3_16">แอกวาเมืองร้อน</string>
+    <string name="mc_theme_g3_17">แดงทับทิม</string>
+    <string name="mc_theme_g3_18">ทรายทะเลทราย</string>
+    <string name="mc_theme_g3_19">ไซแอนไฟฟ้า</string>
+    <string name="mc_theme_g3_20">มะกอกหรูหรา</string>
+    <string name="mc_theme_g3_21">ไอศกรีมลูกท้อ</string>
 </resources>

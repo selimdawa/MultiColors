@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Σκονισμένο μπλε</string>
     <string name="mc_theme_g2_18">Ελαιώνας</string>
     <string name="mc_theme_g2_19">Παστέλ τριαντάφυλλο</string>
+    <string name="mc_theme_g2_20">Ρ rustic Κάρβουνο</string>
+    <string name="mc_theme_g2_21">Οψιδιανός Κρασιού</string>
+    <string name="mc_theme_g2_22">Νύχτα Δάσους</string>
+    <string name="mc_theme_g2_23">Μπλε Ναυτικό Μεσονυχτίου</string>
+    <string name="mc_theme_g2_24">Κατακόκκινη Σκιά</string>
+    <string name="mc_theme_g2_25">Δειλινό Σαπφείρου</string>
+    <string name="mc_theme_g2_26">Ελιά Δαμάσκηνο</string>
+    <string name="mc_theme_g2_27">Καμένο Αναμμένο Κάρβουνο</string>
+    <string name="mc_theme_g2_28">Θερμός Μπρούντζος</string>
+    <string name="mc_theme_g2_29">Χαλκός Πεύκου</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Νέον</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Κατακόκκινος ορίζοντας</string>
     <string name="mc_theme_g3_10">Ωκεάνιος ουρανός</string>
     <string name="mc_theme_g3_11">Σκούρος χρυσός</string>
+    <string name="mc_theme_g3_12">Μπλε Παγετώνα</string>
+    <string name="mc_theme_g3_13">Κόλα Κεράσι</string>
+    <string name="mc_theme_g3_14">Φιστίκι</string>
+    <string name="mc_theme_g3_15">Λεβάντα</string>
+    <string name="mc_theme_g3_16">Τροπικό Άκουα</string>
+    <string name="mc_theme_g3_17">Κόκκινο Ρουμπινιού</string>
+    <string name="mc_theme_g3_18">Άμμος Ερήμου</string>
+    <string name="mc_theme_g3_19">Ηλεκτρικό Κυανό</string>
+    <string name="mc_theme_g3_20">Πολυτελής Ελιά</string>
+    <string name="mc_theme_g3_21">Σορμπέ Ροδάκινο</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Кӯки гардолуд</string>
     <string name="mc_theme_g2_18">Боғи зайтун</string>
     <string name="mc_theme_g2_19">Гули пастелӣ</string>
+    <string name="mc_theme_g2_20">Ангишти деҳотӣ</string>
+    <string name="mc_theme_g2_21">Обсидиани шаробӣ</string>
+    <string name="mc_theme_g2_22">Шаби ҷангал</string>
+    <string name="mc_theme_g2_23">Нимашаби кӯк</string>
+    <string name="mc_theme_g2_24">Сояи сурхи сиёҳтоб</string>
+    <string name="mc_theme_g2_25">Ғуруби сапфирӣ</string>
+    <string name="mc_theme_g2_26">Олучаи зайтунӣ</string>
+    <string name="mc_theme_g2_27">Чоки сӯхта</string>
+    <string name="mc_theme_g2_28">Бронзаи гарм</string>
+    <string name="mc_theme_g2_29">Миси санавбар</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Неон</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Уфуқи сурх</string>
     <string name="mc_theme_g3_10">Осмони океанӣ</string>
     <string name="mc_theme_g3_11">Тиллои торик</string>
+    <string name="mc_theme_g3_12">Кӯки пиряхӣ</string>
+    <string name="mc_theme_g3_13">Колаи гелосӣ</string>
+    <string name="mc_theme_g3_14">Писта</string>
+    <string name="mc_theme_g3_15">Лаванда</string>
+    <string name="mc_theme_g3_16">Акваи тропикӣ</string>
+    <string name="mc_theme_g3_17">Сурхи ёқутӣ</string>
+    <string name="mc_theme_g3_18">Реги биёбон</string>
+    <string name="mc_theme_g3_19">Сиани электрикӣ</string>
+    <string name="mc_theme_g3_20">Зайтуни люкс</string>
+    <string name="mc_theme_g3_21">Шарбати шафтолу</string>
 </resources>

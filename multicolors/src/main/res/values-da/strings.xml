@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Støvet blå</string>
     <string name="mc_theme_g2_18">Olivenhave</string>
     <string name="mc_theme_g2_19">Pastelrose</string>
+    <string name="mc_theme_g2_20">Rustik trækul</string>
+    <string name="mc_theme_g2_21">Vin obsidian</string>
+    <string name="mc_theme_g2_22">Skovnat</string>
+    <string name="mc_theme_g2_23">Midnatsmarine</string>
+    <string name="mc_theme_g2_24">Karmosinrød skygge</string>
+    <string name="mc_theme_g2_25">Safirskumring</string>
+    <string name="mc_theme_g2_26">Olivenblomme</string>
+    <string name="mc_theme_g2_27">Brændt glød</string>
+    <string name="mc_theme_g2_28">Varm bronze</string>
+    <string name="mc_theme_g2_29">Fyrrekobber</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karmosinrød horisont</string>
     <string name="mc_theme_g3_10">Oceanisk himmel</string>
     <string name="mc_theme_g3_11">Mørkt guld</string>
+    <string name="mc_theme_g3_12">Gletsjerblå</string>
+    <string name="mc_theme_g3_13">Kirsebærcola</string>
+    <string name="mc_theme_g3_14">Pistacie</string>
+    <string name="mc_theme_g3_15">Lavendel</string>
+    <string name="mc_theme_g3_16">Tropisk aqua</string>
+    <string name="mc_theme_g3_17">Rubinrød</string>
+    <string name="mc_theme_g3_18">Ørkensand</string>
+    <string name="mc_theme_g3_19">Elektrisk cyan</string>
+    <string name="mc_theme_g3_20">Oliven luksus</string>
+    <string name="mc_theme_g3_21">Ferskensorbet</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">כחול מאובק</string>
     <string name="mc_theme_g2_18">מטע זיתים</string>
     <string name="mc_theme_g2_19">ורד פסטל</string>
+    <string name="mc_theme_g2_20">פחם כפרי</string>
+    <string name="mc_theme_g2_21">אובסידיאן יין</string>
+    <string name="mc_theme_g2_22">ליל יער</string>
+    <string name="mc_theme_g2_23">כחול צי חצות</string>
+    <string name="mc_theme_g2_24">צל ארגמן</string>
+    <string name="mc_theme_g2_25">דמדום ספיר</string>
+    <string name="mc_theme_g2_26">שזיף זית</string>
+    <string name="mc_theme_g2_27">גחל שרוף</string>
+    <string name="mc_theme_g2_28">ברונזה חמה</string>
+    <string name="mc_theme_g2_29">נחושת אורן</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">נאון</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">אופק ארגמן</string>
     <string name="mc_theme_g3_10">שמי אוקיינוס</string>
     <string name="mc_theme_g3_11">זהב כהה</string>
+    <string name="mc_theme_g3_12">כחול קרחון</string>
+    <string name="mc_theme_g3_13">קולה דובדבן</string>
+    <string name="mc_theme_g3_14">פיסטוק</string>
+    <string name="mc_theme_g3_15">לבנדר</string>
+    <string name="mc_theme_g3_16">אקווה טרופי</string>
+    <string name="mc_theme_g3_17">אדום רובי</string>
+    <string name="mc_theme_g3_18">חול מדבר</string>
+    <string name="mc_theme_g3_19">ציאן חשמלי</string>
+    <string name="mc_theme_g3_20">זית יוקרתי</string>
+    <string name="mc_theme_g3_21">שרבט אפרסק</string>
 </resources>

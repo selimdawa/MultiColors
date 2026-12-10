@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Şîniya Tozî</string>
     <string name="mc_theme_g2_18">Baxçeyê Zeytûnê</string>
     <string name="mc_theme_g2_19">Gula Pastel</string>
+    <string name="mc_theme_g2_20">Rejûyê Gundî</string>
+    <string name="mc_theme_g2_21">Obsîdyana Meyê</string>
+    <string name="mc_theme_g2_22">Şeva Daristanê</string>
+    <string name="mc_theme_g2_23">Şîniya Nîveşevê</string>
+    <string name="mc_theme_g2_24">Sêbera Al</string>
+    <string name="mc_theme_g2_25">Evara Safîrî</string>
+    <string name="mc_theme_g2_26">Xox û Zeytûn</string>
+    <string name="mc_theme_g2_27">Pişka Şewitî</string>
+    <string name="mc_theme_g2_28">Birunca Germ</string>
+    <string name="mc_theme_g2_29">Sifirê Çamê</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Ufuka Sor</string>
     <string name="mc_theme_g3_10">Ezmanê Okyanûsê</string>
     <string name="mc_theme_g3_11">Zêrê Tarî</string>
+    <string name="mc_theme_g3_12">Şîniya Qeşayê</string>
+    <string name="mc_theme_g3_13">Kolaya Gêlasê</string>
+    <string name="mc_theme_g3_14">Pîste</string>
+    <string name="mc_theme_g3_15">Lavanta</string>
+    <string name="mc_theme_g3_16">Awa Tropîkal</string>
+    <string name="mc_theme_g3_17">Sorê Yaqûtî</string>
+    <string name="mc_theme_g3_18">Xîça Çolê</string>
+    <string name="mc_theme_g3_19">Cyanê Elektrîkî</string>
+    <string name="mc_theme_g3_20">Zeytûna Luks</string>
+    <string name="mc_theme_g3_21">Şerbeta Xoxê</string>
 </resources>

@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">더스티 블루</string>
     <string name="mc_theme_g2_18">올리브 가든</string>
     <string name="mc_theme_g2_19">파스텔 로즈</string>
+    <string name="mc_theme_g2_20">러스틱 차콜</string>
+    <string name="mc_theme_g2_21">와인 옵시디언</string>
+    <string name="mc_theme_g2_22">포레스트 나이트</string>
+    <string name="mc_theme_g2_23">미드나잇 네이비</string>
+    <string name="mc_theme_g2_24">크림슨 섀도우</string>
+    <string name="mc_theme_g2_25">사파이어 더스크</string>
+    <string name="mc_theme_g2_26">올리브 플럼</string>
+    <string name="mc_theme_g2_27">번트 엠버</string>
+    <string name="mc_theme_g2_28">웜 브론즈</string>
+    <string name="mc_theme_g2_29">파인 카퍼</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">네온</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">크림슨 호라이즌</string>
     <string name="mc_theme_g3_10">오샤닉 스카이</string>
     <string name="mc_theme_g3_11">다크 골드</string>
+    <string name="mc_theme_g3_12">글래시어 블루</string>
+    <string name="mc_theme_g3_13">체리 콜라</string>
+    <string name="mc_theme_g3_14">피스타치오</string>
+    <string name="mc_theme_g3_15">라벤더</string>
+    <string name="mc_theme_g3_16">트로피컬 아쿠아</string>
+    <string name="mc_theme_g3_17">루비 레드</string>
+    <string name="mc_theme_g3_18">데저트 샌드</string>
+    <string name="mc_theme_g3_19">일렉트릭 시안</string>
+    <string name="mc_theme_g3_20">올리브 럭스</string>
+    <string name="mc_theme_g3_21">피치 셔벗</string>
 </resources>

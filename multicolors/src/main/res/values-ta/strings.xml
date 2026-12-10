@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">தூசி நீலம்</string>
     <string name="mc_theme_g2_18">ஆலிவ் தோட்டம்</string>
     <string name="mc_theme_g2_19">பாஸ்டல் ரோஜா</string>
+    <string name="mc_theme_g2_20">கிராமப்புற மரக்கரி</string>
+    <string name="mc_theme_g2_21">வைன் அப்சிடியன்</string>
+    <string name="mc_theme_g2_22">காட்டு இரவு</string>
+    <string name="mc_theme_g2_23">நள்ளிரவு நேவி</string>
+    <string name="mc_theme_g2_24">செந்நிற நிழல்</string>
+    <string name="mc_theme_g2_25">நீலமணி மாலை</string>
+    <string name="mc_theme_g2_26">ஆலிவ் பிளம்</string>
+    <string name="mc_theme_g2_27">எரிந்த தணல்</string>
+    <string name="mc_theme_g2_28">கதகதப்பான வெண்கலம்</string>
+    <string name="mc_theme_g2_29">பைன் செம்பு</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">நியோன்</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">செந்நிற அடிவானம்</string>
     <string name="mc_theme_g3_10">கடல் வானம்</string>
     <string name="mc_theme_g3_11">அடர் தங்கம்</string>
+    <string name="mc_theme_g3_12">பனிப்பாறை நீலம்</string>
+    <string name="mc_theme_g3_13">செர்ரி கோலா</string>
+    <string name="mc_theme_g3_14">பிஸ்தா</string>
+    <string name="mc_theme_g3_15">லாவெண்டர்</string>
+    <string name="mc_theme_g3_16">வெப்பமண்டல அக்வா</string>
+    <string name="mc_theme_g3_17">ரூபி சிவப்பு</string>
+    <string name="mc_theme_g3_18">பாலைவன மணல்</string>
+    <string name="mc_theme_g3_19">எலக்ட்ரிக் சையான்</string>
+    <string name="mc_theme_g3_20">ஆலிவ் லக்சுரி</string>
+    <string name="mc_theme_g3_21">பீச் ஷெர்பெட்</string>
 </resources>

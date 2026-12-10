@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Dymová modrá</string>
     <string name="mc_theme_g2_18">Olivový háj</string>
     <string name="mc_theme_g2_19">Pastelová ruža</string>
+    <string name="mc_theme_g2_20">Rustikálne uhlie</string>
+    <string name="mc_theme_g2_21">Vínový obsidián</string>
+    <string name="mc_theme_g2_22">Lesná noc</string>
+    <string name="mc_theme_g2_23">Polnočná tmavomodrá</string>
+    <string name="mc_theme_g2_24">Purpurový tieň</string>
+    <string name="mc_theme_g2_25">Zafírový súmrak</string>
+    <string name="mc_theme_g2_26">Olivová slivka</string>
+    <string name="mc_theme_g2_27">Zhorené žeravé uhlíky</string>
+    <string name="mc_theme_g2_28">Teplý bronz</string>
+    <string name="mc_theme_g2_29">Borovicová meď</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neón</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Purpurový obzor</string>
     <string name="mc_theme_g3_10">Oceánska obloha</string>
     <string name="mc_theme_g3_11">Tmavé zlato</string>
+    <string name="mc_theme_g3_12">Ľadovcová modrá</string>
+    <string name="mc_theme_g3_13">Višňová cola</string>
+    <string name="mc_theme_g3_14">Pistácia</string>
+    <string name="mc_theme_g3_15">Lavandula</string>
+    <string name="mc_theme_g3_16">Tropická aqua</string>
+    <string name="mc_theme_g3_17">Rubínovo červená</string>
+    <string name="mc_theme_g3_18">Púštny piesok</string>
+    <string name="mc_theme_g3_19">Elektrická azúrová</string>
+    <string name="mc_theme_g3_20">Luxusná olivová</string>
+    <string name="mc_theme_g3_21">Broskyňový sorbet</string>
 </resources>

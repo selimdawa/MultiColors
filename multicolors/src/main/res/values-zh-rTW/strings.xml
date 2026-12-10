@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">霧靄藍</string>
     <string name="mc_theme_g2_18">橄欖園</string>
     <string name="mc_theme_g2_19">粉黛玫瑰</string>
+    <string name="mc_theme_g2_20">鄉村木炭</string>
+    <string name="mc_theme_g2_21">酒紅黑曜石</string>
+    <string name="mc_theme_g2_22">森林之夜</string>
+    <string name="mc_theme_g2_23">深夜海軍藍</string>
+    <string name="mc_theme_g2_24">緋紅陰影</string>
+    <string name="mc_theme_g2_25">藍寶石黃昏</string>
+    <string name="mc_theme_g2_26">橄欖紫李</string>
+    <string name="mc_theme_g2_27">餘燼灼燒</string>
+    <string name="mc_theme_g2_28">暖意青銅</string>
+    <string name="mc_theme_g2_29">松木紫銅</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">霓虹</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">深紅地平線</string>
     <string name="mc_theme_g3_10">海洋天空</string>
     <string name="mc_theme_g3_11">暗金</string>
+    <string name="mc_theme_g3_12">冰川藍</string>
+    <string name="mc_theme_g3_13">櫻桃可樂</string>
+    <string name="mc_theme_g3_14">開心果綠</string>
+    <string name="mc_theme_g3_15">薰衣草紫</string>
+    <string name="mc_theme_g3_16">熱帶水藍</string>
+    <string name="mc_theme_g3_17">紅寶石</string>
+    <string name="mc_theme_g3_18">沙漠黃沙</string>
+    <string name="mc_theme_g3_19">電光青</string>
+    <string name="mc_theme_g3_20">奢華橄欖</string>
+    <string name="mc_theme_g3_21">蜜桃雪酪</string>
 </resources>

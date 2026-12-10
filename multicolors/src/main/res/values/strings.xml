@@ -62,4 +62,14 @@
     <string name="mc_theme_g3_9">Crimson Horizon</string>
     <string name="mc_theme_g3_10">Oceanic Sky</string>
     <string name="mc_theme_g3_11">Dark Gold</string>
+    <string name="mc_theme_g3_12">Glacier Blue</string>
+    <string name="mc_theme_g3_13">Cherry Cola</string>
+    <string name="mc_theme_g3_14">Pistachio</string>
+    <string name="mc_theme_g3_15">Lavender</string>
+    <string name="mc_theme_g3_16">Tropical Aqua</string>
+    <string name="mc_theme_g3_17">Ruby Red</string>
+    <string name="mc_theme_g3_18">Desert Sand</string>
+    <string name="mc_theme_g3_19">Electric Cyan</string>
+    <string name="mc_theme_g3_20">Olive Luxe</string>
+    <string name="mc_theme_g3_21">Peach Sorbet</string>
 </resources>

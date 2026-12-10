@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">آبی غبارآلود</string>
     <string name="mc_theme_g2_18">باغ زیتون</string>
     <string name="mc_theme_g2_19">رز پاستلی</string>
+    <string name="mc_theme_g2_20">زغال روستایی</string>
+    <string name="mc_theme_g2_21">ابسیدین شرابی</string>
+    <string name="mc_theme_g2_22">شب جنگل</string>
+    <string name="mc_theme_g2_23">سورمه‌ای نیمه‌شب</string>
+    <string name="mc_theme_g2_24">سایه ارغوانی</string>
+    <string name="mc_theme_g2_25">غروب یاقوت کبود</string>
+    <string name="mc_theme_g2_26">آلو زیتونی</string>
+    <string name="mc_theme_g2_27">اخگر سوخته</string>
+    <string name="mc_theme_g2_28">برنز گرم</string>
+    <string name="mc_theme_g2_29">مس کاج</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نئون</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">افق ارغوانی</string>
     <string name="mc_theme_g3_10">آسمان اقیانوس</string>
     <string name="mc_theme_g3_11">طلای تیره</string>
+    <string name="mc_theme_g3_12">آبی یخچالی</string>
+    <string name="mc_theme_g3_13">گیلاس کولا</string>
+    <string name="mc_theme_g3_14">پسته</string>
+    <string name="mc_theme_g3_15">اسطوخودوس</string>
+    <string name="mc_theme_g3_16">آکوا استوایی</string>
+    <string name="mc_theme_g3_17">قرمز یاقوتی</string>
+    <string name="mc_theme_g3_18">ماسه صحرا</string>
+    <string name="mc_theme_g3_19">فیروزه‌ای الکتریکی</string>
+    <string name="mc_theme_g3_20">زیتونی لوکس</string>
+    <string name="mc_theme_g3_21">سوربت هلو</string>
 </resources>

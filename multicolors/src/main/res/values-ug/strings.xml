@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">چاڭ-توزانلىق كۆك</string>
     <string name="mc_theme_g2_18">زەيتۇن بېغى</string>
     <string name="mc_theme_g2_19">پاستېل قىزىلگۈل</string>
+    <string name="mc_theme_g2_20">يېزا كۆمۈرى</string>
+    <string name="mc_theme_g2_21">شاراب ئوبسىدىيان</string>
+    <string name="mc_theme_g2_22">ئورمان كېچىسى</string>
+    <string name="mc_theme_g2_23">يېرىم كېچە كۆكى</string>
+    <string name="mc_theme_g2_24">قېنىق قىزىل كۆلەڭگە</string>
+    <string name="mc_theme_g2_25">سَپىر شاپاق نۇرى</string>
+    <string name="mc_theme_g2_26">زەيتۇن قارا ئۆرۈك</string>
+    <string name="mc_theme_g2_27">كۆيگەن چوغ</string>
+    <string name="mc_theme_g2_28">ئىسسىق برونزا</string>
+    <string name="mc_theme_g2_29">قارىغاي مىس</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نېئون</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">قېنىق قىزىل ئۇپۇق</string>
     <string name="mc_theme_g3_10">ئوكيان ئاسمىنى</string>
     <string name="mc_theme_g3_11">توق ئالتۇن</string>
+    <string name="mc_theme_g3_12">مۇزلۇق كۆكى</string>
+    <string name="mc_theme_g3_13">گىلاس كولا</string>
+    <string name="mc_theme_g3_14">پىستە</string>
+    <string name="mc_theme_g3_15">لاۋاندا</string>
+    <string name="mc_theme_g3_16">تروپىك ئاكۋا</string>
+    <string name="mc_theme_g3_17">ياپۇت قىزىل</string>
+    <string name="mc_theme_g3_18">چۆل قۇمى</string>
+    <string name="mc_theme_g3_19">ئېلېكترونلۇق كۆك</string>
+    <string name="mc_theme_g3_20">ھەشەمەتلىك زەيتۇن</string>
+    <string name="mc_theme_g3_21">شەپتالى شەربىتى</string>
 </resources>

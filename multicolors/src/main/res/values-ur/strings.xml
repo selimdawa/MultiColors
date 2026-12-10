@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">گرد آلود نیلا</string>
     <string name="mc_theme_g2_18">زیتون کا باغ</string>
     <string name="mc_theme_g2_19">ہلکا گلابی</string>
+    <string name="mc_theme_g2_20">دیہاتی کوئلہ</string>
+    <string name="mc_theme_g2_21">وائن آبسیڈین</string>
+    <string name="mc_theme_g2_22">جنگل کی رات</string>
+    <string name="mc_theme_g2_23">آدھی رات کا نیوی</string>
+    <string name="mc_theme_g2_24">سرخی مائل سایہ</string>
+    <string name="mc_theme_g2_25">نیلم کی شام</string>
+    <string name="mc_theme_g2_26">زیتونی آلوبخارا</string>
+    <string name="mc_theme_g2_27">جلا ہوا انگارہ</string>
+    <string name="mc_theme_g2_28">گرم کانسی</string>
+    <string name="mc_theme_g2_29">صنوبر تانبا</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نیون</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">سرخ افق</string>
     <string name="mc_theme_g3_10">سمندری آسمان</string>
     <string name="mc_theme_g3_11">گہرا سونا</string>
+    <string name="mc_theme_g3_12">گلیشیر نیلا</string>
+    <string name="mc_theme_g3_13">چیری کولا</string>
+    <string name="mc_theme_g3_14">پستہ</string>
+    <string name="mc_theme_g3_15">لیوینڈر</string>
+    <string name="mc_theme_g3_16">ٹراپیکل ایکوا</string>
+    <string name="mc_theme_g3_17">یاقوتی سرخ</string>
+    <string name="mc_theme_g3_18">صحرائی ریت</string>
+    <string name="mc_theme_g3_19">الیکٹرک سیان</string>
+    <string name="mc_theme_g3_20">زیتون لکس</string>
+    <string name="mc_theme_g3_21">آڑو شربت</string>
 </resources>

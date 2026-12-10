@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Buluug Boor leh</string>
     <string name="mc_theme_g2_18">Beeraha Saliidda</string>
     <string name="mc_theme_g2_19">Ubaxa Pastel</string>
+    <string name="mc_theme_g2_20">Dhuxul Reer Mijiyaha</string>
+    <string name="mc_theme_g2_21">Obsidian Khaliil</string>
+    <string name="mc_theme_g2_22">Habeenkii Kaysta</string>
+    <string name="mc_theme_g2_23">Buluug Dhexe ee Habeenkii</string>
+    <string name="mc_theme_g2_24">Hooska Guduudan</string>
+    <string name="mc_theme_g2_25">Maqribka Safir</string>
+    <string name="mc_theme_g2_26">Zaytuun Plum</string>
+    <string name="mc_theme_g2_27">Dhagax Gubatay</string>
+    <string name="mc_theme_g2_28">Bronz Diiran</string>
+    <string name="mc_theme_g2_29">Naxaas Saytuun</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Niyoon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Ufka Guduudan</string>
     <string name="mc_theme_g3_10">Cirka Badweynta</string>
     <string name="mc_theme_g3_11">Goolduu Madow</string>
+    <string name="mc_theme_g3_12">Buluug Glacier</string>
+    <string name="mc_theme_g3_13">Kola Cherry</string>
+    <string name="mc_theme_g3_14">Pistachio</string>
+    <string name="mc_theme_g3_15">Lavender</string>
+    <string name="mc_theme_g3_16">Aqua Tropik</string>
+    <string name="mc_theme_g3_17">Guduud Ruby</string>
+    <string name="mc_theme_g3_18">Ciidda DeSaxaraha</string>
+    <string name="mc_theme_g3_19">Cyan Koronto</string>
+    <string name="mc_theme_g3_20">Zaytuun Sangari</string>
+    <string name="mc_theme_g3_21">Shurbad Peach</string>
 </resources>

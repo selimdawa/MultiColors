@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Zamućeno plava</string>
     <string name="mc_theme_g2_18">Maslinik</string>
     <string name="mc_theme_g2_19">Pastelna ruža</string>
+    <string name="mc_theme_g2_20">Rustikalni ugljen</string>
+    <string name="mc_theme_g2_21">Vinski opsidijan</string>
+    <string name="mc_theme_g2_22">Šumska noć</string>
+    <string name="mc_theme_g2_23">Ponoćno mornarska</string>
+    <string name="mc_theme_g2_24">Grimizna sjena</string>
+    <string name="mc_theme_g2_25">Safirni sumrak</string>
+    <string name="mc_theme_g2_26">Maslinasta šljiva</string>
+    <string name="mc_theme_g2_27">Izgorjeli žar</string>
+    <string name="mc_theme_g2_28">Topla bronca</string>
+    <string name="mc_theme_g2_29">Borov bakar</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Grimizni horizont</string>
     <string name="mc_theme_g3_10">Oceansko nebo</string>
     <string name="mc_theme_g3_11">Tamno zlato</string>
+    <string name="mc_theme_g3_12">Ledenjačko plava</string>
+    <string name="mc_theme_g3_13">Višnja cola</string>
+    <string name="mc_theme_g3_14">Pistacija</string>
+    <string name="mc_theme_g3_15">Levanda</string>
+    <string name="mc_theme_g3_16">Tropska akva</string>
+    <string name="mc_theme_g3_17">Rubinsko crvena</string>
+    <string name="mc_theme_g3_18">Pustinjski pijesak</string>
+    <string name="mc_theme_g3_19">Električni cijan</string>
+    <string name="mc_theme_g3_20">Luksuzna maslina</string>
+    <string name="mc_theme_g3_21">Sorbet od breskve</string>
 </resources>

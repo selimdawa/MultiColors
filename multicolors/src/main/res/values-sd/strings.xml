@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">ڌوڙيل نيرو</string>
     <string name="mc_theme_g2_18">زيتون جو ਬਾਗ</string>
     <string name="mc_theme_g2_19">پاسٽل گلاب</string>
+    <string name="mc_theme_g2_20">ڳوٺاڻو ڪوئلو</string>
+    <string name="mc_theme_g2_21">وائن اوبسيڊين</string>
+    <string name="mc_theme_g2_22">جهنگل جي رات</string>
+    <string name="mc_theme_g2_23">اڌ رات جو نيوي</string>
+    <string name="mc_theme_g2_24">ڳاڙهو پاڇو</string>
+    <string name="mc_theme_g2_25">نيلَم سانجهه</string>
+    <string name="mc_theme_g2_26">زيتون آلوبخارو</string>
+    <string name="mc_theme_g2_27">سڙيل انگار</string>
+    <string name="mc_theme_g2_28">گرم برونز</string>
+    <string name="mc_theme_g2_29">پائن ٽامو</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نيون</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">ڳاڙهو افق</string>
     <string name="mc_theme_g3_10">سمندري آسمان</string>
     <string name="mc_theme_g3_11">گاڙهو سون</string>
+    <string name="mc_theme_g3_12">گليشيئر نيرو</string>
+    <string name="mc_theme_g3_13">چيري ڪولا</string>
+    <string name="mc_theme_g3_14">پستو</string>
+    <string name="mc_theme_g3_15">ليونڊر</string>
+    <string name="mc_theme_g3_16">ٽراپيڪل ايڪوا</string>
+    <string name="mc_theme_g3_17">لعل ڳاڙهو</string>
+    <string name="mc_theme_g3_18">ريگستاني ريٽي</string>
+    <string name="mc_theme_g3_19">اليڪٽرڪ سيان</string>
+    <string name="mc_theme_g3_20">زيتون لڪس</string>
+    <string name="mc_theme_g3_21">آڙو شربت</string>
 </resources>

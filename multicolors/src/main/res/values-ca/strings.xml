@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Blau polsós</string>
     <string name="mc_theme_g2_18">Jardí d\'oliveres</string>
     <string name="mc_theme_g2_19">Rosa pastel</string>
+    <string name="mc_theme_g2_20">Carbó rústic</string>
+    <string name="mc_theme_g2_21">Obsidiana de vi</string>
+    <string name="mc_theme_g2_22">Nit de bosc</string>
+    <string name="mc_theme_g2_23">Blau marí de mitjanit</string>
+    <string name="mc_theme_g2_24">Ombra carmesí</string>
+    <string name="mc_theme_g2_25">Crepuscle de safir</string>
+    <string name="mc_theme_g2_26">Pruna oliva</string>
+    <string name="mc_theme_g2_27">Brasa cremada</string>
+    <string name="mc_theme_g2_28">Bronze càlid</string>
+    <string name="mc_theme_g2_29">Coure de pi</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neó</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Horitzó carmesí</string>
     <string name="mc_theme_g3_10">Cel oceànic</string>
     <string name="mc_theme_g3_11">Or fosc</string>
+    <string name="mc_theme_g3_12">Blau glacial</string>
+    <string name="mc_theme_g3_13">Cola de cirera</string>
+    <string name="mc_theme_g3_14">Pistatxo</string>
+    <string name="mc_theme_g3_15">Lavanda</string>
+    <string name="mc_theme_g3_16">Aigua tropical</string>
+    <string name="mc_theme_g3_17">Vermell rubí</string>
+    <string name="mc_theme_g3_18">Sorra del desert</string>
+    <string name="mc_theme_g3_19">Cian elèctric</string>
+    <string name="mc_theme_g3_20">Oliva de luxe</string>
+    <string name="mc_theme_g3_21">Sorbet de préssec</string>
 </resources>

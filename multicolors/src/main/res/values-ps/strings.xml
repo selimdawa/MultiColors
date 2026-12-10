@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">دوړې آبي</string>
     <string name="mc_theme_g2_18">د زیتون باغ</string>
     <string name="mc_theme_g2_19">پاسټل ګلاب</string>
+    <string name="mc_theme_g2_20">کلیوالي سکاره</string>
+    <string name="mc_theme_g2_21">شراب ودانۍ</string>
+    <string name="mc_theme_g2_22">د ځنګل شپه</string>
+    <string name="mc_theme_g2_23">د نیمې شپې بحري آبي</string>
+    <string name="mc_theme_g2_24">سور سیوری</string>
+    <string name="mc_theme_g2_25">د یاقوتو ماښام</string>
+    <string name="mc_theme_g2_26">د زیتون پلم</string>
+    <string name="mc_theme_g2_27">سوی کوهلی</string>
+    <string name="mc_theme_g2_28">توده برونز</string>
+    <string name="mc_theme_g2_29">د صنوبر مس</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">نیون</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">سور افق</string>
     <string name="mc_theme_g3_10">سمندري آسمان</string>
     <string name="mc_theme_g3_11">تاریک سره زر</string>
+    <string name="mc_theme_g3_12">غره آبي</string>
+    <string name="mc_theme_g3_13">چيري کولا</string>
+    <string name="mc_theme_g3_14">پسته</string>
+    <string name="mc_theme_g3_15">خزامى</string>
+    <string name="mc_theme_g3_16">استوايي اوبه</string>
+    <string name="mc_theme_g3_17">لال سور</string>
+    <string name="mc_theme_g3_18">د دښتې شګه</string>
+    <string name="mc_theme_g3_19">برقي شين آبي</string>
+    <string name="mc_theme_g3_20">ښکلی زیتون</string>
+    <string name="mc_theme_g3_21">د شفتالو شربت</string>
 </resources>

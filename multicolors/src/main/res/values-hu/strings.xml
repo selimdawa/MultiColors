@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Poros kék</string>
     <string name="mc_theme_g2_18">Olajfa kert</string>
     <string name="mc_theme_g2_19">Pasztell rózsa</string>
+    <string name="mc_theme_g2_20">Rusztikus faszén</string>
+    <string name="mc_theme_g2_21">Bor obszidián</string>
+    <string name="mc_theme_g2_22">Erdei éjszaka</string>
+    <string name="mc_theme_g2_23">Éjfélitengerész kék</string>
+    <string name="mc_theme_g2_24">Bíborkvörös árnyék</string>
+    <string name="mc_theme_g2_25">Zafír szürkület</string>
+    <string name="mc_theme_g2_26">Olajfa szilva</string>
+    <string name="mc_theme_g2_27">Égett parázs</string>
+    <string name="mc_theme_g2_28">Meleg bronz</string>
+    <string name="mc_theme_g2_29">Fenyőréz</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Bíbor horizont</string>
     <string name="mc_theme_g3_10">Óceáni égbolt</string>
     <string name="mc_theme_g3_11">Sötét arany</string>
+    <string name="mc_theme_g3_12">Gleccserkék</string>
+    <string name="mc_theme_g3_13">Cseresznyés kóla</string>
+    <string name="mc_theme_g3_14">Pisztácia</string>
+    <string name="mc_theme_g3_15">Levendula</string>
+    <string name="mc_theme_g3_16">Trópusi akva</string>
+    <string name="mc_theme_g3_17">Rubintvörös</string>
+    <string name="mc_theme_g3_18">Sivatagi homok</string>
+    <string name="mc_theme_g3_19">Elektromos ciánkék</string>
+    <string name="mc_theme_g3_20">Olíva luxus</string>
+    <string name="mc_theme_g3_21">Őszibarack szörbet</string>
 </resources>

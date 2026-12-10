@@ -39,6 +39,16 @@
     <string name="mc_theme_g2_17">Stoffig Blauw</string>
     <string name="mc_theme_g2_18">Olijftuin</string>
     <string name="mc_theme_g2_19">Pastelroos</string>
+    <string name="mc_theme_g2_20">Rustiek Houtskool</string>
+    <string name="mc_theme_g2_21">Wijn Obsidiaan</string>
+    <string name="mc_theme_g2_22">Bosnacht</string>
+    <string name="mc_theme_g2_23">Middernacht Marine</string>
+    <string name="mc_theme_g2_24">Karmijnrode Schaduw</string>
+    <string name="mc_theme_g2_25">Safier Schemering</string>
+    <string name="mc_theme_g2_26">Olijf Pruim</string>
+    <string name="mc_theme_g2_27">Verbrande Sintel</string>
+    <string name="mc_theme_g2_28">Warm Brons</string>
+    <string name="mc_theme_g2_29">Denren Koper</string>
 
     <!-- 3-Color Gradients -->
     <string name="mc_theme_g3_1">Neon</string>
@@ -52,4 +62,14 @@
     <string name="mc_theme_g3_9">Karmijnrode Horizon</string>
     <string name="mc_theme_g3_10">Oceanische Lucht</string>
     <string name="mc_theme_g3_11">Donker Goud</string>
+    <string name="mc_theme_g3_12">Gletsjerblauw</string>
+    <string name="mc_theme_g3_13">Kersen Cola</string>
+    <string name="mc_theme_g3_14">Pistache</string>
+    <string name="mc_theme_g3_15">Lavendel</string>
+    <string name="mc_theme_g3_16">Tropisch Aqua</string>
+    <string name="mc_theme_g3_17">Robijnrood</string>
+    <string name="mc_theme_g3_18">Woestijnzand</string>
+    <string name="mc_theme_g3_19">Elektrisch Cyaan</string>
+    <string name="mc_theme_g3_20">Olijf Luxe</string>
+    <string name="mc_theme_g3_21">Perzik Sorbet</string>
 </resources>
