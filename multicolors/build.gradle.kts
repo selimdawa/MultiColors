@@ -34,7 +34,7 @@ android {
 }
 
 mavenPublishing {
-    coordinates(groupId = "io.github.selimdawa", artifactId = "multi-colors", version = "1.1.0")
+    coordinates(groupId = "io.github.selimdawa", artifactId = "multi-colors", version = "1.1.1")
 
     publishToMavenCentral(automaticRelease = true)
 

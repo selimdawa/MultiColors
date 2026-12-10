@@ -13,8 +13,8 @@ android {
         applicationId = "com.flatcode.multicolors"
         minSdk = 24
         targetSdk = 37
-        versionCode = 13
-        versionName = "1.1.0"
+        versionCode = 14
+        versionName = "1.1.1"
     }
 
     buildTypes {
